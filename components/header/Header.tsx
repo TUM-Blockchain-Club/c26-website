@@ -131,12 +131,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose }) => {
             ),
           )}
 
-          <LumaTicketButton
-            id="luma-ticket-btn-sidebar"
-            className="mt-2 w-full"
-          >
-            Get Your Ticket
-          </LumaTicketButton>
+          <LumaTicketButton id="luma-ticket-btn-sidebar" />
           <Text asChild>
             <Link href="https://www.tum-blockchain.com" onClick={onClose}>
               Visit Club Website
@@ -290,21 +285,11 @@ export const Header = React.forwardRef<HeaderElement, HeaderProps>(
                 which is now in the footer instead. */}
             <div className="hidden md:flex items-center gap-3 lg:gap-8">
               <NavDesktop />
-              <LumaTicketButton
-                id="luma-ticket-btn-header"
-                className="whitespace-nowrap md:px-3 lg:px-4"
-              >
-                Get Your Ticket
-              </LumaTicketButton>
+              <LumaTicketButton id="luma-ticket-btn-header" />
             </div>
 
             <div className="flex items-center gap-1 md:hidden">
-              <LumaTicketButton
-                id="luma-ticket-btn-header-mobile"
-                className="whitespace-nowrap !px-3 !py-2 !text-sm"
-              >
-                Ticket
-              </LumaTicketButton>
+              <LumaTicketButton id="luma-ticket-btn-header-mobile" />
               <div className="py-2 px-2">
                 <button
                   onClick={() => setIsSidebarOpen(true)}

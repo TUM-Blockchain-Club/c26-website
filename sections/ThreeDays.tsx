@@ -34,7 +34,7 @@ const ThreeDays = () => {
     <section className="flex w-full justify-center scroll-mt-24" id="programme">
       <div className="flex w-full max-w-4xl flex-col">
         <Text as="p" textType="small" className="eyebrow-tbc">
-          One ticket, three formats
+          2026 programme
         </Text>
         <Text textType={"sub_hero"} className="text-gradient mt-4">
           Three Days
@@ -68,10 +68,6 @@ const ThreeDays = () => {
             </div>
           ))}
         </div>
-
-        <Text as="p" textType="small" className="mt-5 text-faint">
-          One ticket covers all three days.
-        </Text>
       </div>
     </section>
   );

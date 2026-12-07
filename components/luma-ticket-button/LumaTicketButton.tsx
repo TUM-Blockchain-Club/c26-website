@@ -1,7 +1,7 @@
 "use client";
 
 import { Button } from "@/components/button";
-import type { ReactNode } from "react";
+import classNames from "classnames";
 import { useEffect, useState } from "react";
 
 const LUMA_EVENT_ID = "evt-9GgBM7ScK61zTbb";
@@ -91,41 +91,43 @@ function buildLumaUrl(attribution: AttributionParams) {
 export function LumaTicketButton({
   className,
   id,
-  children = "Buy Ticket",
 }: {
   className?: string;
   id: string;
-  children?: ReactNode;
 }) {
+  const buttonClass = classNames(
+    "w-fit whitespace-nowrap px-3 py-1.5 text-sm",
+    className,
+  );
   const [href, setHref] = useState<string | null>(null);
 
   useEffect(() => {
     setHref(buildLumaUrl(getCurrentAttribution()));
   }, []);
 
-  const trackTicketClick = () => {
-    window.plausible?.("Ticket Click");
-    window.fbq?.("track", "InitiateCheckout");
+  const trackEventClick = () => {
+    window.plausible?.("Event Link Click");
+    window.fbq?.("track", "ViewContent");
   };
 
   if (!href) {
     return (
-      <Button buttonType="cta" disabled className={className}>
-        {children}
+      <Button buttonType="cta" disabled className={buttonClass}>
+        See event
       </Button>
     );
   }
 
   return (
-    <Button buttonType="cta" asChild className={className}>
+    <Button buttonType="cta" asChild className={buttonClass}>
       <a
         id={id}
         href={href}
         target="_blank"
         rel="noopener noreferrer"
-        onClick={trackTicketClick}
+        onClick={trackEventClick}
       >
-        {children}
+        See event
       </a>
     </Button>
   );

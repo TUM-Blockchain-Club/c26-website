@@ -174,30 +174,13 @@ export default function DigitalAssetsDayPage() {
               </div>
             </section>
 
-            {/* Tickets */}
-            <section className="flex flex-col gap-8">
+            <section className="flex flex-col gap-5">
               <SectionHeader
-                eyebrow="Join us"
-                title="Tickets"
-                intro="The Digital Assets Day is Day 2 of the TUM Blockchain Conference 26 + Hackathon, so one conference ticket gets you into all of it."
+                eyebrow="Digital Assets Day 2026"
+                title="See you next year!"
+                intro="Thank you to everyone who joined us in Munich."
               />
-              <div className="card-blue flex flex-col gap-4 p-7">
-                <LumaTicketButton
-                  id="luma-ticket-btn-dad"
-                  className="btn-blue w-fit px-8 py-4 text-base font-bold"
-                >
-                  Get Tickets
-                </LumaTicketButton>
-                <Text
-                  as="p"
-                  textType="small"
-                  className="text-secondary max-w-xl"
-                >
-                  Your ticket covers the full conference and Hackathon, October
-                  29 to 31 in Munich. Bundesblock member? Reach out to the team
-                  below for discounts.
-                </Text>
-              </div>
+              <LumaTicketButton id="luma-ticket-btn-dad" className="btn-blue" />
             </section>
 
             {/* Contact */}

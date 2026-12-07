@@ -42,20 +42,10 @@ const Hero = () => {
             </div>
 
             <div className="flex max-w-xl flex-col items-center gap-5 text-center">
-              <Text
-                as="p"
-                textType="paragraph"
-                className="max-w-md text-secondary"
-              >
-                Born at TUM, one of Europe&apos;s leading universities. Built
-                for the entire blockchain ecosystem. Secure your spot.
+              <Text as="p" textType="sub_title" className="font-bold">
+                See you next year!
               </Text>
-              <LumaTicketButton
-                id="luma-ticket-btn-hero"
-                className="px-8 py-4 text-base font-black uppercase tracking-[0.06em] shadow-[0_0_24px_rgb(var(--color-text-rgb)/0.18)] md:px-10 md:py-5 md:text-lg"
-              >
-                Buy Tickets
-              </LumaTicketButton>
+              <LumaTicketButton id="luma-ticket-btn-hero" />
             </div>
           </div>
         </div>

@@ -222,30 +222,13 @@ export default function ConferenceDayPage() {
               </div>
             </section>
 
-            {/* Tickets */}
-            <section className="flex flex-col gap-8">
+            <section className="flex flex-col gap-5">
               <SectionHeader
-                eyebrow="Join us"
-                title="Tickets"
-                intro="One conference ticket covers all three days, October 29 to 31 in Munich."
+                eyebrow="Conference Day 2026"
+                title="See you next year!"
+                intro="Thank you to everyone who joined us in Munich."
               />
-              <div className="card-tbc-soft flex flex-col gap-4 p-7">
-                <LumaTicketButton
-                  id="luma-ticket-btn-conference-day"
-                  className="w-fit px-8 py-4 text-base font-bold"
-                >
-                  Get Tickets
-                </LumaTicketButton>
-                <Text
-                  as="p"
-                  textType="small"
-                  className="text-secondary max-w-xl"
-                >
-                  Day 1 is this conference day, Day 2 the Digital Assets Day by
-                  Bundesblock, and the Blockchain &amp; AI Hackathon runs from
-                  Day 2 into Day 3.
-                </Text>
-              </div>
+              <LumaTicketButton id="luma-ticket-btn-conference-day" />
             </section>
           </div>
         </Container>

@@ -1,6 +1,6 @@
 # Marketing Attribution
 
-The conference site intentionally does not add Google Analytics. Plausible remains the default privacy-friendly analytics layer for page views and ticket click events.
+The conference site intentionally does not add Google Analytics. Plausible remains the default privacy-friendly analytics layer for page views and event link clicks.
 
 ## Consent
 
@@ -13,13 +13,13 @@ Do not reintroduce the old CookieYes client key without reconfiguring CookieYes 
 After marketing consent, the site initializes Meta Pixel and sends:
 
 - `PageView` when the pixel is loaded.
-- `InitiateCheckout` when a visitor clicks the Luma ticket button.
+- `ViewContent` when a visitor clicks the Luma event button.
 
 Do not add Meta's `<noscript>` tracking image here because it would bypass the JavaScript consent gate. The pixel ID is `2626290637773063`.
 
 ## Luma UTM Forwarding
 
-The Luma ticket button reads and persists:
+The Luma event button reads and persists:
 
 - `utm_source`
 - `utm_medium`
@@ -27,7 +27,7 @@ The Luma ticket button reads and persists:
 - `utm_content`
 - `utm_term`
 
-The button appends those parameters to `https://luma.com/event/evt-9GgBM7ScK61zTbb` before sending visitors to Luma. QR redirect links should therefore send visitors to the conference site with UTM parameters so Luma can attribute checkout activity to the printed campaign source.
+The button appends those parameters to `https://luma.com/event/evt-9GgBM7ScK61zTbb` before sending visitors to Luma. QR redirect links should therefore send visitors to the conference site with UTM parameters so Luma can attribute visits to the printed campaign source.
 
 The Luma checkout script is intentionally not loaded. The CTA is a normal outbound link to Luma with UTM parameters, which avoids the embedded checkout overlay and keeps attribution explicit.
 
@@ -37,4 +37,4 @@ For campaign attribution, the redirect service currently emits URLs like:
 https://conference26.tum-blockchain.com/?utm_source=fly-01&utm_medium=qr&utm_campaign=flyer-2026&utm_content=fly-01
 ```
 
-The Luma button only calls `fbq("track", "InitiateCheckout")` when the visitor has accepted marketing cookies and the Meta Pixel has been loaded.
+The Luma button only calls `fbq("track", "ViewContent")` when the visitor has accepted marketing cookies and the Meta Pixel has been loaded.
