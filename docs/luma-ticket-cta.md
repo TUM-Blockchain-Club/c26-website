@@ -1,6 +1,6 @@
 # Luma event link
 
-After the 2026 conference, the header, homepage and programme-day pages use the compact “See event” button. It opens the original Luma event in a new tab once browser-side attribution is ready.
+After the 2026 conference, the header, homepage and programme-day pages use the shared “See event” button with a minimum height of 44 px. It opens the original Luma event in a new tab once browser-side attribution is ready.
 
 It forwards campaign attribution parameters to Luma:
 

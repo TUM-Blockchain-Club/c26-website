@@ -96,7 +96,7 @@ export function LumaTicketButton({
   id: string;
 }) {
   const buttonClass = classNames(
-    "w-fit whitespace-nowrap px-3 py-1.5 text-sm",
+    "inline-flex min-h-11 w-fit items-center justify-center whitespace-nowrap px-5 py-2.5 text-base",
     className,
   );
   const [href, setHref] = useState<string | null>(null);
