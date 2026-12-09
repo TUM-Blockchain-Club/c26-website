@@ -11,8 +11,8 @@ import { speakerLinksFrom } from "@/util/speakerPortraits";
 /** The agenda page, shared by /agenda and every session's own page, which
  * is the same agenda with that session's dialog open.
  *
- * The programme and the speakers are read from Strapi here, on the server,
- * and handed to the browser side of the agenda in one go. */
+ * The programme and the speakers are read from the committed CMS snapshot on
+ * the server and handed to the browser side of the agenda in one go. */
 export const AgendaPageBody = async ({
   initialSessionId,
 }: {

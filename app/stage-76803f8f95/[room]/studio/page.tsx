@@ -9,8 +9,6 @@ import {
 import { StageStudio } from "@/components/stage/StageStudio";
 import { STAGE_ROOMS, getStageSlots } from "@/components/stage/stageData";
 
-export const revalidate = 60;
-
 export const metadata: Metadata = {
   title: "Stage Studio, TUM Blockchain Conference 26",
   robots: { index: false, follow: false },

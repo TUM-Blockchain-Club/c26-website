@@ -4,11 +4,7 @@ import { useVersionCheck } from "@/hooks/useVersion";
 import React, { useEffect, useState } from "react";
 import { Container } from "@/components/container";
 import { Text } from "@/components/text";
-import {
-  Session,
-  Stages,
-  Speaker,
-} from "@/components/service/contentStrapi_static";
+import { Session, Stages, Speaker } from "@/components/service/cmsArchive25";
 import Image from "next/image";
 import { contentfulImageLoader } from "@/util/contentfulImageLoader";
 import { Link } from "@/components/link";

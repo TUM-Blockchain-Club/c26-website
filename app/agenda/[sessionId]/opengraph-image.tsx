@@ -22,10 +22,6 @@ export const alt = "Session at the TUM Blockchain Conference 26";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
-// A literal, because Next reads segment config statically. Keep it in step
-// with the cache lifetime in components/service/conference26.ts.
-export const revalidate = 60;
-
 export const generateStaticParams = async () =>
   (await getAgendaTalks()).map((t) => ({ sessionId: t.id }));
 
@@ -55,12 +51,12 @@ const dataUrl = async (path: string, type: string) =>
   `data:${type};base64,${(await readFile(path)).toString("base64")}`;
 
 /**
- * A portrait, whether it comes from Strapi or from the copy in `public`.
+ * Reads a speaker portrait from `public/` and encodes it as a data URL.
  *
- * Satori cannot load a URL itself, so the bytes have to be inlined either
- * way. The type comes from the file rather than being assumed: the portraits
- * are a mix of JPEG, PNG and WebP, and declaring the wrong one leaves the
- * preview with a blank circle.
+ * Satori cannot load a URL itself, so the bytes have to be inlined. The type
+ * comes from the file extension rather than being assumed: the portraits are a
+ * mix of JPEG, PNG and WebP, and declaring the wrong one leaves the preview
+ * with a blank circle.
  */
 const MIME: Record<string, string> = {
   jpg: "image/jpeg",
@@ -74,13 +70,8 @@ const MIME: Record<string, string> = {
 const portraitDataUrl = async (photo: string) => {
   const ext = photo.split("?")[0].split(".").pop()?.toLowerCase() ?? "";
   const type = MIME[ext] ?? "image/jpeg";
-  if (!photo.startsWith("http"))
-    return dataUrl(fromRoot("public", photo), type);
   try {
-    const res = await fetch(photo);
-    if (!res.ok) throw new Error(`${res.status}`);
-    const buffer = Buffer.from(await res.arrayBuffer());
-    return `data:${res.headers.get("content-type") ?? type};base64,${buffer.toString("base64")}`;
+    return await dataUrl(fromRoot("public", photo), type);
   } catch (err) {
     console.error(`[og] portrait ${photo} could not be loaded:`, err);
     return undefined;

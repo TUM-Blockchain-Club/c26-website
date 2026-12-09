@@ -1,6 +1,5 @@
 import {
   getAgendaEntries,
-  getConvertedSlides,
   getSpeakers,
   getSponsors,
 } from "@/components/service/conference26";
@@ -33,8 +32,6 @@ export type StagePerson = {
   remote?: boolean;
 };
 
-/** One slot on a stage, as the display needs it: absolute times, so the
- * browser can compare them against its own clock. */
 /** A sponsor's logo, with whether its dark ink needs a white plate. */
 export type StageSponsor = {
   name: string;
@@ -43,6 +40,8 @@ export type StageSponsor = {
   light: boolean;
 };
 
+/** One slot on a stage, as the display needs it: absolute times, so the
+ * browser can compare them against its own clock. */
 export type StageSlot = {
   id: string;
   kind: "talk" | "break";
@@ -63,14 +62,9 @@ export type StageSlot = {
   trackSponsors?: { name: string; src: string; light: boolean }[];
   /** Every sponsor, where the screen thanks them. */
   sponsors?: StageSponsor[];
-  /** This year's programme in numbers, counted from Strapi, for the opening
-   * ceremony only. */
+  /** This year's programme in numbers, counted from the committed CMS
+   * snapshot, for the opening ceremony only. */
   facts?: { sessions: number; speakers: number; sponsors: number };
-  /** Slides from Strapi that the screen can show: PDFs and images. */
-  slides?: { src: string; kind: "pdf" | "image"; name: string }[];
-  /** Files on the session the screen cannot show (PowerPoint, Keynote…);
-   * the studio asks for a PDF export instead. */
-  slidesSkipped?: string[];
 };
 
 /**
@@ -94,11 +88,10 @@ const clock = (ms: number) => {
 const OPEN_ENDED_MIN = 30;
 
 export const getStageSlots = async (room: StageRoom): Promise<StageSlot[]> => {
-  const [entries, speakers, sponsors, converted] = await Promise.all([
-    getAgendaEntries({ withSlides: true }),
+  const [entries, speakers, sponsors] = await Promise.all([
+    getAgendaEntries(),
     getSpeakers(),
     getSponsors(),
-    getConvertedSlides(),
   ]);
   const byTrack = new Map<string, StageSlot["trackSponsors"]>();
   for (const sp of sponsors) {
@@ -144,29 +137,6 @@ export const getStageSlots = async (room: StageRoom): Promise<StageSlot[]> => {
       title: e.title ?? "To be announced",
       ...(e.format ? { format: e.format } : {}),
       ...(e.track ? { track: e.track } : {}),
-      ...(() => {
-        // PDFs and images show as they are; PowerPoint, Keynote and ODP show
-        // as the PDF the convert-slides workflow made of them, in the same
-        // place in the order. Anything else is listed for the studio.
-        const files: NonNullable<StageSlot["slides"]> = [];
-        const skipped: string[] = [];
-        for (const f of e.slides ?? []) {
-          const pdf = f.mime === "application/pdf" || /\.pdf$/i.test(f.name);
-          const made = f.hash ? converted.get(f.hash) : undefined;
-          if (pdf || f.mime.startsWith("image/"))
-            files.push({
-              src: f.src,
-              kind: pdf ? "pdf" : "image",
-              name: f.name,
-            });
-          else if (made) files.push({ src: made, kind: "pdf", name: f.name });
-          else skipped.push(f.name);
-        }
-        return {
-          ...(files.length ? { slides: files } : {}),
-          ...(skipped.length ? { slidesSkipped: skipped } : {}),
-        };
-      })(),
       ...(e.track && byTrack.get(e.track)
         ? { trackSponsors: byTrack.get(e.track) }
         : {}),
@@ -198,8 +168,8 @@ export const getStageSlots = async (room: StageRoom): Promise<StageSlot[]> => {
   slots.sort((a, b) => a.start - b.start || a.end - b.end);
   const opening = slots.find((sl) => sl.id === OPENING_SESSION);
   if (opening) {
-    // Counted, not claimed: every talk, panel and keynote on the agenda, the
-    // distinct people on them and the sponsors listed in Strapi.
+    // Counted from the committed CMS snapshot: every talk, panel and keynote on
+    // the agenda, the distinct people on them, and the sponsors.
     const talks = entries.filter((e) => e.kind === "talk");
     const people = new Set(
       talks.flatMap((e) => peopleOf(e).map((p) => bareName(p.name))),

@@ -11,8 +11,6 @@ import { Container } from "@/components/container";
 import { Text } from "@/components/text";
 import { STAGE_ROOMS, getStageSlots } from "@/components/stage/stageData";
 
-export const revalidate = 60;
-
 const DAY_NAMES: Record<string, string> = {
   "2026-10-29": "Thu 29 Oct",
   "2026-10-30": "Fri 30 Oct",
@@ -78,7 +76,7 @@ export default async function StageIndexPage() {
                 Assets Day runs in blue throughout. Nothing moves on its own:
                 every step is one press of → or the clicker. While a speaker
                 presents, switch the projector to their laptop and come back
-                here afterwards. Changes in Strapi appear within a minute.
+                here afterwards.
               </Text>
             </div>
 

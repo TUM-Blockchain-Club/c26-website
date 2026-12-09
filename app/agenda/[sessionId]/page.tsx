@@ -18,14 +18,6 @@ import { HACKATHON_AGENDA_URL } from "@/constants/Links";
  */
 type Props = { params: Promise<{ sessionId: string }> };
 
-// A literal, because Next reads segment config statically. Keep it in step
-// with the cache lifetime in components/service/conference26.ts.
-export const revalidate = 60;
-
-// A session added in Strapi after the last build is rendered on first request
-// rather than 404ing until someone deploys.
-export const dynamicParams = true;
-
 // Hackathon sessions are not prebuilt: their page sends people on to the
 // Hackathon's own agenda, see below.
 export const generateStaticParams = async () =>

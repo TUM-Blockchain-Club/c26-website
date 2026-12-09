@@ -5,15 +5,9 @@ import { SpeakerApplicationForm } from "@/components/brand/SpeakerApplicationFor
 import { pastSpeakers } from "@/constants/PastSpeakers";
 import { getSpeakers } from "@/components/service/conference26";
 
-/** Rebuilt in the background once the cached list is older than this, so a
- * speaker added in Strapi appears without a deploy. */
-// A literal, because Next reads segment config statically. Keep it in step
-// with the cache lifetime in components/service/conference26.ts.
-export const revalidate = 60;
-
 const SpeakersPage = async () => {
-  // This year's speakers come from Strapi, ordered by the priority field,
-  // which is the editorial order. Last year's are a static list.
+  // This year's speakers come from the committed CMS snapshot, ordered by
+  // priority (editorial order). Last year's are a static list.
   const speakers26 = await getSpeakers();
   const filteredSpeakers = pastSpeakers;
 

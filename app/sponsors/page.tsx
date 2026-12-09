@@ -13,10 +13,6 @@ export const metadata: Metadata = {
     "The companies backing the TUM Blockchain Conference 26, and the communities and outlets helping spread the word.",
 };
 
-// The community partners come from Strapi, so re-render hourly to pick up
-// new ones without a redeploy (the same cadence as the media portal).
-export const revalidate = 3600;
-
 const SponsorsPage = () => (
   <div className="flex justify-center">
     <main className="w-full max-w-7xl pt-page-pt lg:pt-0 z-20 pb-40">

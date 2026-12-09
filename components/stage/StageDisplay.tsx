@@ -8,14 +8,14 @@ import {
   useRef,
   useState,
 } from "react";
-import { useRouter, useSearchParams } from "next/navigation";
+import { useSearchParams } from "next/navigation";
 import type {
   StagePerson,
   StageSlot,
   StageSponsor,
 } from "@/components/stage/stageData";
 import { playIntroSting } from "@/components/stage/introSound";
-import { DeckPage, RemotePage, openRemote } from "@/components/stage/DeckPage";
+import { DeckPage } from "@/components/stage/DeckPage";
 import {
   OPENING_CSS,
   OPENING_IMAGES,
@@ -59,7 +59,6 @@ const INTRO_MS = 8200;
 /** How long a scene takes to fade out when the next one comes. */
 const LEAVE_MS = 350;
 const COUNTDOWN_FROM_MS = 30 * 60 * 1000;
-const REFRESH_MS = 60 * 1000;
 
 const BRAND = {
   conference: {
@@ -159,12 +158,11 @@ type CueKind =
   | "break"
   | "wrap"
   | "closing";
-/** Where a slide cue comes from: the studio PDF on this computer, or a
- * file uploaded on the session in Strapi. */
+/** Where a slide cue comes from: a studio PDF uploaded on this computer, or
+ * the built-in opening ceremony deck. */
 type DeckRef =
   | { from: "local"; page: number }
-  | { from: "opening"; slide: OpeningSlideId; page: number }
-  | { from: "strapi"; src: string; kind: "pdf" | "image"; page: number };
+  | { from: "opening"; slide: OpeningSlideId; page: number };
 type Cue = {
   kind: CueKind;
   slot: StageSlot;
@@ -191,10 +189,9 @@ const CLOSING_PAGES = 24;
 const buildCues = (
   slots: StageSlot[],
   decks: Map<string, DeckMeta>,
-  pdfPages: Map<string, number>,
   roomSlug: string,
 ): Cue[] => {
-  const cues = buildSessionCues(slots, decks, pdfPages);
+  const cues = buildSessionCues(slots, decks);
   // The day ends on a thank-you to the sponsors after its last session.
   const last = slots[slots.length - 1];
   if (last) cues.push({ kind: "wrap", slot: last, key: `${last.id}:wrap` });
@@ -214,29 +211,19 @@ const buildCues = (
 const buildSessionCues = (
   slots: StageSlot[],
   decks: Map<string, DeckMeta>,
-  pdfPages: Map<string, number>,
 ): Cue[] =>
   slots.flatMap((slot): Cue[] => {
     if (slot.kind === "break")
       return [{ kind: "break", slot, key: `${slot.id}:break` }];
-    // A PDF uploaded in the studio on this computer wins; otherwise the
-    // files uploaded on the session in Strapi, in their order.
+    // A PDF uploaded in the studio on this computer supplies the slide cues;
+    // talks without a local deck keep the photo slide as fallback.
     const local = decks.get(slot.id)?.pages ?? 0;
     const refs: DeckRef[] = local
       ? Array.from({ length: local }, (_, i) => ({
           from: "local" as const,
           page: i + 1,
         }))
-      : (slot.slides ?? []).flatMap((f): DeckRef[] =>
-          f.kind === "image"
-            ? [{ from: "strapi", src: f.src, kind: "image", page: 1 }]
-            : Array.from({ length: pdfPages.get(f.src) ?? 0 }, (_, i) => ({
-                from: "strapi" as const,
-                src: f.src,
-                kind: "pdf" as const,
-                page: i + 1,
-              })),
-        );
+      : [];
     // The opening ceremony brings its own slides when nothing was uploaded.
     if (!refs.length && slot.id === OPENING_SESSION)
       refs.push(
@@ -366,7 +353,6 @@ export const StageDisplay = ({
   rooms: { slug: string; room: string; dad: string }[];
   slots: StageSlot[];
 }) => {
-  const router = useRouter();
   const { now, rehearsal, speed } = useStageClock();
   const storageKey = `c26-stage-cue-${roomSlug}`;
   const [decks, setDecks] = useState<Map<string, DeckMeta>>(new Map());
@@ -401,31 +387,9 @@ export const StageDisplay = ({
       saved.day ? slots.filter((sl) => dayOf(sl.start) === saved.day) : slots,
     [slots, saved.day],
   );
-  // Page counts of the Strapi PDFs for the chosen day, read once each.
-  const [pdfPages, setPdfPages] = useState<Map<string, number>>(new Map());
-  useEffect(() => {
-    let cancelled = false;
-    const srcs = [
-      ...new Set(
-        daySlots.flatMap((sl) =>
-          (sl.slides ?? []).filter((f) => f.kind === "pdf").map((f) => f.src),
-        ),
-      ),
-    ];
-    void Promise.all(
-      srcs.map(
-        async (src) => [src, (await openRemote(src))?.numPages ?? 0] as const,
-      ),
-    ).then((pairs) => {
-      if (!cancelled) setPdfPages(new Map(pairs));
-    });
-    return () => {
-      cancelled = true;
-    };
-  }, [daySlots]);
   const cues = useMemo(
-    () => buildCues(daySlots, decks, pdfPages, roomSlug),
-    [daySlots, decks, pdfPages, roomSlug],
+    () => buildCues(daySlots, decks, roomSlug),
+    [daySlots, decks, roomSlug],
   );
   const [introRun, setIntroRun] = useState(0);
   const startedRef = useRef(false);
@@ -468,13 +432,6 @@ export const StageDisplay = ({
       }),
     [storageKey],
   );
-
-  // Fresh programme from Strapi every minute. The cue is kept by its key, so
-  // an edit to a title or a speaker updates the screen without moving it.
-  useEffect(() => {
-    const id = window.setInterval(() => router.refresh(), REFRESH_MS);
-    return () => window.clearInterval(id);
-  }, [router]);
 
   const index = useMemo(() => {
     const i = saved.key ? cues.findIndex((c) => c.key === saved.key) : -1;
@@ -695,7 +652,6 @@ export const StageDisplay = ({
       for (const p of sl.people) if (p.photo) srcs.add(p.photo);
       for (const sp of sl.trackSponsors ?? []) srcs.add(sp.src);
       for (const sp of sl.sponsors ?? []) srcs.add(sp.src);
-      for (const f of sl.slides ?? []) if (f.kind === "image") srcs.add(f.src);
     }
     for (const c of cues)
       if (c.kind === "closing" && c.page)
@@ -913,16 +869,6 @@ export const StageDisplay = ({
           sessionId={cue.slot.id}
           page={cue.deck.page}
           version={decks.get(cue.slot.id)?.updatedAt ?? 0}
-        />
-      )}
-      {cue?.kind === "deck" && cue.deck?.from === "strapi" && (
-        <RemotePage
-          // One canvas per file: the next page is drawn off screen and
-          // swapped in, so the old page stays until the new one is ready.
-          key={cue.deck.src}
-          src={cue.deck.src}
-          kind={cue.deck.kind}
-          page={cue.deck.page}
         />
       )}
 

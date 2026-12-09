@@ -1,7 +1,4 @@
 export const dynamic = "force-static";
-// Re-render every 10 minutes so newly published Strapi content (community
-// partners) appears without a redeploy.
-export const revalidate = 600;
 
 import Sparkle from "@/components/Sparkle";
 import { Container } from "@/components/container";

@@ -42,7 +42,7 @@ const EVENTS = [
 
 /** The Hackathon's schedule is published on the Hackathon site only, so it
  * has one source of truth. Its entry in the event list links there, red like
- * its logo, and any Hackathon session in Strapi is left out of this feed. */
+ * its logo, and any Hackathon session in the snapshot is left out of this feed. */
 const HACKATHON = { label: "Hackathon", dot: "bg-red-500" };
 
 type EventKey = (typeof EVENTS)[number]["key"];
@@ -62,9 +62,8 @@ const TRACK_GROUPS = [
 ].filter((g) => g.tracks.length > 0);
 
 export const Agenda: React.FC<AgendaProps> = ({ initialSessionId }) => {
-  // The programme comes from Strapi, fetched by the page and handed down
-  // through AgendaDataProvider, so the filters below work on whatever is
-  // published right now.
+  // The programme comes from the committed CMS snapshot, loaded by the page
+  // and handed down through AgendaDataProvider.
   const agendaEntries = useAgendaEntries();
   const [titleFilter, setTitleFilter] = useState<string>("");
   const [eventFilter, setEventFilter] = useState<EventKey>();

@@ -52,7 +52,7 @@ export const OPENING_IMAGES = [
    2025: this site (sections/Statistic.tsx, Venue.tsx), House of
    Communication, 1,200+ attendees, 125+ speakers, 18 sponsors; the 2025
    manifesto calls it the 3rd iteration, so 2023 was the 1st.
-   2026: counted live from Strapi. */
+   2026: counted from the committed CMS snapshot. */
 type Fact = { value: string; label: string };
 type Year = {
   id: OpeningSlideId;

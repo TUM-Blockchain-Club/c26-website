@@ -10,10 +10,6 @@ import { Suspense } from "react";
 import { StageDisplay } from "@/components/stage/StageDisplay";
 import { STAGE_ROOMS, getStageSlots } from "@/components/stage/stageData";
 
-// Same lifetime as the agenda, so an edit in Strapi reaches the screen within
-// a minute; the display also asks for a refresh every minute.
-export const revalidate = 60;
-
 export const metadata: Metadata = {
   title: "Stage Screen, TUM Blockchain Conference 26",
   robots: { index: false, follow: false },

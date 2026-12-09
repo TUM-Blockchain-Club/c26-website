@@ -4,7 +4,7 @@ import { Container } from "@/components/container";
 import { Text } from "@/components/text";
 import { WorkshopsContainer } from "@/components/workshops/WorkshopsContainer";
 import { workshopItems } from "@/constants/WorkshopData";
-import { fetchWorkshops, Workshop } from "@/components/service/contentStrapi";
+import { fetchWorkshops, Workshop } from "@/components/service/cmsContent";
 import { notFound } from "next/navigation";
 
 export default async function Workshops() {

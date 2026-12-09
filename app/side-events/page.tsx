@@ -3,12 +3,6 @@ import { SideEventList } from "@/components/event/SideEventList";
 import { Text } from "@/components/text";
 import ScheduleOverview from "@/components/schedule/ScheduleOverview";
 
-/** Rebuilt in the background once the cached list is older than this, so an
- * event added in Strapi appears without a deploy. */
-// A literal, because Next reads segment config statically. Keep it in step
-// with the cache lifetime in components/service/conference26.ts.
-export const revalidate = 60;
-
 export default function SideEvents() {
   return (
     <div className={"overflow-x-hidden"}>
