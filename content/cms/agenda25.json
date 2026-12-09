@@ -1,0 +1,1858 @@
+[
+  {
+    "id": 1,
+    "documentId": "tk7bxigkbmgr46v0gpfps6nw",
+    "title": "TBC'25: Opening Ceremony",
+    "track": "TBC'25",
+    "type": "Talk",
+    "startTime": "2025-09-11T07:30:00+00:00",
+    "endTime": "2025-09-11T07:45:00+00:00",
+    "room": "Lab Lounge",
+    "description": "Official opening of the TUM Blockchain Conference 2025",
+    "speakers": {
+      "speaker_1": "Gopi Mehta",
+      "speaker_2": "Eva Freiberger"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-04T13:32:06.104+00:00",
+    "updatedAt": "2025-09-07T14:20:45.011+00:00",
+    "publishedAt": "2025-09-07T14:20:45.019+00:00"
+  },
+  {
+    "id": 2,
+    "documentId": "uq1rxacj4du6q430odrzcih6",
+    "title": "Mythbusting MPC: CoSNARKs, Friendly Hashes, and Private Shared State",
+    "track": "Research",
+    "type": "Talk",
+    "startTime": "2025-09-11T07:45:00+00:00",
+    "endTime": "2025-09-11T08:20:00+00:00",
+    "room": "Stage 1",
+    "description": "We are discussing common misconceptions around practical secure multiparty computation, and outline recent and ongoing work towards private shared state systems.",
+    "speakers": {
+      "speaker_1": "Christian Rechberger"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T14:17:33.23+00:00",
+    "updatedAt": "2025-09-06T09:33:02.666+00:00",
+    "publishedAt": "2025-09-06T09:33:02.683+00:00"
+  },
+  {
+    "id": 3,
+    "documentId": "m8p4kjxxxxt5kb5elholok3o",
+    "title": "TBC'25: Opening Talk ",
+    "track": "TBC'25",
+    "type": "Talk",
+    "startTime": "2025-09-11T08:00:00+00:00",
+    "endTime": "2025-09-11T08:30:00+00:00",
+    "room": "Stage 3",
+    "description": null,
+    "speakers": {
+      "speaker_1": "Paul Brody"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T14:00:06.796+00:00",
+    "updatedAt": "2025-09-07T14:20:53.29+00:00",
+    "publishedAt": "2025-09-07T14:20:53.306+00:00"
+  },
+  {
+    "id": 4,
+    "documentId": "xhg5fk4uoxsqn33ec52nu6dc",
+    "title": "Building the World Ledger - Report",
+    "track": "Education",
+    "type": "Talk",
+    "startTime": "2025-09-11T08:00:00+00:00",
+    "endTime": "2025-09-11T08:30:00+00:00",
+    "room": "Stage 2",
+    "description": "Based on our new report, this presentation outlines Ethereum’s evolution since 2015 into the leading smart contract platform, powering DeFi, NFTs, DAOs and RWAs. Now entering its next wave of scaling and adoption.",
+    "speakers": {
+      "speaker_1": "Lorenz Lehmann"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-28T19:43:12.08+00:00",
+    "updatedAt": "2025-09-10T15:10:17.574+00:00",
+    "publishedAt": "2025-09-10T15:10:17.582+00:00"
+  },
+  {
+    "id": 5,
+    "documentId": "tpz5tuxdm8lscmpz6qrz6ao4",
+    "title": "SNARKs from Functional Commitments",
+    "track": "Research",
+    "type": "Talk",
+    "startTime": "2025-09-11T08:25:00+00:00",
+    "endTime": "2025-09-11T09:00:00+00:00",
+    "room": "Stage 1",
+    "description": "I will present a paradigm to build a SNARK from a Functional IOP and a Functional Commitment (capturing almost all SNARKs, particularly optimized SNARKs in-the-wild), as well as a security analysis which closes a key security gap from prior works.",
+    "speakers": {
+      "speaker_1": "Christian Knabenhans"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T14:20:01.625+00:00",
+    "updatedAt": "2025-09-01T20:59:19.891+00:00",
+    "publishedAt": "2025-09-01T20:59:19.898+00:00"
+  },
+  {
+    "id": 6,
+    "documentId": "qe9f2vvx1khyc2upru66pd4f",
+    "title": "Bring Your Ideas for Next-generation, Resilient Applications on Polkadot",
+    "track": "Workshop",
+    "type": "Workshop",
+    "startTime": "2025-09-11T08:30:00+00:00",
+    "endTime": "2025-09-11T09:30:00+00:00",
+    "room": "Workshop Room",
+    "description": "Learn how to turn your web3 ideas into strong hackathon-ready projects with Polkadot. Join Sacha and Denis for a hands-on workshop, then get expert support at the Polkadot booth to take your ideas further.",
+    "speakers": {
+      "speaker_1": "Sacha Lansky",
+      "speaker_2": "Denis Pisarev"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T20:44:13.821+00:00",
+    "updatedAt": "2025-09-10T16:51:39.607+00:00",
+    "publishedAt": "2025-09-10T16:51:39.615+00:00"
+  },
+  {
+    "id": 7,
+    "documentId": "lpb4eq3ttpx1mnqwnnml5es0",
+    "title": "Analyzing the Crime Scene with Onchain Fingerprints",
+    "track": "Regulation",
+    "type": "Talk",
+    "startTime": "2025-09-11T08:35:00+00:00",
+    "endTime": "2025-09-11T09:00:00+00:00",
+    "room": "Stage 3",
+    "description": "A deep dive into how onchain analytics trace criminal activity, support investigations, and help governments build safer digital asset ecosystems.",
+    "speakers": {
+      "speaker_1": "Matthias Bauer-Langgartner"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T20:29:10.662+00:00",
+    "updatedAt": "2025-09-07T20:11:09.935+00:00",
+    "publishedAt": "2025-09-07T20:11:09.942+00:00"
+  },
+  {
+    "id": 8,
+    "documentId": "wf2etls80fnkjdjraiupwxgp",
+    "title": "Consensus in Low-Latency Blockchains",
+    "track": "Education",
+    "type": "Talk",
+    "startTime": "2025-09-11T08:35:00+00:00",
+    "endTime": "2025-09-11T09:00:00+00:00",
+    "room": "Stage 2",
+    "description": "This talk introduces the fundamentals of consensus and examines how modern blockchains achieve low latency through different design choices. We will explore two representative protocols—Jolteon (chain-based) and Mysticeti (DAG-based)—to illustrate the principles and trade-offs behind consensus.",
+    "speakers": {
+      "speaker_1": "Nikita Polianskii"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-28T19:45:37.451+00:00",
+    "updatedAt": "2025-09-07T21:46:08.362+00:00",
+    "publishedAt": "2025-09-07T21:46:26.071+00:00"
+  },
+  {
+    "id": 9,
+    "documentId": "dww6jqtkkfoio9blrs8x6km0",
+    "title": "Privacy Without Paranoia: MPC as a Building Block in the Age of Decentralization",
+    "track": "Education",
+    "type": "Talk",
+    "startTime": "2025-09-11T09:05:00+00:00",
+    "endTime": "2025-09-11T09:30:00+00:00",
+    "room": "Stage 2",
+    "description": "Secure Multiparty Computation (MPC) enables privacy-preserving collaboration without revealing inputs. This talk introduces MPC’s core ideas and its potential as a foundational tool for secure computation in decentralized systems.",
+    "speakers": {
+      "speaker_1": "Nina Schwanke"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T14:14:49.07+00:00",
+    "updatedAt": "2025-09-11T08:16:15.188+00:00",
+    "publishedAt": "2025-09-11T08:16:15.202+00:00"
+  },
+  {
+    "id": 10,
+    "documentId": "rv2p70h459k4a2sffsqn8qjj",
+    "title": "Tokenzation- climbing up the plateau of productivity",
+    "track": "Ecosystem",
+    "type": "Panel Discussion",
+    "startTime": "2025-09-11T09:05:00+00:00",
+    "endTime": "2025-09-11T09:50:00+00:00",
+    "room": "Stage 3",
+    "description": "Panel discussion regarding Tokenization and the real world use cases happening right now involving major financial institutions",
+    "speakers": {
+      "speaker_1": "Rafael Kaaz",
+      "speaker_2": "Christoph Hock",
+      "speaker_3": "Christian Forma",
+      "speaker_4": "Dr. Miguel Vaz"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T15:31:05.809+00:00",
+    "updatedAt": "2025-09-10T21:03:15.304+00:00",
+    "publishedAt": "2025-09-10T21:03:15.325+00:00"
+  },
+  {
+    "id": 11,
+    "documentId": "zq4wtqq7lonrfml59onidz5w",
+    "title": "On Extractability of Pairing-Based Polynomial Commitments",
+    "track": "Research",
+    "type": "Talk",
+    "startTime": "2025-09-11T09:05:00+00:00",
+    "endTime": "2025-09-11T09:40:00+00:00",
+    "room": "Stage 1",
+    "description": "The extractability of pairing-based commitments, crucial for the security of many zk-SNARKS, was unresolved until recently. I will present our results establishing extractability for the standard KZG family, including optimized multivariate variants.",
+    "speakers": {
+      "speaker_1": "Pavel Hubáček"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T14:26:55.072+00:00",
+    "updatedAt": "2025-09-01T20:55:02.282+00:00",
+    "publishedAt": "2025-09-01T20:55:02.289+00:00"
+  },
+  {
+    "id": 12,
+    "documentId": "okbf23oodwd4c9wp748e529a",
+    "title": "Demystifying 𝒫𝔩𝔬𝔫𝒦: A Hands-on Tutorial Framework for Zero-Knowledge Education",
+    "track": "Education",
+    "type": "Talk",
+    "startTime": "2025-09-11T09:35:00+00:00",
+    "endTime": "2025-09-11T10:00:00+00:00",
+    "room": "Stage 2",
+    "description": "Zero-knowledge proofs (ZKPs) have rapidly evolved from theoretical cryptographic\nconstructions into practical systems underpinning many leading blockchain and\nprivacy-preserving technologies. Among these, the 𝒫𝔩𝔬𝔫𝒦 protocol has emerged as\none of the most influential zk-SNARKs, both as a deployed proof system and as a\nfoundation for numerous optimizations and derivatives (such as TurboPlonk,\nUltraPlonk and HyperPlonk among others). Yet, despite its wide adoption,\n𝒫𝔩𝔬𝔫𝒦 remains notoriously difficult to understand. On one hand, while the\noriginal PLONK paper is mathematically rigorous, it presents selector\npolynomials, wiring permutations, quotient tests, random challenges, and KZG\ncommitments with little accompanying guidance, making it difficult for\nnewcomers to build intuition. On the other hand, modern implementations such as\nHalo2 have already diverged from the original presentation, introducing\nengineering optimizations and generalizations that obscure the underlying\nalgebraic structure. Students and practitioners thus face a tension: the theory\nis too abstract, while the implementations are too optimized. This leaves a gap\nfor those seeking to truly understand how the pieces of 𝒫𝔩𝔬𝔫𝒦 fit together.\n\nTo address this gap, we have developed and open-sourced a comprehensive,\nhands-on tutorial that demystifies 𝒫𝔩𝔬𝔫𝒦 through a carefully designed running\nexample. A key challenge in designing such material was to select an example\nthat is small enough to be readable and tractable, while still realistic enough\nto reflect the true algebraic setting of deployed systems. Our tutorial\ntherefore builds on circuits that are minimal yet non-trivial, and uses\nrealistic parameters such as the BN254 curve and pairings, avoiding the extreme\nsimplifications often found in introductory accounts. This ensures that\nlearners practice with the same mathematical objects used in real-world\ndeployments, while still being able to follow the protocol end to end.\n\nThe tutorial guides learners from simple arithmetic circuits all the way to a\nfull non-interactive Fiat–Shamir proof. Along the way, participants build\nexplicit tables of intermediate values, interpolate low-degree polynomials over\nthe BN254 field, encode gate and wiring constraints, and perform both\ndeterministic and probabilistic zero-tests. A central pedagogical goal was not\njust to “show solutions” but to let learners actively solve exercises\nthemselves. Each section is broken into incremental exercises with associated\ntest cases, enabling students to check their own progress and build confidence\nbefore moving forward. This interactive structure turns what could be a passive\nreading experience into an engaging, problem-solving journey.\n\nThe tutorial has already been deployed in an academic context, specifically in\na graduate-level course on zero-knowledge proofs at the Technical University of\nMunich (TUM), where it served as a practical complement to lectures on advanced\nproof systems. Student feedback highlighted that the structured, incremental\nnature of the exercises allowed them to internalize concepts that would\notherwise remain opaque when reading only research papers or codebases. The\nmaterial is openly available at https://plonk.zksecurity.xyz, enabling\nreproducibility, reuse, and extension by the broader community.\n\nOur contribution is therefore pedagogical and methodological: rather than\nproposing a new protocol, we propose a new way of learning one. By exposing the\nalgebraic building blocks in a progressive manner, carefully balancing\nsimplicity with realism, and enabling self-directed exploration through\nexercises and test cases, we make 𝒫𝔩𝔬𝔫𝒦 accessible to both newcomers and\npractitioners who wish to deepen their understanding. Beyond 𝒫𝔩𝔬𝔫𝒦 itself, the\ntutorial demonstrates a framework for teaching ZKPs that could be extended to\nother protocols, helping to bridge the gap between abstract cryptographic\npapers and optimized production implementations. In doing so, we hope to lower\nthe barrier to entry for researchers, engineers, and students, contributing to\nthe wider adoption and secure deployment of ZKPs in practice.",
+    "speakers": {
+      "speaker_1": "Martín Ochoa"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T14:16:05.098+00:00",
+    "updatedAt": "2025-09-11T08:18:43.564+00:00",
+    "publishedAt": "2025-09-11T08:18:43.579+00:00"
+  },
+  {
+    "id": 13,
+    "documentId": "dk8ftpgqix1dlumvyfm9ff8n",
+    "title": "Binius: Binary Proofs for Bitwise Operations",
+    "track": "Research",
+    "type": "Talk",
+    "startTime": "2025-09-11T09:45:00+00:00",
+    "endTime": "2025-09-11T10:20:00+00:00",
+    "room": "Stage 1",
+    "description": "I present the state-of-the-art techniques for ZK-SNARKs heavy in bitwise operations, using binary fields and multilinear polynomials. I discuss my team's research into fast polynomial commitments, lessons from implementation, and current bottlenecks.",
+    "speakers": {
+      "speaker_1": "Jim Posen"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T14:28:15.694+00:00",
+    "updatedAt": "2025-09-01T20:42:43.493+00:00",
+    "publishedAt": "2025-09-01T20:42:43.5+00:00"
+  },
+  {
+    "id": 14,
+    "documentId": "zdud8nqsdgq5ipuriyi4mq4k",
+    "title": "Commercial Bank Money Token - A New Contender?",
+    "track": "Regulation",
+    "type": "Talk",
+    "startTime": "2025-09-11T09:55:00+00:00",
+    "endTime": "2025-09-11T10:25:00+00:00",
+    "room": "Stage 3",
+    "description": "The German bank associations have come up with a new concept for digital payments - the commercial bank money token (CBMT). What is that, what are the advantages, and could it be a contender for the \"digital money of the future\"?",
+    "speakers": {
+      "speaker_1": "Prof. Dr. Philipp Maume, S.J.D. (La Trobe)"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T18:16:52.542+00:00",
+    "updatedAt": "2025-09-10T12:07:11.922+00:00",
+    "publishedAt": "2025-09-10T12:07:11.934+00:00"
+  },
+  {
+    "id": 15,
+    "documentId": "q5w0nx2ftj2ow4ftd3tpckc6",
+    "title": "Becoming a Base Builder - build your first onchain mini-app",
+    "track": "Workshop",
+    "type": "Workshop",
+    "startTime": "2025-09-11T10:00:00+00:00",
+    "endTime": "2025-09-11T11:00:00+00:00",
+    "room": "Workshop Room",
+    "description": "Join this workshop to see how Base empowers builders to launch apps, grow businesses, and earn onchain. \n\nGet inspired by Base projects, learn about Base support programs for new builders, and start earning by creating your first mini‑app on Base.",
+    "speakers": {
+      "speaker_1": "Axel Mitbauer"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T20:46:00.699+00:00",
+    "updatedAt": "2025-09-01T20:46:00.699+00:00",
+    "publishedAt": "2025-09-01T20:46:00.716+00:00"
+  },
+  {
+    "id": 16,
+    "documentId": "uanhvxrfzo5r72ms45y70wc6",
+    "title": "Introduction DeFi",
+    "track": "Education",
+    "type": "Talk",
+    "startTime": "2025-09-11T10:05:00+00:00",
+    "endTime": "2025-09-11T10:30:00+00:00",
+    "room": "Stage 2",
+    "description": "The talk gives an overview over custodial and non-custodial wallets, DApps, DEXes, AMM, Lending Protocols and Stablecoins. It is aimed at beginners.",
+    "speakers": {
+      "speaker_1": "Dr. Christian Ziegler"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T14:17:21.428+00:00",
+    "updatedAt": "2025-09-09T13:40:07.034+00:00",
+    "publishedAt": "2025-09-09T13:40:07.049+00:00"
+  },
+  {
+    "id": 17,
+    "documentId": "g32kt3i6b6amvimuc9kl9269",
+    "title": "Consensus from Work, Space and Time",
+    "track": "Research",
+    "type": "Talk",
+    "startTime": "2025-09-11T10:25:00+00:00",
+    "endTime": "2025-09-11T11:00:00+00:00",
+    "room": "Stage 1",
+    "description": null,
+    "speakers": {
+      "speaker_1": "Krzysztof Pietrzak"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T14:29:51.116+00:00",
+    "updatedAt": "2025-09-01T21:31:10.268+00:00",
+    "publishedAt": "2025-09-01T21:31:10.276+00:00"
+  },
+  {
+    "id": 18,
+    "documentId": "gprvwfv63bzkrag07kvm9rb8",
+    "title": "Reflecting Stablecoin Summer: From Evolution in Digital Money to Digital Sovereignty",
+    "track": "Ecosystem",
+    "type": "Talk",
+    "startTime": "2025-09-11T10:30:00+00:00",
+    "endTime": "2025-09-11T10:55:00+00:00",
+    "room": "Stage 3",
+    "description": "The presentation explores the transformative rise of stablecoins and their implications for digital sovereignty in Europe. It begins by highlighting the explosive growth in stablecoin transaction volumes—reaching $33 trillion in the past year—surpassing traditional payment systems like Visa and Mastercard. Stablecoins are positioned as a game changer, offering near-instant, low-cost transfers and enabling new forms of programmable money and AI-powered marketplaces. The talk contrasts the U.S. regulatory approach, which fosters innovation through the GENIUS Act, with Europe's more cautious stance under MiCAR, which prioritizes financial stability over scalability. Despite efforts like the digital euro and initiatives such as eIDAS 2.0 and EBSI, Europe remains far behind in global stablecoin adoption, with less than €350 million in euro-backed tokens. The presentation calls for a strategic pivot toward building resilient, decentralized infrastructures and trustworthy data ecosystems to reclaim digital sovereignty. It concludes with a provocative question: should Europe try to catch up—or leap directly to the next level of programmable, agent-driven financial systems?",
+    "speakers": {
+      "speaker_1": "Prof. Dr. Jens Strüker"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T14:07:02.387+00:00",
+    "updatedAt": "2025-09-11T04:56:22.527+00:00",
+    "publishedAt": "2025-09-11T04:56:22.54+00:00"
+  },
+  {
+    "id": 19,
+    "documentId": "bot11ww6m7grx2ho6b8o65h5",
+    "title": "An Introduction to Blockchain-Based Prediction Markets",
+    "track": "Education",
+    "type": "Talk",
+    "startTime": "2025-09-11T10:35:00+00:00",
+    "endTime": "2025-09-11T11:00:00+00:00",
+    "room": "Stage 2",
+    "description": "Prediction markets let people bet on future events and turn collective guesses into probabilities. On a blockchain, they run without a central operator, using smart contracts to create, trade, and settle tokens.",
+    "speakers": {
+      "speaker_1": "Jonas Gebele"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T14:18:28.702+00:00",
+    "updatedAt": "2025-09-07T16:36:30.106+00:00",
+    "publishedAt": "2025-09-07T16:36:30.117+00:00"
+  },
+  {
+    "id": 20,
+    "documentId": "gjyf275hep108zn1aswjqioh",
+    "title": "Academic Forum",
+    "track": "Academic Forum",
+    "type": "Talk",
+    "startTime": "2025-09-11T11:20:00+00:00",
+    "endTime": "2025-09-11T15:45:00+00:00",
+    "room": "Workshop Room",
+    "description": null,
+    "speakers": {
+      "speaker_1": "-"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T20:47:10.671+00:00",
+    "updatedAt": "2025-09-10T21:13:56.708+00:00",
+    "publishedAt": "2025-09-10T21:13:56.721+00:00"
+  },
+  {
+    "id": 21,
+    "documentId": "vf0gqgty8dgpf7bhadfg798w",
+    "title": "Academic Forum: Opening",
+    "track": "Academic Forum",
+    "type": "Talk",
+    "startTime": "2025-09-11T11:20:00+00:00",
+    "endTime": "2025-09-11T11:30:00+00:00",
+    "room": "Workshop Room",
+    "description": "Opening words for the Academic Forum",
+    "speakers": {
+      "speaker_1": "Dr. Ramesh Ramadoss"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-06T12:14:43.127+00:00",
+    "updatedAt": "2025-09-07T22:49:47.61+00:00",
+    "publishedAt": "2025-09-07T22:49:47.617+00:00"
+  },
+  {
+    "id": 22,
+    "documentId": "dfmuhqm4zvyj4rnc0rnbxbeq",
+    "title": "State of Ethereum's ZK proving systems",
+    "track": "Ecosystem",
+    "type": "Talk",
+    "startTime": "2025-09-11T11:30:00+00:00",
+    "endTime": "2025-09-11T11:55:00+00:00",
+    "room": "Stage 2",
+    "description": null,
+    "speakers": {
+      "speaker_1": "Sergey Shemyakov, PhD"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T15:13:29.023+00:00",
+    "updatedAt": "2025-09-02T09:10:20.318+00:00",
+    "publishedAt": "2025-09-02T09:10:20.332+00:00"
+  },
+  {
+    "id": 23,
+    "documentId": "ekg4b8kmhn0to1vr3jtbydy2",
+    "title": "Poster Madness",
+    "track": "Academic Forum",
+    "type": "Talk",
+    "startTime": "2025-09-11T11:30:00+00:00",
+    "endTime": "2025-09-11T11:40:00+00:00",
+    "room": "Workshop Room",
+    "description": "Presentation of the Academic Forum Posters",
+    "speakers": {
+      "speaker_1": "Sarthi",
+      "speaker_2": "Georg Beyschlag",
+      "speaker_3": "Alexander Hammerl",
+      "speaker_4": "Krishna Mavani",
+      "speaker_5": "Dr. Johnnatan Messias",
+      "speaker_6": "Dr. Daniel Kirste"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-07T15:24:37.95+00:00",
+    "updatedAt": "2025-09-10T15:51:18.522+00:00",
+    "publishedAt": "2025-09-10T15:51:18.529+00:00"
+  },
+  {
+    "id": 24,
+    "documentId": "iz9x8oyxdl4gf97lqr5va4y6",
+    "title": "Privacy on the blockchain by catching a cheater red-handed",
+    "track": "Research",
+    "type": "Talk",
+    "startTime": "2025-09-11T11:30:00+00:00",
+    "endTime": "2025-09-11T12:05:00+00:00",
+    "room": "Stage 1",
+    "description": null,
+    "speakers": {
+      "speaker_1": "Alberto Ibarrondo"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T14:31:54.298+00:00",
+    "updatedAt": "2025-09-01T20:57:39.759+00:00",
+    "publishedAt": "2025-09-01T20:57:39.768+00:00"
+  },
+  {
+    "id": 25,
+    "documentId": "rarewk0oe8j05q7dkdb3inr5",
+    "title": "Confidential & Trustless AI Agents: How Web3 Provides the Infrastructure for Autonomous Machine Collaboration",
+    "track": "Application",
+    "type": "Panel Discussion",
+    "startTime": "2025-09-11T11:30:00+00:00",
+    "endTime": "2025-09-11T12:10:00+00:00",
+    "room": "Stage 3",
+    "description": "As artificial intelligence evolves towards autonomous agents, the need for privacy, trust, and secure collaboration between machines becomes critical. This panel brings together experts from industry and academia to explore how Web3 technologies enable confidential, trustless, and verifiable AI agent interactions.",
+    "speakers": {
+      "speaker_1": "Peter Busch",
+      "speaker_2": "Marko Stokić",
+      "speaker_3": "Bastian Burger",
+      "speaker_4": "Theresa Katharina Amann",
+      "speaker_5": "Ekaterini Laro"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T21:06:41.403+00:00",
+    "updatedAt": "2025-09-10T21:27:49.059+00:00",
+    "publishedAt": "2025-09-10T21:27:49.066+00:00"
+  },
+  {
+    "id": 26,
+    "documentId": "tgunzskbin037yyls9uk5s5x",
+    "title": "Account Abstraction for Enforcing Blockchain-Based AI Agent Non-Functional Requirements",
+    "track": "Academic Forum",
+    "type": "Talk",
+    "startTime": "2025-09-11T11:40:00+00:00",
+    "endTime": "2025-09-11T12:00:00+00:00",
+    "room": "Workshop Room",
+    "description": "As Artificial Intelligence (AI) agents are brought on-chain to take over tasks of users, measures are needed to enforce user requirements. We propose the use of account abstraction (AA) primitives to steer AI agent capabilities in Web3 apps.",
+    "speakers": {
+      "speaker_1": "Jan Lauinger, PhD"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-06T12:17:56.83+00:00",
+    "updatedAt": "2025-09-08T20:25:29.792+00:00",
+    "publishedAt": "2025-09-08T20:25:29.799+00:00"
+  },
+  {
+    "id": 27,
+    "documentId": "mks2vokhbcmhe03w19s86s75",
+    "title": "DeFi Beyond the Hype - How Innovative Applications Drive Real Blockchain Adoption",
+    "track": "Ecosystem",
+    "type": "Talk",
+    "startTime": "2025-09-11T12:00:00+00:00",
+    "endTime": "2025-09-11T12:25:00+00:00",
+    "room": "Stage 2",
+    "description": "DeFi has matured with strong adoption across stablecoins, lending, yield, RWA, perps, and DEXs. This talk covers key innovations, lending modularity, DEX/perp advances, and yield protocols like Pendle, showing how DeFi is scaling",
+    "speakers": {
+      "speaker_1": "Julius Nagel"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T15:16:36.293+00:00",
+    "updatedAt": "2025-09-02T20:11:59.641+00:00",
+    "publishedAt": "2025-09-02T20:11:59.649+00:00"
+  },
+  {
+    "id": 28,
+    "documentId": "pebqlmzjkhmxtf1lkq017wt7",
+    "title": "Verifiable and Privacy-Preserving Decentralized AI",
+    "track": "Academic Forum",
+    "type": "Talk",
+    "startTime": "2025-09-11T12:00:00+00:00",
+    "endTime": "2025-09-11T12:20:00+00:00",
+    "room": "Workshop Room",
+    "description": "Decentralized AI via Federated Learning (FL) enables secure data analysis across nodes. zk-FDL uses ZKP and blockchain to ensure privacy and integrity. We explore architecture, security, applications in healthcare and finance, and future research",
+    "speakers": {
+      "speaker_1": "Dr. Reza Nour"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-06T12:18:59.627+00:00",
+    "updatedAt": "2025-09-08T20:30:40.782+00:00",
+    "publishedAt": "2025-09-08T20:30:40.8+00:00"
+  },
+  {
+    "id": 29,
+    "documentId": "ttk82pt5y4u6ph9n4o4rzvp9",
+    "title": "zkEVM real-time proving",
+    "track": "Research",
+    "type": "Talk",
+    "startTime": "2025-09-11T12:10:00+00:00",
+    "endTime": "2025-09-11T12:45:00+00:00",
+    "room": "Stage 1",
+    "description": "Turning Ethereum mainnet EVM into a zkEVM. (This will be an online talk)",
+    "speakers": {
+      "speaker_1": "Justin Drake"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T14:33:47.227+00:00",
+    "updatedAt": "2025-09-10T07:57:07.364+00:00",
+    "publishedAt": "2025-09-10T07:57:07.371+00:00"
+  },
+  {
+    "id": 30,
+    "documentId": "zi0q1b5tsf1sc1mpniszxoqp",
+    "title": "Trusted AI for Future Mobility",
+    "track": "Application",
+    "type": "Talk",
+    "startTime": "2025-09-11T12:15:00+00:00",
+    "endTime": "2025-09-11T12:40:00+00:00",
+    "room": "Stage 3",
+    "description": "In times of economic and geopolitical challenges, we need clear strategic and technical goals without further lock-ins and a priority on data sovereignty - the Fetch.ai Foundation does exactly that on future Web3 and Open Source based Technologies.",
+    "speakers": {
+      "speaker_1": "Peter Busch"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T14:08:26.947+00:00",
+    "updatedAt": "2025-09-06T17:12:02.586+00:00",
+    "publishedAt": "2025-09-06T17:12:02.594+00:00"
+  },
+  {
+    "id": 31,
+    "documentId": "m3jl8dz1a9pu2p7acq78wyuv",
+    "title": "Using Ethereum Blobs for Private Verifiable Credential Revocation",
+    "track": "Academic Forum",
+    "type": "Talk",
+    "startTime": "2025-09-11T12:20:00+00:00",
+    "endTime": "2025-09-11T12:40:00+00:00",
+    "room": "Workshop Room",
+    "description": "Solutions for Verifiable Credential revocation may leak the issuer's activity. For instance, staff fluctuation through the revocation of employee IDs. We propose a provably private solution using blob transactions for data distribution.",
+    "speakers": {
+      "speaker_1": "Felix Hoops"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-06T12:19:48.817+00:00",
+    "updatedAt": "2025-09-08T20:28:08.287+00:00",
+    "publishedAt": "2025-09-08T20:28:08.303+00:00"
+  },
+  {
+    "id": 32,
+    "documentId": "bos5q9hch8prjpa12y86x3ul",
+    "title": "Cryptoeconomic Systems for Machine Learning Resource Provisioning",
+    "track": "Application",
+    "type": "Talk",
+    "startTime": "2025-09-11T12:30:00+00:00",
+    "endTime": "2025-09-11T12:55:00+00:00",
+    "room": "Stage 2",
+    "description": "Cryptoeconomic systems, enabled by blockchain technology, offer a promising alternative by enabling more decentralized provisioning modes of ML resources.",
+    "speakers": {
+      "speaker_1": "Dr. Daniel Kirste"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T14:20:34.74+00:00",
+    "updatedAt": "2025-09-10T21:55:51.874+00:00",
+    "publishedAt": "2025-09-10T21:55:51.881+00:00"
+  },
+  {
+    "id": 33,
+    "documentId": "am64tu9qnhwcpxckyd54cwxj",
+    "title": "Efficient Execution Auditing for Blockchains under Byzantine Assumptions",
+    "track": "Academic Forum",
+    "type": "Talk",
+    "startTime": "2025-09-11T12:40:00+00:00",
+    "endTime": "2025-09-11T13:00:00+00:00",
+    "room": "Workshop Room",
+    "description": "We discuss the ELVES protocol used by Polkadot/Kusama to audit a lage number of somewhat heterogeneous \"shards\", or data partitions in the web2 sense, using a validator set of size only a small multiple of the number of shards. ",
+    "speakers": {
+      "speaker_1": "Jeff Burdges"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-06T12:21:50.163+00:00",
+    "updatedAt": "2025-09-08T20:32:00.932+00:00",
+    "publishedAt": "2025-09-08T20:32:00.941+00:00"
+  },
+  {
+    "id": 34,
+    "documentId": "xfqu837w1j2imjp22cio9tic",
+    "title": "Private AI on the Blockchain: Can We Run Models Without Leaking Secrets?",
+    "track": "Application",
+    "type": "Panel Discussion",
+    "startTime": "2025-09-11T12:45:00+00:00",
+    "endTime": "2025-09-11T13:25:00+00:00",
+    "room": "Stage 3",
+    "description": "How do we run AI onchain without exposing sensitive data? Hear from builders working with TEEs, FHE, and decentralized compute to make private AI a reality.",
+    "speakers": {
+      "speaker_1": "Marko Stokić",
+      "speaker_2": "Gurgen Arakelov",
+      "speaker_3": "Nikolay Blagoev",
+      "speaker_4": "Alberto Ibarrondo"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T14:10:43.429+00:00",
+    "updatedAt": "2025-09-10T18:34:26.404+00:00",
+    "publishedAt": "2025-09-10T18:34:26.412+00:00"
+  },
+  {
+    "id": 35,
+    "documentId": "nzhw3leqf8cnnkz3pupwpxya",
+    "title": "Cryptography for Hardware",
+    "track": "Research",
+    "type": "Talk",
+    "startTime": "2025-09-11T12:50:00+00:00",
+    "endTime": "2025-09-11T13:25:00+00:00",
+    "room": "Stage 1",
+    "description": "Cryptographic protocols often start as software prototypes, yet ASIC and FPGA architectures can differ radically. We discuss some of the limitations on custom hardware and adaptations to existing protocols to make them more hardware-friendly.",
+    "speakers": {
+      "speaker_1": "Markus Schofnegger"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T14:36:58.539+00:00",
+    "updatedAt": "2025-09-01T20:51:17.198+00:00",
+    "publishedAt": "2025-09-01T20:51:17.208+00:00"
+  },
+  {
+    "id": 36,
+    "documentId": "pfbpy4rc0ibu3v3bshzty369",
+    "title": "Demystifying PLONK: A Hands-On Tutorial Framework for Zero-Knowledge Education",
+    "track": "Academic Forum",
+    "type": "Talk",
+    "startTime": "2025-09-11T13:00:00+00:00",
+    "endTime": "2025-09-11T13:20:00+00:00",
+    "room": "Workshop Room",
+    "description": "𝒫𝔩𝔬𝔫𝒦 is a widely used zk-SNARK, yet hard to learn. We present an open-source tutorial that, through realistic examples and exercises, bridges this gap and makes 𝒫𝔩𝔬𝔫𝒦 accessible.",
+    "speakers": {
+      "speaker_1": "Martín Ochoa"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-06T12:22:46.877+00:00",
+    "updatedAt": "2025-09-08T20:32:31.542+00:00",
+    "publishedAt": "2025-09-08T20:32:31.554+00:00"
+  },
+  {
+    "id": 37,
+    "documentId": "urrg702v8t2kymfyxzrw71wh",
+    "title": "Business Privacy - Harder & More Valuable Than You Think",
+    "track": "Regulation",
+    "type": "Talk",
+    "startTime": "2025-09-11T13:00:00+00:00",
+    "endTime": "2025-09-11T13:25:00+00:00",
+    "room": "Stage 2",
+    "description": "Business coordination across enterprises is broken without privacy. Paul Brody shares why enterprise privacy is uniquely hard, and how ZK tech is finally making it viable.",
+    "speakers": {
+      "speaker_1": "Paul Brody"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T14:21:40.402+00:00",
+    "updatedAt": "2025-09-10T17:15:59.976+00:00",
+    "publishedAt": "2025-09-10T17:15:59.986+00:00"
+  },
+  {
+    "id": 38,
+    "documentId": "vtqu029lpiwc61yc121rp7u9",
+    "title": "Evaluation of zk-SNARKs inside TEEs",
+    "track": "Academic Forum",
+    "type": "Talk",
+    "startTime": "2025-09-11T13:20:00+00:00",
+    "endTime": "2025-09-11T13:40:00+00:00",
+    "room": "Workshop Room",
+    "description": "Zk-SNARK proof generation is resource-consuming. Using TEEs, this can be outsourced to a cloud environment without disclosing sensitive information. This talks gives an introduction to executing zk-SNARKs inside TEEs.",
+    "speakers": {
+      "speaker_1": "Veronika Bauer"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-06T12:23:36.596+00:00",
+    "updatedAt": "2025-09-08T20:29:37.598+00:00",
+    "publishedAt": "2025-09-08T20:29:37.608+00:00"
+  },
+  {
+    "id": 39,
+    "documentId": "ccb1hvx8ik2y3ephuptkg9ix",
+    "title": "A Tour of ZK-Email",
+    "track": "Research",
+    "type": "Talk",
+    "startTime": "2025-09-11T13:30:00+00:00",
+    "endTime": "2025-09-11T14:05:00+00:00",
+    "room": "Stage 1",
+    "description": "This presentation will be a quick but comprehensive tour of zk-email. From high level overviews on how everything works under the hood to applications that are being built on top of zk-email.",
+    "speakers": {
+      "speaker_1": "zkfriendly"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-08T16:23:11.628+00:00",
+    "updatedAt": "2025-09-08T16:23:11.628+00:00",
+    "publishedAt": "2025-09-08T16:23:11.635+00:00"
+  },
+  {
+    "id": 40,
+    "documentId": "lcfgwerqm7spv8mu8e175kk5",
+    "title": "DLT Pilot Regime: The current status and challenges from a regulatory perspective",
+    "track": "Regulation",
+    "type": "Talk",
+    "startTime": "2025-09-11T13:30:00+00:00",
+    "endTime": "2025-09-11T13:55:00+00:00",
+    "room": "Stage 2",
+    "description": "The presentation offers an overview of the DLT Pilot Regime, summarizing recent approvals and exploring regulatory challenges related to technology, risk management, and settlement using central bank money vs. stablecoins",
+    "speakers": {
+      "speaker_1": "Dr. Johanna Röhrs"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T18:20:22.978+00:00",
+    "updatedAt": "2025-09-01T21:21:53.914+00:00",
+    "publishedAt": "2025-09-01T21:21:53.93+00:00"
+  },
+  {
+    "id": 41,
+    "documentId": "mckcpk7swtk7n9ih0g12kjlt",
+    "title": "The Urgency of Cybersecurity Standards in Blockchain",
+    "track": "Application",
+    "type": "Talk",
+    "startTime": "2025-09-11T13:30:00+00:00",
+    "endTime": "2025-09-11T13:55:00+00:00",
+    "room": "Stage 3",
+    "description": "To be announced ",
+    "speakers": {
+      "speaker_1": "M.Eng Tarkan Yavas & Dipl.-Inform. Arslan Brömme"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T15:37:54.285+00:00",
+    "updatedAt": "2025-09-01T21:20:45.813+00:00",
+    "publishedAt": "2025-09-01T21:20:45.827+00:00"
+  },
+  {
+    "id": 42,
+    "documentId": "oxlgph24oeeceslfp2u4qyl9",
+    "title": "EF Research Challenge: Opening",
+    "track": "Workshop",
+    "type": "Workshop",
+    "startTime": "2025-09-11T13:30:00+00:00",
+    "endTime": "2025-09-11T14:00:00+00:00",
+    "room": "Gern",
+    "description": "The Research Challenge is an event organized by the Ethereum Foundation and TUM Blockchain Club, combining research discussion with a hackathon format. Participants will explore three active research problems in the MEV space, then work in groups to develop solutions. The MEV domain spans a wide range of challenges, from decentralized block building to the use of applied cryptography for ensuring fair transaction ordering. ",
+    "speakers": null,
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-07T17:21:23.373+00:00",
+    "updatedAt": "2025-09-07T22:09:17.94+00:00",
+    "publishedAt": "2025-09-07T22:10:45.588+00:00"
+  },
+  {
+    "id": 43,
+    "documentId": "j6kogrsikfarjqjrtlzw8v8h",
+    "title": "Building Bug-Free ZK Circuits With Clean",
+    "track": "Academic Forum",
+    "type": "Talk",
+    "startTime": "2025-09-11T13:40:00+00:00",
+    "endTime": "2025-09-11T14:00:00+00:00",
+    "room": "Workshop Room",
+    "description": "This talk will give an introduction to clean, our new DSL for writing zero-knowledge circuits embedded in Lean 4. It lets developers implement circuits and prove their correctness simultaneously, drastically improving the security of ZK applications.",
+    "speakers": {
+      "speaker_1": "Dr. Marco Besier"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-06T12:25:00.486+00:00",
+    "updatedAt": "2025-09-08T20:31:01.232+00:00",
+    "publishedAt": "2025-09-08T20:31:01.246+00:00"
+  },
+  {
+    "id": 44,
+    "documentId": "c59ciivw0br9utlvk7m2dq9j",
+    "title": "Gossiping Anonymous Cyber Threat Intelligence Within a Decentralized Network",
+    "track": "Academic Forum",
+    "type": "Talk",
+    "startTime": "2025-09-11T14:00:00+00:00",
+    "endTime": "2025-09-11T14:20:00+00:00",
+    "room": "Workshop Room",
+    "description": "This presentation shows a novel concept for efficient, anonymous, accountable, and confidential Cyber Threat Intelligence exchange within a permissioned, decentralized environment.",
+    "speakers": {
+      "speaker_1": "Veronique Ehmes"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-06T12:25:50.458+00:00",
+    "updatedAt": "2025-09-08T20:31:16.953+00:00",
+    "publishedAt": "2025-09-08T20:31:16.96+00:00"
+  },
+  {
+    "id": 45,
+    "documentId": "p84w1f8b0b4n9hora6njazg1",
+    "title": "Humanity in the age of AI",
+    "track": "Application",
+    "type": "Talk",
+    "startTime": "2025-09-11T14:00:00+00:00",
+    "endTime": "2025-09-11T14:25:00+00:00",
+    "room": "Stage 3",
+    "description": "The World project, co-founded by Sam Altman and Alex Blania, enables individuals to prove they are human (and not AI) online. Sven Seuken, Chief Economist at Tools for Humanity, will explain the core idea and why it is essential in the age of AI.",
+    "speakers": {
+      "speaker_1": "Dr. Sven Seuken"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T15:40:01.431+00:00",
+    "updatedAt": "2025-09-09T13:26:36.475+00:00",
+    "publishedAt": "2025-09-09T13:26:36.484+00:00"
+  },
+  {
+    "id": 46,
+    "documentId": "pglfo0rg3w1dn7lu7yw4nwbd",
+    "title": "Navigating EU Crypto Reporting: The DAC8 Perspective",
+    "track": "Regulation",
+    "type": "Talk",
+    "startTime": "2025-09-11T14:00:00+00:00",
+    "endTime": "2025-09-11T14:25:00+00:00",
+    "room": "Stage 2",
+    "description": "An informative session on DAC8, the EU’s new crypto tax directive, explaining its reporting requirements and exploring how it will shape compliance for users, exchanges, and the broader Web3 ecosystem.\n",
+    "speakers": {
+      "speaker_1": "Fabian Leimer"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T18:22:24.371+00:00",
+    "updatedAt": "2025-09-06T10:59:00.32+00:00",
+    "publishedAt": "2025-09-06T10:59:00.327+00:00"
+  },
+  {
+    "id": 47,
+    "documentId": "iao8elee6ryubu146jglguke",
+    "title": "Blind signatures in blockchain protocols",
+    "track": "Research",
+    "type": "Talk",
+    "startTime": "2025-09-11T14:10:00+00:00",
+    "endTime": "2025-09-11T14:45:00+00:00",
+    "room": "Stage 1",
+    "description": "Blind signatures, first conceived for e-cash, allow users to obtain a signature on a message that is hidden from the signer. We discuss their applications in blockchain systems such as blind coin swaps.",
+    "speakers": {
+      "speaker_1": "Georg Fuchsbauer"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T14:39:58.008+00:00",
+    "updatedAt": "2025-09-01T20:44:57.97+00:00",
+    "publishedAt": "2025-09-01T20:44:57.979+00:00"
+  },
+  {
+    "id": 48,
+    "documentId": "otqgapm4rb267e6t9kosfjuh",
+    "title": "Privacy-Preserving Smart Contracts Using VM-Based Trusted Execution Environments",
+    "track": "Academic Forum",
+    "type": "Talk",
+    "startTime": "2025-09-11T14:20:00+00:00",
+    "endTime": "2025-09-11T14:40:00+00:00",
+    "room": "Workshop Room",
+    "description": null,
+    "speakers": {
+      "speaker_1": "Eber Christer"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-06T12:26:37.547+00:00",
+    "updatedAt": "2025-09-06T12:26:37.547+00:00",
+    "publishedAt": "2025-09-06T12:34:00.371+00:00"
+  },
+  {
+    "id": 49,
+    "documentId": "gf11dyjvhebjmoz3m6s7fnk8",
+    "title": "XRPL: The Oldest Modern Blockchain? What a 2012 Protocol Got Right, And What It Still Needs",
+    "track": "Application",
+    "type": "Talk",
+    "startTime": "2025-09-11T14:30:00+00:00",
+    "endTime": "2025-09-11T14:55:00+00:00",
+    "room": "Stage 3",
+    "description": "In 2012, XRPL launched with a built-in DEX. Over the decade, features like NFTs and AMMs were added natively. As modern chains now adopt native DeFi layers, this talk explores XRPL’s early choices, trade-offs in programmability, and what’s next.",
+    "speakers": {
+      "speaker_1": "Thomas Hussenet"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T20:02:46.162+00:00",
+    "updatedAt": "2025-09-01T20:58:26.83+00:00",
+    "publishedAt": "2025-09-01T20:58:26.838+00:00"
+  },
+  {
+    "id": 50,
+    "documentId": "gh7p48q8lfeld9j5gwicstu7",
+    "title": "Fighting Money Laundering on Chain: Are Regulations Truly Effective?",
+    "track": "Regulation",
+    "type": "Panel Discussion",
+    "startTime": "2025-09-11T14:30:00+00:00",
+    "endTime": "2025-09-11T15:10:00+00:00",
+    "room": "Stage 2",
+    "description": "Blockchain enables transparency yet challenges oversight. How effective are current regulations? This panel explores the limits of today’s frameworks and new approaches to combating on-chain money laundering.",
+    "speakers": {
+      "speaker_1": "Dr. Lars Haffke",
+      "speaker_2": "Salih Altuntas",
+      "speaker_3": "Julia Lippoth"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T18:28:51.906+00:00",
+    "updatedAt": "2025-09-01T21:19:37.105+00:00",
+    "publishedAt": "2025-09-01T21:19:37.113+00:00"
+  },
+  {
+    "id": 51,
+    "documentId": "efh5o96huajkk4fybpa5oftd",
+    "title": "Airdrops: Giving Money Away Is Harder Than It Seems",
+    "track": "Academic Forum",
+    "type": "Talk",
+    "startTime": "2025-09-11T14:40:00+00:00",
+    "endTime": "2025-09-11T15:00:00+00:00",
+    "room": "Workshop Room",
+    "description": "Airdrops are a popular mechanism used by blockchain protocols to bootstrap communities, reward early adopters, and decentralize token distribution. Despite their widespread adoption, the effectiveness of airdrops in achieving long-term user engagement and ecosystem growth remains poorly understood. In this paper, we present the first comprehensive empirical study of nine major airdrops across Ethereum and Layer-2 ecosystems. Our analysis reveals that a substantial share of tokens—up to 66% in some cases—are rapidly sold, often in recipients' first post-claim transaction. We show that this behavior is largely driven by ``airdrop farmers,'' who strategically optimize eligibility criteria to extract value without contributing meaningfully to the ecosystem. We complement our quantitative findings with a case study of the Arbitrum airdrop, illustrating how short-term activity spikes fail to translate into sustained user involvement. Based on these results, we discuss common design pitfalls—such as Sybil vulnerability, poor incentive alignment, and governance token misuse—and propose actionable guidelines for designing more effective airdrop strategies.",
+    "speakers": {
+      "speaker_1": "Dr. Johnnatan Messias"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-06T12:27:21.272+00:00",
+    "updatedAt": "2025-09-11T05:35:34.627+00:00",
+    "publishedAt": "2025-09-11T05:35:34.649+00:00"
+  },
+  {
+    "id": 52,
+    "documentId": "hlablv8g1ufvs9szfvegdnmi",
+    "title": "Sealed-Bid Auctions via TEE-Backed Confidential Compute Blockchains",
+    "track": "Academic Forum",
+    "type": "Talk",
+    "startTime": "2025-09-11T15:00:00+00:00",
+    "endTime": "2025-09-11T15:20:00+00:00",
+    "room": "Workshop Room",
+    "description": "Sealed-bid auctions ensure fair competition and efficient allocation but are often deployed on centralized infrastructure, enabling opaque manipulation. Public blockchains eliminate central control, yet their inherent transparency conflicts with the confidentiality required for sealed bidding. Prior attempts struggle to reconcile privacy, verifiability, and scalability without relying on trusted intermediaries, multi-round protocols, or expensive cryptography. We present a sealed-bid auction protocol that executes sensitive bidding\nlogic on a Trusted Execution Environment (TEE)-backed confidential compute blockchain while retaining settlement and enforcement on a public chain. Bidders commit funds to enclave-generated escrow addresses, ensuring confidentiality and binding commitments. After the deadline, any party can trigger resolution: the confidential blockchain determines the winner through verifiable off-chain computation and issues signed settlement transactions for execution on the public chain. Our design provides security, privacy, and scalability without trusted third parties or protocol modifications. We implement it on SUAVE with Ethereum settlement, evaluate its scalability and trust assumptions, and demonstrate deployment with minimal integration on existing infrastructure.",
+    "speakers": {
+      "speaker_1": "Jonas Gebele"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-06T12:28:07.614+00:00",
+    "updatedAt": "2025-09-09T13:57:20.779+00:00",
+    "publishedAt": "2025-09-09T13:57:20.788+00:00"
+  },
+  {
+    "id": 53,
+    "documentId": "mmge94svipbiakwzh5wkzrfr",
+    "title": "New Research and Solana – Turbin3",
+    "track": "Academic Forum",
+    "type": "Talk",
+    "startTime": "2025-09-11T15:20:00+00:00",
+    "endTime": "2025-09-11T15:40:00+00:00",
+    "room": "Workshop Room",
+    "description": "Exploring ways to bridge the gap between academic research and real-world blockchain innovations by identifying methods, opportunities, and practical applications.",
+    "speakers": {
+      "speaker_1": "Mykola Podluzhnyi"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-06T12:28:49.119+00:00",
+    "updatedAt": "2025-09-08T20:26:36.539+00:00",
+    "publishedAt": "2025-09-08T20:26:36.549+00:00"
+  },
+  {
+    "id": 54,
+    "documentId": "oun0yqtjo69a0exdemitu01l",
+    "title": "Ecosystem Night",
+    "track": "Sub Events",
+    "type": "Panel Discussion",
+    "startTime": "2025-09-11T15:30:00+00:00",
+    "endTime": "2025-09-11T16:30:00+00:00",
+    "room": "Stage 1",
+    "description": null,
+    "speakers": null,
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-05T21:28:13.999+00:00",
+    "updatedAt": "2025-09-05T21:28:13.999+00:00",
+    "publishedAt": "2025-09-05T21:28:14.014+00:00"
+  },
+  {
+    "id": 55,
+    "documentId": "vzyynozknfo2ktxcumuui8vj",
+    "title": "Academic Forum: Closing Remarks",
+    "track": "Academic Forum",
+    "type": "Talk",
+    "startTime": "2025-09-11T15:40:00+00:00",
+    "endTime": "2025-09-11T15:45:00+00:00",
+    "room": "Workshop Room",
+    "description": "Summarization of the academic forum talks and key takeaways ",
+    "speakers": null,
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-06T12:29:30.092+00:00",
+    "updatedAt": "2025-09-06T23:08:35.245+00:00",
+    "publishedAt": "2025-09-06T23:08:35.253+00:00"
+  },
+  {
+    "id": 56,
+    "documentId": "ybobrv8rwehib0ne6zabmgpm",
+    "title": "Protecting the Digital World: Insights from the UN Cybercrime Convention",
+    "track": "Regulation",
+    "type": "Talk",
+    "startTime": "2025-09-12T07:30:00+00:00",
+    "endTime": "2025-09-12T07:55:00+00:00",
+    "room": "Stage 3",
+    "description": "Can we keep our privacy in a \"safe\" society? Privacy is on decline - from anti-money laundering rules to the most recent UN Cybercrime Convention. This talk dives into the consequences for coders and the blockchain space.",
+    "speakers": {
+      "speaker_1": "Dr. Nina-Luisa Siedler"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T13:40:40.74+00:00",
+    "updatedAt": "2025-09-01T21:20:56.464+00:00",
+    "publishedAt": "2025-09-01T21:20:56.47+00:00"
+  },
+  {
+    "id": 57,
+    "documentId": "h8d7x68wwsj3i7tem3nwjz51",
+    "title": "Starfish: DAG-based Consensus via Encoded Cordial Dissemination",
+    "track": "Research",
+    "type": "Talk",
+    "startTime": "2025-09-12T07:45:00+00:00",
+    "endTime": "2025-09-12T08:20:00+00:00",
+    "room": "Stage 1",
+    "description": "We present Starfish, a DAG-based consensus protocol, in which participants use a pushing strategy for block dissemination. By encoding transaction data and constructing implicit data availability certificates directly on the DAG, we show how Starfish achieves low latency, high throughput, and asymptotically linear amortized communication complexity.",
+    "speakers": {
+      "speaker_1": "Nikita Polianskii"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T21:55:02.769+00:00",
+    "updatedAt": "2025-09-07T21:44:42.408+00:00",
+    "publishedAt": "2025-09-07T21:46:26.071+00:00"
+  },
+  {
+    "id": 58,
+    "documentId": "r97qzjrncocw0nha4kl5aqdq",
+    "title": "Crypto Hack Forensics – An Auditor’s Perspective",
+    "track": "Ecosystem",
+    "type": "Talk",
+    "startTime": "2025-09-12T08:00:00+00:00",
+    "endTime": "2025-09-12T08:25:00+00:00",
+    "room": "Stage 3",
+    "description": "Crypto hacks have become almost routine headlines, but what really happens behind the scenes when tens of millions vanish overnight? In this session, we’ll take you inside the forensic investigation of the July 2025 GMX hack, where more than $42 million was drained from the protocol. From the lens of a smart contract auditor, we’ll reveal how security teams respond in real time, the tools and techniques we use to untangle complex attack vectors, and how an exploit can be reconstructed step by step. Join us to discover what it takes to dissect one of the year’s largest DeFi hacks and what everybody and every project can learn to better defend against the next one.",
+    "speakers": {
+      "speaker_1": "Tobias Madl"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T13:41:48.859+00:00",
+    "updatedAt": "2025-09-06T21:57:27.546+00:00",
+    "publishedAt": "2025-09-06T21:57:27.564+00:00"
+  },
+  {
+    "id": 59,
+    "documentId": "sijfaje2qlgidp4e36jrhou1",
+    "title": "Evolution of ESG-focused DLT Research: An NLP Analysis of the Literature",
+    "track": "Education",
+    "type": "Talk",
+    "startTime": "2025-09-12T08:00:00+00:00",
+    "endTime": "2025-09-12T08:25:00+00:00",
+    "room": "Stage 2",
+    "description": "Analyzing the environmental, social, and governance aspects of blockchain research evolution and technology using natural language processing",
+    "speakers": {
+      "speaker_1": "Walter Hernandez"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T20:53:37.426+00:00",
+    "updatedAt": "2025-09-07T16:38:20.051+00:00",
+    "publishedAt": "2025-09-07T16:38:20.061+00:00"
+  },
+  {
+    "id": 60,
+    "documentId": "whwsfdjp7xx3n9okker3dkuo",
+    "title": "Holography Accumulation",
+    "track": "Research",
+    "type": "Talk",
+    "startTime": "2025-09-12T08:25:00+00:00",
+    "endTime": "2025-09-12T09:00:00+00:00",
+    "room": "Stage 1",
+    "description": "We show how splitting SNARK proving into private and public parts enables efficient accumulation and delegation. This yields lighter recursion, shorter witnesses, and scalable privacy-preserving delegation.",
+    "speakers": {
+      "speaker_1": "Carla Ràfols"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T14:49:52.168+00:00",
+    "updatedAt": "2025-09-01T20:53:56.108+00:00",
+    "publishedAt": "2025-09-01T20:53:56.115+00:00"
+  },
+  {
+    "id": 61,
+    "documentId": "e1eox43t992kiek5ktpu9dn4",
+    "title": "An analysis of zk-proving all Ethereum blocks",
+    "track": "Education",
+    "type": "Talk",
+    "startTime": "2025-09-12T08:30:00+00:00",
+    "endTime": "2025-09-12T08:55:00+00:00",
+    "room": "Stage 2",
+    "description": "ZkCloud has been working with the EF, proving every Ethereum block since 1 April 2025. Since then, we've generated over 770K proofs for mainnet blocks. In my presentation, I would share an analysis and our learnings in proving Ethereum.",
+    "speakers": {
+      "speaker_1": "Norbert Vadas"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T20:56:25.961+00:00",
+    "updatedAt": "2025-09-07T16:41:46.825+00:00",
+    "publishedAt": "2025-09-07T16:41:46.844+00:00"
+  },
+  {
+    "id": 62,
+    "documentId": "e2bpogq4ne0x11iip5aw7ivk",
+    "title": "Predict, Detect, Protect: How AI Is Changing Web3 Security",
+    "track": "Ecosystem",
+    "type": "Panel Discussion",
+    "startTime": "2025-09-12T08:30:00+00:00",
+    "endTime": "2025-09-12T09:10:00+00:00",
+    "room": "Stage 3",
+    "description": "Scams and exploits move fast, but can AI move faster? This panel dives into how machine learning is being used to detect fraud, analyze contract risk, and surface real-time threats in the Web3 ecosystem.",
+    "speakers": {
+      "speaker_1": "Marc Casas",
+      "speaker_2": "Vijay Pravin",
+      "speaker_3": "Yannik Heinze",
+      "speaker_4": "Dr. Sebastian Banescu"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T16:42:53.456+00:00",
+    "updatedAt": "2025-09-03T16:37:12.475+00:00",
+    "publishedAt": "2025-09-03T16:37:12.491+00:00"
+  },
+  {
+    "id": 63,
+    "documentId": "z9deo0mdwdn5ywb54jigoty6",
+    "title": "Building with the Filecoin Onchain Cloud Stack",
+    "track": "Workshop",
+    "type": "Workshop",
+    "startTime": "2025-09-12T08:30:00+00:00",
+    "endTime": "2025-09-12T09:00:00+00:00",
+    "room": "Workshop Room",
+    "description": "Hands-on exploration of Filecoin Onchain Cloud stack. Master cryptographic basics, economic design, and developer SDK to build services combining decentralized storage, payments, and onchain verification.",
+    "speakers": {
+      "speaker_1": "Nick Lionis"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T20:48:53.374+00:00",
+    "updatedAt": "2025-09-10T12:40:23.318+00:00",
+    "publishedAt": "2025-09-10T12:40:23.326+00:00"
+  },
+  {
+    "id": 64,
+    "documentId": "qfxfoodylekynsecz9z5icgm",
+    "title": "Is every L2 a rollup? Introduction to L2 blockchain scaling",
+    "track": "Education",
+    "type": "Talk",
+    "startTime": "2025-09-12T09:00:00+00:00",
+    "endTime": "2025-09-12T09:25:00+00:00",
+    "room": "Stage 2",
+    "description": "In my talk I will present optimistic and zk rollups architectures, their benefits, use-cases, challenges and tradeoffs.",
+    "speakers": {
+      "speaker_1": "Krzysztof Gogol"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T20:57:53.124+00:00",
+    "updatedAt": "2025-09-11T08:48:07.121+00:00",
+    "publishedAt": "2025-09-11T08:48:07.13+00:00"
+  },
+  {
+    "id": 65,
+    "documentId": "exi4sj8eemtrgmp6f90qbk8j",
+    "title": "Avoiding arithmetization overheads in SNARKs",
+    "track": "Research",
+    "type": "Talk",
+    "startTime": "2025-09-12T09:05:00+00:00",
+    "endTime": "2025-09-12T09:40:00+00:00",
+    "room": "Stage 1",
+    "description": "I will discuss the topic of arithmetization in proof systems. This  is a costly step in many natural applications, e.g. hashes, CPU instructions, etc. I will present our work Zinc and our efforts towards entirely removing all arithmetization costs.",
+    "speakers": {
+      "speaker_1": "Albert Garreta"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T14:51:54.389+00:00",
+    "updatedAt": "2025-09-01T20:41:23.392+00:00",
+    "publishedAt": "2025-09-01T20:41:23.4+00:00"
+  },
+  {
+    "id": 66,
+    "documentId": "w5lbc72gs342387utaxur1yf",
+    "title": "Self-Custody is rewarding",
+    "track": "Ecosystem",
+    "type": "Talk",
+    "startTime": "2025-09-12T09:15:00+00:00",
+    "endTime": "2025-09-12T09:40:00+00:00",
+    "room": "Stage 3",
+    "description": "Self-custody is no longer just cold storage; it's a powerful gateway to the Web3 ecosystem. Discover how a secure hardware wallet can help you access the decentralized world and unlock your financial freedom.",
+    "speakers": {
+      "speaker_1": "Guillaume Mathias"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T16:44:30.483+00:00",
+    "updatedAt": "2025-09-01T21:00:32.971+00:00",
+    "publishedAt": "2025-09-01T21:00:32.982+00:00"
+  },
+  {
+    "id": 67,
+    "documentId": "q47tw9zcafjlku0gqjhta6gx",
+    "title": "XRPL Workshop",
+    "track": "Workshop",
+    "type": "Workshop",
+    "startTime": "2025-09-12T09:30:00+00:00",
+    "endTime": "2025-09-12T10:30:00+00:00",
+    "room": "Workshop Room",
+    "description": "A hands-on guide to the XRP Ledger, how to get started on it, and its best use cases",
+    "speakers": {
+      "speaker_1": "Thomas Hussenet"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T20:51:51.394+00:00",
+    "updatedAt": "2025-09-07T01:12:45.068+00:00",
+    "publishedAt": "2025-09-07T01:12:45.084+00:00"
+  },
+  {
+    "id": 68,
+    "documentId": "uy4oxsfa4e25tqbnylurpu61",
+    "title": "Mechanisms Driving Rollup Evolution",
+    "track": "Education",
+    "type": "Talk",
+    "startTime": "2025-09-12T09:30:00+00:00",
+    "endTime": "2025-09-12T09:55:00+00:00",
+    "room": "Stage 2",
+    "description": "Technical overview of rollup innovation mechanisms: based sequencing, preconfirmations for fast finality, Superchain interoperability solutions, and native execution models reshaping L2 design",
+    "speakers": {
+      "speaker_1": "Phillip Kemper"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T20:59:19.022+00:00",
+    "updatedAt": "2025-09-07T16:43:11.121+00:00",
+    "publishedAt": "2025-09-07T16:43:11.13+00:00"
+  },
+  {
+    "id": 69,
+    "documentId": "wzfwnp1of05bnvx4hcw399dv",
+    "title": "Bridging the Trade: Brokers vs. Exchanges in the Evolving Crypto",
+    "track": "Ecosystem",
+    "type": "Talk",
+    "startTime": "2025-09-12T09:45:00+00:00",
+    "endTime": "2025-09-12T10:10:00+00:00",
+    "room": "Stage 3",
+    "description": "Differences between brokers and exchanges, focusing on the European market. Order books and matching engines.",
+    "speakers": {
+      "speaker_1": "David Kurz"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T17:09:57.874+00:00",
+    "updatedAt": "2025-09-01T20:48:07.733+00:00",
+    "publishedAt": "2025-09-01T20:48:07.74+00:00"
+  },
+  {
+    "id": 70,
+    "documentId": "yjfdw5lt853noeoatxgemg7x",
+    "title": "Economic Safety and Throughput in Proof-of-Stake Blockchains",
+    "track": "Research",
+    "type": "Talk",
+    "startTime": "2025-09-12T09:45:00+00:00",
+    "endTime": "2025-09-12T10:20:00+00:00",
+    "room": "Stage 1",
+    "description": "We consider economic security when non-compliant stake exceeds a third of the total, analyze economic throughput per block, and discuss whether insurance can be used to value blocks.",
+    "speakers": {
+      "speaker_1": "Jens Groth"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T14:53:26.673+00:00",
+    "updatedAt": "2025-09-12T05:52:25.1+00:00",
+    "publishedAt": "2025-09-12T05:52:25.113+00:00"
+  },
+  {
+    "id": 71,
+    "documentId": "u8g84xxay66ndivqhnc76ind",
+    "title": "Differences in Solana and Sui Security",
+    "track": "Education",
+    "type": "Talk",
+    "startTime": "2025-09-12T10:00:00+00:00",
+    "endTime": "2025-09-12T10:25:00+00:00",
+    "room": "Stage 2",
+    "description": "A deep dive into the security paradigms of Solana and Sui. This talk dissects key differences, from Solana's Rust programs and global state to Sui's object model and purpose-built Move language, highlighting their impact on developer and user safety.",
+    "speakers": {
+      "speaker_1": "Dr. Sebastian Banescu"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T21:01:01.064+00:00",
+    "updatedAt": "2025-09-07T16:45:08.763+00:00",
+    "publishedAt": "2025-09-07T16:45:08.776+00:00"
+  },
+  {
+    "id": 72,
+    "documentId": "w8c012n8z151dfj56ajwf4hm",
+    "title": "Beyond Liquidity: The current state of exchanges",
+    "track": "Ecosystem",
+    "type": "Panel Discussion",
+    "startTime": "2025-09-12T10:15:00+00:00",
+    "endTime": "2025-09-12T10:55:00+00:00",
+    "room": "Stage 3",
+    "description": "To be announced soon",
+    "speakers": {
+      "speaker_1": "Dr. Sven Hildebrandt",
+      "speaker_2": "Joël Kai Lenz",
+      "speaker_3": "Katarzyna Wabik",
+      "speaker_4": "David Kurz"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T17:14:43.161+00:00",
+    "updatedAt": "2025-09-12T06:15:16.294+00:00",
+    "publishedAt": "2025-09-12T06:15:16.311+00:00"
+  },
+  {
+    "id": 73,
+    "documentId": "dkkqc04dnlmrp91a224s2q2s",
+    "title": "Obfuscation, the tech that will solve crypto.",
+    "track": "Research",
+    "type": "Talk",
+    "startTime": "2025-09-12T10:25:00+00:00",
+    "endTime": "2025-09-12T11:00:00+00:00",
+    "room": "Stage 1",
+    "description": "I'm going to explain the importance of this technology, and what real applications enables. \nI'm going to explain also the advances of the last years. and what are the current research paths.",
+    "speakers": {
+      "speaker_1": "Jordi Baylina"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T14:57:20.633+00:00",
+    "updatedAt": "2025-09-01T20:54:46.369+00:00",
+    "publishedAt": "2025-09-01T20:54:46.38+00:00"
+  },
+  {
+    "id": 74,
+    "documentId": "hd19qij3yutunwayqiy1egir",
+    "title": "Euro and other localized Stablecoins",
+    "track": "Ecosystem",
+    "type": "Fireside Chat",
+    "startTime": "2025-09-12T10:30:00+00:00",
+    "endTime": "2025-09-12T11:10:00+00:00",
+    "room": "Stage 2",
+    "description": "To be announced soon",
+    "speakers": {
+      "speaker_1": "Peter Grosskopf",
+      "speaker_2": "Sebastian Becker"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T20:22:09.177+00:00",
+    "updatedAt": "2025-09-07T10:56:44.527+00:00",
+    "publishedAt": "2025-09-07T10:56:44.535+00:00"
+  },
+  {
+    "id": 75,
+    "documentId": "fd10ai4d44ivvbs6szqljlmg",
+    "title": "Solana Superteam Germany Ideathon",
+    "track": "Workshop",
+    "type": "Workshop",
+    "startTime": "2025-09-12T11:30:00+00:00",
+    "endTime": "2025-09-12T13:45:00+00:00",
+    "room": "Workshop Room",
+    "description": "The Ideathon is a collaborative event for both newcomers and experienced developers to explore blockchain innovation, form teams, and develop project ideas. After an introduction and co-working session, teams will pitch their projects for a €1500 prize pool. Participants can also advance their ideas further by competing in the Solana Colosseum Hackathon later in September.",
+    "speakers": {
+      "speaker_1": "Carlo"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T20:57:24.734+00:00",
+    "updatedAt": "2025-09-09T21:03:34.126+00:00",
+    "publishedAt": "2025-09-09T21:03:34.134+00:00"
+  },
+  {
+    "id": 76,
+    "documentId": "p6uzs7kwz6am7qja1w9vj60y",
+    "title": "Not your bank, not your future -- new rails for old ideas.",
+    "track": "Application",
+    "type": "Talk",
+    "startTime": "2025-09-12T11:30:00+00:00",
+    "endTime": "2025-09-12T11:55:00+00:00",
+    "room": "Stage 3",
+    "description": "Your deposits earn no interest, but when you need a loan, you pay through the nose. Finance today is built to extract from its users, turning money into something that works against you. History doesn’t repeat, but it rhymes. In the 19th century, farmers and artisans escaped the system by becoming their own bank: Pooling savings, lending to each other fairly, and taking back control. This talk explores what we can learn from them today, and how blockchain lets us build finance that we actually own — with user agency, upside, and the power to co-create the rails themselves.",
+    "speakers": {
+      "speakers_1": "Dr. Friederike Ernst"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T13:20:11.499+00:00",
+    "updatedAt": "2025-09-11T08:10:43.995+00:00",
+    "publishedAt": "2025-09-11T08:10:44.012+00:00"
+  },
+  {
+    "id": 77,
+    "documentId": "xr0f1zijumifoa6dcdon19n9",
+    "title": "Censorship Resistance & Polkadot's Collator Protocol",
+    "track": "Research",
+    "type": "Talk",
+    "startTime": "2025-09-12T11:30:00+00:00",
+    "endTime": "2025-09-12T12:05:00+00:00",
+    "room": "Stage 1",
+    "description": "All layer two protocols have serious gaps in their liveness assurances known as \"capture attacks\", in which a super-majority dishonest layer two nodes exploits the layer one to excludes the one honest layer two node.\n\nWe'll discuss how the polkadot collator protocol shall defeat \"capture attacks\", so that a single honest collator prevents cpature.  In polkadot, we shall move user accounts, staking, slashing, governance, validator elections, and any future DKGs from the relay chain to system parachains, so defeating \"capture attacks\" helps minimize our security assumptions.  ",
+    "speakers": {
+      "speaker_1": "Jeff Burdges"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-12T10:34:47.01+00:00",
+    "updatedAt": "2025-09-12T10:34:47.01+00:00",
+    "publishedAt": "2025-09-12T10:34:47.019+00:00"
+  },
+  {
+    "id": 78,
+    "documentId": "enberqae9gvry982sf1ulujt",
+    "title": "The spectrum of Influence",
+    "track": "Ecosystem",
+    "type": "Panel Discussion",
+    "startTime": "2025-09-12T11:45:00+00:00",
+    "endTime": "2025-09-12T12:25:00+00:00",
+    "room": "Stage 2",
+    "description": "This panel explores the different ways people shape crypto — not just through markets or memes, but through presence, connection, and how they show up.",
+    "speakers": {
+      "speaker_1": "Cryptoleon",
+      "speaker_2": "Carlitosway",
+      "speaker_3": "Carlo",
+      "speaker_4": "June Holderith"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-05T21:58:05.762+00:00",
+    "updatedAt": "2025-09-11T22:05:23.752+00:00",
+    "publishedAt": "2025-09-11T22:05:23.762+00:00"
+  },
+  {
+    "id": 79,
+    "documentId": "l771xng6ib6nxp65qbkm6kdm",
+    "title": "SpaceComputer - Out of this World Programmable Platform",
+    "track": "Application",
+    "type": "Talk",
+    "startTime": "2025-09-12T12:00:00+00:00",
+    "endTime": "2025-09-12T12:25:00+00:00",
+    "room": "Stage 3",
+    "description": "The talk explores the vision of confidential compute L1 running on the LEO constellation. We focus on the introduction of the spaceTEE and how it can enhance the pre-confirmations and security for its users on Earth, including L1s and L2s.",
+    "speakers": {
+      "speaker_1": "Filip Rezabek"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T13:22:48.454+00:00",
+    "updatedAt": "2025-09-01T21:01:01.655+00:00",
+    "publishedAt": "2025-09-01T21:01:01.672+00:00"
+  },
+  {
+    "id": 80,
+    "documentId": "pnhbqv2zm0rolpya10qbia21",
+    "title": "Data-Driven Growth: Accelerating Web3 and DAO Growth through Quantitative Analytics",
+    "track": "Research",
+    "type": "Talk",
+    "startTime": "2025-09-12T12:10:00+00:00",
+    "endTime": "2025-09-12T12:45:00+00:00",
+    "room": "Stage 1",
+    "description": "Every blockchain/dApp must grow and acquire users. The three core methods: Airdrops, Grants, and Liquid Incentives, each come with tradeoffs. It shows key metrics to evaluate, score, and optimize these strategies for sustainable, data-driven growth.",
+    "speakers": {
+      "speaker_1": "Dr. Christian Ziegler"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T15:01:16.15+00:00",
+    "updatedAt": "2025-09-06T18:07:05.464+00:00",
+    "publishedAt": "2025-09-06T18:07:05.472+00:00"
+  },
+  {
+    "id": 81,
+    "documentId": "jdt5t8ltl0eqcr5g4585uio3",
+    "title": "Beyond Hype: Consulting Insights on Web3 Strategy",
+    "track": "Application",
+    "type": "Talk",
+    "startTime": "2025-09-12T12:30:00+00:00",
+    "endTime": "2025-09-12T13:10:00+00:00",
+    "room": "Stage 3",
+    "description": "In this panel, leading consulting experts will share their first-hand insights on how enterprises, startups, and investors can cut through the hype and build sustainable Web3 strategies. The discussion will highlight real-world use cases, strategic frameworks, and lessons learned from advising clients at the forefront of blockchain adoption.",
+    "speakers": {
+      "speaker_1": "Husen Kapasi",
+      "speaker_2": "Jan-Eric Dippel",
+      "speaker_3": "Dr. Dirk Sturz",
+      "speaker_4": "Alexander Klöpper"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T13:24:17.253+00:00",
+    "updatedAt": "2025-09-11T22:07:12.498+00:00",
+    "publishedAt": "2025-09-11T22:07:12.508+00:00"
+  },
+  {
+    "id": 82,
+    "documentId": "kd3gcc83r649w6xr627owyub",
+    "title": "Challenges of an Exchange",
+    "track": "Regulation",
+    "type": "Fireside Chat",
+    "startTime": "2025-09-12T12:30:00+00:00",
+    "endTime": "2025-09-12T12:55:00+00:00",
+    "room": "Stage 2",
+    "description": "An inside look at the challenges of running a crypto exchange under the EU’s strict regulatory framework, highlighting how these guidelines enhance investor safety and trust in digital assets.",
+    "speakers": {
+      "speaker_1": "Jonas Jünger"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T20:34:37.106+00:00",
+    "updatedAt": "2025-09-06T11:01:59.784+00:00",
+    "publishedAt": "2025-09-06T11:01:59.791+00:00"
+  },
+  {
+    "id": 83,
+    "documentId": "qf5nx0ui9eho81t88o1cyup9",
+    "title": "Data Center Execution Assurance - Closing the Gap in TEE Deployment Strategies",
+    "track": "Research",
+    "type": "Talk",
+    "startTime": "2025-09-12T12:50:00+00:00",
+    "endTime": "2025-09-12T13:25:00+00:00",
+    "room": "Stage 1",
+    "description": null,
+    "speakers": {
+      "speaker_1": "Filip Rezabek"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T14:59:16.295+00:00",
+    "updatedAt": "2025-09-07T14:58:24.686+00:00",
+    "publishedAt": "2025-09-07T14:58:24.7+00:00"
+  },
+  {
+    "id": 84,
+    "documentId": "alzsa2gzbzxp8lsyij41ebns",
+    "title": "Shaping the Future of Financial Market Infrastructures with DLT and Wholesale CBDC",
+    "track": "Regulation",
+    "type": "Talk",
+    "startTime": "2025-09-12T13:00:00+00:00",
+    "endTime": "2025-09-12T13:25:00+00:00",
+    "room": "Stage 2",
+    "description": "The talk covers wholesale CBDC and DLT, their role for future financial market infrastructures, insights from the ECB’s 2024 exploratory work, and the Eurosystem’s outlook on short- and long-term settlement solutions.",
+    "speakers": {
+      "speaker_1": "Dr. Besfort Shala"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T18:37:59.173+00:00",
+    "updatedAt": "2025-09-01T21:27:07.389+00:00",
+    "publishedAt": "2025-09-01T21:27:07.396+00:00"
+  },
+  {
+    "id": 85,
+    "documentId": "r2y242e47a9ktems77k1lw5l",
+    "title": "Conviction Capital: VC Perspectives on What’s Next",
+    "track": "Application",
+    "type": "Panel Discussion",
+    "startTime": "2025-09-12T13:15:00+00:00",
+    "endTime": "2025-09-12T13:55:00+00:00",
+    "room": "Stage 3",
+    "description": null,
+    "speakers": {
+      "speaker_1": "Dimitrios Chatzianagnostou",
+      "speaker_2": "Dr. David An",
+      "speaker_3": "Bastian Wetzel",
+      "speaker_4": "Anies Khan",
+      "speaker_5": "Sabrina Goerlich"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T13:33:23.321+00:00",
+    "updatedAt": "2025-09-07T09:23:04.576+00:00",
+    "publishedAt": "2025-09-07T09:23:04.586+00:00"
+  },
+  {
+    "id": 86,
+    "documentId": "ohlyg1a0lve1u8hoedctrbus",
+    "title": "EF Research Challenge: Closing",
+    "track": "Workshop",
+    "type": "Workshop",
+    "startTime": "2025-09-12T13:30:00+00:00",
+    "endTime": "2025-09-12T15:00:00+00:00",
+    "room": "Gern",
+    "description": "Concise presentations followed by evaluation, judging, feedback, and announcement of winners",
+    "speakers": null,
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-07T17:22:50.402+00:00",
+    "updatedAt": "2025-09-07T22:10:10.275+00:00",
+    "publishedAt": "2025-09-07T22:10:45.588+00:00"
+  },
+  {
+    "id": 87,
+    "documentId": "wd8synjfg62ohyis8mpczx5r",
+    "title": "The Future of Money - A tale of CBDC, stablecoins and deposit tokens",
+    "track": "Ecosystem",
+    "type": "Panel Discussion",
+    "startTime": "2025-09-12T13:30:00+00:00",
+    "endTime": "2025-09-12T14:10:00+00:00",
+    "room": "Stage 2",
+    "description": "Panel discussion: Stablecoins, CBDCs and tokenized deposits: How can Europe secure currency sovereignty against USD dominance, balance regulation with innovation, and shape the future of money?",
+    "speakers": {
+      "speaker_1": "Lars Hupel",
+      "speaker_2": "Wolfgang Berger",
+      "speaker_3": "Maximilian Baum",
+      "speaker_4": "Meglena Grueva",
+      "speaker_5": "Atakan Kavuklu"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T15:24:42.006+00:00",
+    "updatedAt": "2025-09-07T09:10:51.261+00:00",
+    "publishedAt": "2025-09-07T09:10:51.27+00:00"
+  },
+  {
+    "id": 88,
+    "documentId": "wlnza780yramm2jvetwlma9s",
+    "title": "Optimistic MEV in Ethereum Layer 2s: Why Blockspace Is Always in Demand",
+    "track": "Research",
+    "type": "Talk",
+    "startTime": "2025-09-12T13:30:00+00:00",
+    "endTime": "2025-09-12T14:05:00+00:00",
+    "room": "Stage 1",
+    "description": "Layer 2 rollups are rapidly absorbing DeFi activity, securing over $40 billion and accounting for nearly half of Ethereum's DEX volume by Q1 2025, yet their MEV dynamics remain understudied. We address this gap by defining and quantifying optimistic MEV, a form of speculative, on-chain MEV whose detection and execution logic reside largely on-chain in smart contracts. As a result of their speculative nature and lack of off-chain opportunity verification, optimistic MEV transactions frequently decide not to execute any trades.",
+    "speakers": {
+      "speaker_1": "Ozan Solmaz"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T15:06:03.067+00:00",
+    "updatedAt": "2025-09-12T08:47:55.862+00:00",
+    "publishedAt": "2025-09-12T08:47:55.871+00:00"
+  },
+  {
+    "id": 89,
+    "documentId": "g9q1t0ljiowdq6tfhyrtuox1",
+    "title": "The Forking Way: When TEEs Meet Consensus",
+    "track": "Research",
+    "type": "Talk",
+    "startTime": "2025-09-12T14:10:00+00:00",
+    "endTime": "2025-09-12T14:45:00+00:00",
+    "room": "Stage 1",
+    "description": "Many blockchain platforms now integrate Trusted Execution Environments (TEEs) for confidential computing. We systematize 29 such solutions, reveal four main integration approaches, uncover new forking attacks, and propose effective countermeasures.",
+    "speakers": {
+      "speaker_1": "Annika Wilde"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T15:04:50.723+00:00",
+    "updatedAt": "2025-09-01T21:01:37.034+00:00",
+    "publishedAt": "2025-09-01T21:01:37.041+00:00"
+  },
+  {
+    "id": 90,
+    "documentId": "wob9vqx5mu22wctr00xnvqgy",
+    "title": "The Future of Stablecoins: Safe Asset or Systemic Risk?",
+    "track": "Regulation",
+    "type": "Panel Discussion",
+    "startTime": "2025-09-12T14:15:00+00:00",
+    "endTime": "2025-09-12T15:10:00+00:00",
+    "room": "Stage 3",
+    "description": "to be announced soon",
+    "speakers": {
+      "speaker_1": "Patrick Hansen",
+      "speaker_2": "Walter Börst",
+      "speaker_3": "Veronika Ferstl",
+      "speaker_4": "Dr. Anika Patz"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T13:37:40.695+00:00",
+    "updatedAt": "2025-09-12T10:29:49.538+00:00",
+    "publishedAt": "2025-09-12T10:29:49.555+00:00"
+  },
+  {
+    "id": 91,
+    "documentId": "zw5dwh1bya5xy7vssepodu03",
+    "title": "Your Data, Your Logic, Your Internet",
+    "track": "Application",
+    "type": "Talk",
+    "startTime": "2025-09-12T14:15:00+00:00",
+    "endTime": "2025-09-12T14:40:00+00:00",
+    "room": "Stage 2",
+    "description": "Who truly owns your digital life? This talk explores data sovereignty, the limits of Web2, and how the Internet Computer enables a decentralised cloud where users own and control their data and apps.",
+    "speakers": {
+      "speaker_1": "Björn Aßmann"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-01T21:09:17.649+00:00",
+    "updatedAt": "2025-09-08T19:20:24.406+00:00",
+    "publishedAt": "2025-09-08T19:20:24.416+00:00"
+  },
+  {
+    "id": 92,
+    "documentId": "wc0vpveea3s71m6h8kel6625",
+    "title": "Digital Assets and Taxation: How to use the law to your own advantage!",
+    "track": "Regulation",
+    "type": "Talk",
+    "startTime": "2025-09-12T14:45:00+00:00",
+    "endTime": "2025-09-12T15:10:00+00:00",
+    "room": "Stage 2",
+    "description": "As the saying goes \"Nothing is certain except death and taxes\" and thats not different for crypto. But taxes are not made in mind of market cycles so we will look into different strategies and risks between bull and bear markets.",
+    "speakers": {
+      "speaker_1": "Werner Hoffmann"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T15:27:13.698+00:00",
+    "updatedAt": "2025-09-09T17:22:18.016+00:00",
+    "publishedAt": "2025-09-09T17:22:18.029+00:00"
+  },
+  {
+    "id": 93,
+    "documentId": "kx9t89f64vocjp1et5xn33zj",
+    "title": "To Be Announced Soon",
+    "track": "Research",
+    "type": "Talk",
+    "startTime": "2025-09-12T14:50:00+00:00",
+    "endTime": "2025-09-12T15:25:00+00:00",
+    "room": "Stage 1",
+    "description": "To Be Announced Soon (This will be an online talk)",
+    "speakers": {
+      "speaker_1": "Benedikt Bünz"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-08-31T15:03:24.513+00:00",
+    "updatedAt": "2025-09-10T16:22:47.274+00:00",
+    "publishedAt": "2025-09-10T16:22:47.282+00:00"
+  },
+  {
+    "id": 94,
+    "documentId": "z4mwoxgzc7eg3ty99ekcjm3k",
+    "title": "Student Initiatives Night",
+    "track": "Sub Events",
+    "type": "Talk",
+    "startTime": "2025-09-12T15:15:00+00:00",
+    "endTime": "2025-09-12T16:00:00+00:00",
+    "room": "Stage 3",
+    "description": null,
+    "speakers": null,
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-05T21:31:58.885+00:00",
+    "updatedAt": "2025-09-10T16:15:03.144+00:00",
+    "publishedAt": "2025-09-10T16:15:03.165+00:00"
+  },
+  {
+    "id": 95,
+    "documentId": "aepd6wctr09krds7yxgfjpy6",
+    "title": "TBC'25: Closing Ceremony",
+    "track": "TBC'25",
+    "type": "Talk",
+    "startTime": "2025-09-12T16:05:00+00:00",
+    "endTime": "2025-09-12T16:30:00+00:00",
+    "room": "Lab Lounge",
+    "description": "Official closing of the TUM Blockchain Conference 2025",
+    "speakers": {
+      "speaker_1": "Gopi Mehta",
+      "speaker_2": "Felix Rihacek"
+    },
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-04T13:34:03.135+00:00",
+    "updatedAt": "2025-09-10T13:02:27.284+00:00",
+    "publishedAt": "2025-09-10T13:02:27.299+00:00"
+  },
+  {
+    "id": 96,
+    "documentId": "sqbt836x9oyh4zkv76mvtczd",
+    "title": "TBC’25: The Official After Party | Sponsored by Bitvavo",
+    "track": "Sub Events",
+    "type": null,
+    "startTime": "2025-09-12T17:00:00+00:00",
+    "endTime": "2025-09-12T20:00:00+00:00",
+    "room": "Lab Lounge",
+    "description": "Official After Party of the TUM Blockchain Conference 2025!",
+    "speakers": null,
+    "isSpecialSession": null,
+    "registrationLink": null,
+    "createdAt": "2025-09-05T21:35:04.177+00:00",
+    "updatedAt": "2025-09-11T04:58:12.294+00:00",
+    "publishedAt": "2025-09-11T04:58:12.305+00:00"
+  }
+]

@@ -1,0 +1,2309 @@
+[
+  {
+    "documentId": "o689c5ymuvl8xhnz80d1foai",
+    "sessionId": null,
+    "event": "hackathon",
+    "title": "Hands-on Privacy: Building a zk-SNARK Proof",
+    "description": "An introduction to zk-SNARKs and their core properties, a look at the frameworks that implement them, then a hands-on tutorial in which you build your first zk-SNARK proof. Bring your laptop.",
+    "type": "Workshop",
+    "startTime": "2026-01-30T15:00:00+00:00",
+    "endTime": null,
+    "room": "Workshop Room",
+    "timeTba": false,
+    "track": null,
+    "speakerNames": null,
+    "speakers": [
+      {
+        "name": "Veronika Bauer"
+      }
+    ]
+  },
+  {
+    "documentId": "nxg3oxj3o2i88brbtf31yzpl",
+    "sessionId": "conference-opening",
+    "event": "conference",
+    "title": "TUM Blockchain Conference 2026 Opening",
+    "description": null,
+    "type": "Opening",
+    "startTime": "2026-10-29T08:00:00+00:00",
+    "endTime": "2026-10-29T08:15:00+00:00",
+    "room": "Nakamoto Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Felix Rihacek",
+      "speaker_2": "Amelie Leininger"
+    },
+    "speakers": [
+      {
+        "name": "Felix Rihacek"
+      },
+      {
+        "name": "Amelie Leininger"
+      }
+    ]
+  },
+  {
+    "documentId": "k6v3frx1kctrrg1pd1771aqx",
+    "sessionId": "cex-and-dex",
+    "event": "conference",
+    "title": "CEX and DEX: Convergence or Competition?",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-29T08:20:00+00:00",
+    "endTime": "2026-10-29T09:00:00+00:00",
+    "room": "Nakamoto Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "moderator": "David Kurz",
+      "speaker_1": "Per Möller",
+      "speaker_2": "Julian Ullrich"
+    },
+    "speakers": [
+      {
+        "name": "David Kurz"
+      },
+      {
+        "name": "Per Möller"
+      },
+      {
+        "name": "Julian Ullrich"
+      }
+    ]
+  },
+  {
+    "documentId": "z2lttwhpr0wm8uuw7jbei1vr",
+    "sessionId": "future-of-ai-verifiable-science",
+    "event": "conference",
+    "title": "Why the Future of AI Depends on Verifiable Science",
+    "description": "Artificial Intelligence is rapidly becoming a new layer of scientific research. But while AI systems continue to improve in capability, one fundamental challenge remains unresolved: trust.  \nHow can we verify where scientific knowledge originates, whether evidence has been altered, who created or contributed to a digital asset, or whether an AI-generated output is based on trustworthy sources?  \nDrawing on seven years of experience building bloxberg, an international blockchain infrastructure for science and research, this talk explores how blockchain-based provenance, decentralized governance and institutional collaboration can form a trust layer for increasingly AI-driven research. Rather than presenting blockchain as the goal, it looks at how decentralized technologies can help make scientific knowledge more verifiable, resilient and trustworthy.",
+    "type": "Talk",
+    "startTime": "2026-10-29T08:20:00+00:00",
+    "endTime": "2026-10-29T08:45:00+00:00",
+    "room": "Hopper Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Dr. Sandra Vengadasalam"
+    },
+    "speakers": [
+      {
+        "name": "Dr. Sandra Vengadasalam"
+      }
+    ]
+  },
+  {
+    "documentId": "caddxjf1tf0zb737csgmo5kr",
+    "sessionId": "exotic-interest-rate-derivatives",
+    "event": "conference",
+    "title": "The Exotic Derivatives Missing from Blockchain Interest-Rate Markets",
+    "description": "Perpetual futures represent the primary risk-transfer instrument in digital-asset markets. Because they never expire, exchanges employ recurring funding payments to anchor perpetual prices to spot markets. These payments frequently reverse direction and generate severe drawdowns, even for delta-neutral positions. Rather than forcing hedgers to absorb these losses internally or surrender positive carry through fixed-for-floating swaps, we formulate perpetual funding as an insurable, one-sided loss process. Using 7.3 years of Bitcoin perpetual-funding data across major centralized exchanges, we design three contingent option contracts: an Interval Floor targeting individual payment spikes, a Distress-Activated Floor targeting sustained episodes, and an Aggregate Stop-Loss targeting cumulative horizon drawdowns. While a partial fixed-rate swap minimizes total cost for loose risk targets, linear swaps become strictly infeasible at tighter risk limits, where contingent option protection becomes mandatory. For intermediate limits, contract ranking depends on underwriter valuation: capital-loaded pricing favors the Interval Floor, whereas probability-distorted pricing favors the Aggregate Stop-Loss. Across all pricing regimes, the Aggregate Stop-Loss eliminates the most tail risk per premium dollar, establishing at full coverage an exact contractual ceiling on retained loss.",
+    "type": "Keynote",
+    "startTime": "2026-10-29T08:30:00+00:00",
+    "endTime": "2026-10-29T08:55:00+00:00",
+    "room": "Turing Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Ivan von Greiff"
+    },
+    "speakers": [
+      {
+        "name": "Ivan von Greiff"
+      }
+    ]
+  },
+  {
+    "documentId": "jxtrsftmfm4hjs6510cp134g",
+    "sessionId": "cryptanalysis-of-witness-encryption",
+    "event": "conference",
+    "title": "Cryptanalysis of Witness Encryption: A Path to Bitcoin Privacy",
+    "description": "Witness encryption unlocks powerful capabilities on Bitcoin without requiring consensus changes, for example enabling private payments. We present a novel witness encryption construction and explore its core mathematical foundations. We will show how to analyze the security of this cryptographic scheme using several attack vectors and discuss what this means for making witness encryption more practical.",
+    "type": "Talk",
+    "startTime": "2026-10-29T08:50:00+00:00",
+    "endTime": "2026-10-29T09:15:00+00:00",
+    "room": "Hopper Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Markus Schofnegger"
+    },
+    "speakers": [
+      {
+        "name": "Markus Schofnegger"
+      }
+    ]
+  },
+  {
+    "documentId": "kma9rl01n962nj71rfrcqr46",
+    "sessionId": "the-mechanics-of-market-manipulation",
+    "event": "conference",
+    "title": "The Mechanics of Market Manipulation",
+    "description": null,
+    "type": "Keynote",
+    "startTime": "2026-10-29T09:00:00+00:00",
+    "endTime": "2026-10-29T09:25:00+00:00",
+    "room": "Turing Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Dr. Nina-Luisa Siedler"
+    },
+    "speakers": [
+      {
+        "name": "Dr. Nina-Luisa Siedler"
+      }
+    ]
+  },
+  {
+    "documentId": "mfydbhjorrphnepx6t4kevqr",
+    "sessionId": "ai-powered-smart-contract-security",
+    "event": "conference",
+    "title": "AI-Powered Smart Contract Security: From Weeks to Seconds",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-29T09:05:00+00:00",
+    "endTime": "2026-10-29T09:45:00+00:00",
+    "room": "Nakamoto Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "moderator": "Dr. Sebastian Banescu",
+      "speaker_1": "Yannik Heinze",
+      "speaker_2": "Sebastian Fritsch",
+      "speaker_3": "Thomas Niedermayer"
+    },
+    "speakers": [
+      {
+        "name": "Dr. Sebastian Banescu"
+      },
+      {
+        "name": "Thomas Niedermayer"
+      },
+      {
+        "name": "Yannik Heinze"
+      },
+      {
+        "name": "Sebastian Fritsch"
+      }
+    ]
+  },
+  {
+    "documentId": "kp107n4a9moteafhw89xc2mn",
+    "sessionId": "day1-turing-1120",
+    "event": "conference",
+    "title": "Extensions of ML-DSA (Dilithium) and FN-DSA (Falcon) quantum-safe signatures to privacy applications",
+    "description": null,
+    "type": "Talk",
+    "startTime": "2026-10-29T09:20:00+00:00",
+    "endTime": "2026-10-29T09:45:00+00:00",
+    "room": "Hopper Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Vadim Lyubashevsky"
+    },
+    "speakers": [
+      {
+        "name": "Vadim Lyubashevsky"
+      }
+    ]
+  },
+  {
+    "documentId": "benciwsixk9kkcs1is9nszi9",
+    "sessionId": "self-custody-in-2026",
+    "event": "conference",
+    "title": "Self-Custody in 2026 — Hardware Wallets After a Year of Record Hacks",
+    "description": "Amid the recent hacks and leaks, self-custody has come to be viewed by some investors as a burden rather than a desirable mode of asset management. Are wallets a dying animal or can they still play a role in retail and institutional adoption?",
+    "type": "Keynote",
+    "startTime": "2026-10-29T09:30:00+00:00",
+    "endTime": "2026-10-29T09:55:00+00:00",
+    "room": "Turing Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Nikita Eriashev"
+    },
+    "speakers": [
+      {
+        "name": "Nikita Eriashev"
+      }
+    ]
+  },
+  {
+    "documentId": "b459hv4wmk3mzhz17b52r92p",
+    "sessionId": "day1-turing-1050",
+    "event": "conference",
+    "title": "Velox: Practical Asynchronous MPC from Lightweight Cryptography",
+    "description": "Multi-party computation (MPC) lets mutually distrusting parties jointly compute a function on private inputs, revealing only the output even when an adversary controls up to t parties. Despite a decade of effort to make MPC practical, most libraries either assume a synchronous network or rely heavily on public-key operations, limiting them to a few dozen parties. We present Velox, an asynchronous MPC protocol that guarantees fairness against an optimal adversary corrupting t < n/3 parties. Velox relies almost entirely on symmetric-key encryption and hash functions, which are 2–3 orders of magnitude faster than public-key primitives and remain secure against quantum adversaries. It is also communication-efficient, achieving linear amortized communication in circuit size with only O(n³) field elements of additive overhead—just 9.33 field elements per party per multiplication gate, over 10× less than the state of the art.\n\nWe implement both the offline and online phases of Velox and evaluate it on a geographically distributed testbed using anonymous broadcast as a real-world application. Velox shuffles a batch of 256 messages in 4 seconds with 16 parties and 18 seconds with 64 parties, improving latency by 36× and 28.6× over the prior best work, and scales to 112 parties in under 50 seconds end to end. These results remove key barriers facing prior asynchronous MPC solutions and make asynchronous MPC practical for deployments involving hundreds of parties.",
+    "type": "Talk",
+    "startTime": "2026-10-29T09:50:00+00:00",
+    "endTime": "2026-10-29T10:15:00+00:00",
+    "room": "Hopper Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Chen-Da Liu-Zhang"
+    },
+    "speakers": [
+      {
+        "name": "Chen-Da Liu-Zhang"
+      }
+    ]
+  },
+  {
+    "documentId": "fv9n1k6152kmgwur7bxlu1em",
+    "sessionId": "technical-regulatory-panel",
+    "event": "conference",
+    "title": "Technical Regulatory Panel: Autonomous Code Compliance and EU Regulation",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-29T09:50:00+00:00",
+    "endTime": "2026-10-29T10:30:00+00:00",
+    "room": "Nakamoto Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "moderator": "Ondřej Kovařík",
+      "speaker_1": "Billy Rennekamp",
+      "speaker_2": "Dr. Nina-Luisa Siedler"
+    },
+    "speakers": [
+      {
+        "name": "Ondřej Kovařík"
+      },
+      {
+        "name": "Dr. Nina-Luisa Siedler"
+      },
+      {
+        "name": "Billy Rennekamp"
+      }
+    ]
+  },
+  {
+    "documentId": "qrniq6uir4geecochj60u5f1",
+    "sessionId": "the-infrastructure-vulnerability",
+    "event": "conference",
+    "title": "Proof of Authenticity: Rethinking File Sharing",
+    "description": null,
+    "type": "Keynote",
+    "startTime": "2026-10-29T10:00:00+00:00",
+    "endTime": "2026-10-29T10:25:00+00:00",
+    "room": "Turing Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Tarkan Yavas",
+      "speaker_2": "Arslan Brömme"
+    },
+    "speakers": [
+      {
+        "name": "Tarkan Yavas"
+      },
+      {
+        "name": "Arslan Brömme"
+      }
+    ]
+  },
+  {
+    "documentId": "mdpom8reb1hifq6kfuhf6kql",
+    "sessionId": "bitz-proofs-and-commitments",
+    "event": "conference",
+    "title": "BitZ: proofs and commitments in arbitrary rings through binary fields",
+    "description": "BitZ is a hash-based Polynomial Commitment Scheme (PCS) for committing to multilinear polynomials with coefficients in an arbitrary finitely generated ring, e.g. a finite field F, the integers Z, a cyclotomic ring, etc. Moreover, given another arbitrary ring R and a ring homomorphism from S to R, BitZ then proves evaluation claims over R. BitZ's costs depend almost exclusively on the number of bits and not on R or S or the homomorphism!",
+    "type": "Talk",
+    "startTime": "2026-10-29T10:20:00+00:00",
+    "endTime": "2026-10-29T10:45:00+00:00",
+    "room": "Hopper Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Ali Parvizi"
+    },
+    "speakers": [
+      {
+        "name": "Ali Parvizi"
+      }
+    ]
+  },
+  {
+    "documentId": "omm8md92xufpbvlzpqt4wcwi",
+    "sessionId": "identity-humans-and-ai",
+    "event": "conference",
+    "title": "Identity in a World of Humans and AI",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-29T10:30:00+00:00",
+    "endTime": "2026-10-29T11:10:00+00:00",
+    "room": "Turing Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "moderator": "Irfan Khan",
+      "speaker_1": "Raj Patil",
+      "speaker_2": "Prof. Dr. Jens Strüker",
+      "speaker_3": "Raido Saar"
+    },
+    "speakers": [
+      {
+        "name": "Raj Patil"
+      },
+      {
+        "name": "Prof. Dr. Jens Strüker"
+      },
+      {
+        "name": "Raido Saar"
+      },
+      {
+        "name": "Irfan Khan"
+      }
+    ]
+  },
+  {
+    "documentId": "r1988fiaje8v95iqjohix4ib",
+    "sessionId": "how-prediction-markets-actually-resolve",
+    "event": "conference",
+    "title": "Winning Without Predicting: Arbitrage in Prediction Markets",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-29T10:35:00+00:00",
+    "endTime": "2026-10-29T11:15:00+00:00",
+    "room": "Nakamoto Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "moderator": "Christian Smorra",
+      "speaker_1": "Jonas Gebele",
+      "speaker_2": "Marco Gortan"
+    },
+    "speakers": [
+      {
+        "name": "Jonas Gebele"
+      },
+      {
+        "name": "Marco Gortan"
+      },
+      {
+        "name": "Christian Smorra"
+      }
+    ]
+  },
+  {
+    "documentId": "oivw6lv510o02fxcu8g906xi",
+    "sessionId": "day1-turing-1150",
+    "event": "conference",
+    "title": "Knowledge Without Extraction? The Algebraic Blind Spot",
+    "description": "Pairing-based polynomial commitments are a cornerstone of modern zk-SNARKs. But what do their security proofs actually guarantee? I will discuss the widespread use of the Algebraic Group Model (AGM) for proving that a prover “knows” the polynomial behind a commitment. For a broad class of practical polynomial commitment schemes, we show that AGM knowledge soundness amounts to a consistency property weaker than evaluation binding. Our results expose a precise gap between knowledge soundness in the AGM and extraction in the standard model, clarifying what blockchain proof-system designers can, and cannot, conclude from AGM security proofs.",
+    "type": "Keynote",
+    "startTime": "2026-10-29T10:50:00+00:00",
+    "endTime": "2026-10-29T11:15:00+00:00",
+    "room": "Hopper Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Pavel Hubáček"
+    },
+    "speakers": [
+      {
+        "name": "Pavel Hubáček"
+      }
+    ]
+  },
+  {
+    "documentId": "rb2jtu25mosh216drbsh3a2b",
+    "sessionId": "tokenize-everything",
+    "event": "conference",
+    "title": "Stablecoins Everywhere: Adoption, Identity & Privacy",
+    "description": "From centralized exchanges and everyday payments to DeFi, where are stablecoins being used today, and what comes next? Magnus Jones, David Kurz and Raido Saar discuss adoption across Europe, Africa, Latin America, India and Asia, the role of major issuers, and emerging approaches to stablecoin backing. The panel also explores how transaction reporting, digital identity and monitoring intersect with privacy, offering an honest assessment of market realities beyond the headlines.",
+    "type": "Panel",
+    "startTime": "2026-10-29T11:15:00+00:00",
+    "endTime": "2026-10-29T11:55:00+00:00",
+    "room": "Turing Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Magnus Jones",
+      "speaker_2": "David Kurz",
+      "speaker_3": "Raido Saar"
+    },
+    "speakers": [
+      {
+        "name": "Magnus Jones"
+      },
+      {
+        "name": "David Kurz"
+      },
+      {
+        "name": "Raido Saar"
+      }
+    ]
+  },
+  {
+    "documentId": "b01t2ewv7x69t73s7kh5avbr",
+    "sessionId": "plonk-without-random-oracles",
+    "event": "conference",
+    "title": "Plonk Without Random Oracles",
+    "description": "Plonk is one of the most influential and widely used zk-SNARKs, with proofs of constant size (0.5 kB), sublinear verification time, and circuit-independent setup. All prior security analyses of Plonk - of both knowledge soundness and zero knowledge (ZK) - are in the random-oracle model (ROM), which recent work has shown to be especially problematic in the context of proof systems. Moreover, a security proof in the ROM does not justify using a system recursively, a powerful technique currently used e.g. in “zk-rollups.”\n\nWe show that for analyzing Plonk, the ROM can be avoided when making the “zero-testing” (ZT) assumption on the used hash function (and the commitment scheme). ZT is a non-interactive, falsifiable hardness assumption. Assuming ZT, we prove Plonk knowledge-sound in the algebraic group model (AGM) and computationally ZK in the standard model. Using Plonk recursively can now be justified in the recursive AGM.\n\nTo increase confidence in ZT, we prove that it holds in the ROM assuming the used commitment scheme is binding. Moreover, when using KZG commitments in the generic group model we show that collision resistance of the hash function implies ZT.",
+    "type": "Keynote",
+    "startTime": "2026-10-29T11:20:00+00:00",
+    "endTime": "2026-10-29T11:45:00+00:00",
+    "room": "Hopper Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Marek Sefranek"
+    },
+    "speakers": [
+      {
+        "name": "Marek Sefranek"
+      }
+    ]
+  },
+  {
+    "documentId": "epuangtxzlmjss7ru3q15yec",
+    "sessionId": "agent-economy",
+    "event": "conference",
+    "title": "Why Agents Need Blockchain",
+    "description": null,
+    "type": "Keynote",
+    "startTime": "2026-10-29T11:20:00+00:00",
+    "endTime": "2026-10-29T11:45:00+00:00",
+    "room": "Nakamoto Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Phil Isenmann"
+    },
+    "speakers": [
+      {
+        "name": "Phil Isenmann"
+      }
+    ]
+  },
+  {
+    "documentId": "bfczk9idk011ry6h2t5t0lr4",
+    "sessionId": "break-2026-10-29-1245-nakamoto-stage",
+    "event": "conference",
+    "title": "Lunch Break",
+    "description": null,
+    "type": "Break",
+    "startTime": "2026-10-29T11:45:00+00:00",
+    "endTime": "2026-10-29T12:30:00+00:00",
+    "room": "Nakamoto Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": null,
+    "speakers": []
+  },
+  {
+    "documentId": "kbba1s5gh4v6n7ugyqsf3qbf",
+    "sessionId": "break-2026-10-29-1245-turing-stage",
+    "event": "conference",
+    "title": "Lunch Break",
+    "description": null,
+    "type": "Break",
+    "startTime": "2026-10-29T11:45:00+00:00",
+    "endTime": "2026-10-29T12:30:00+00:00",
+    "room": "Hopper Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": null,
+    "speakers": []
+  },
+  {
+    "documentId": "mup7iwfhbdcjawtbulkzudqm",
+    "sessionId": "break-2026-10-29-1245-hopper-stage",
+    "event": "conference",
+    "title": "Lunch Break",
+    "description": null,
+    "type": "Break",
+    "startTime": "2026-10-29T11:55:00+00:00",
+    "endTime": "2026-10-29T12:40:00+00:00",
+    "room": "Turing Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": null,
+    "speakers": []
+  },
+  {
+    "documentId": "m9a7z5j8qf6sytqaqbxsjeg6",
+    "sessionId": "architects-of-tomorrow",
+    "event": "conference",
+    "title": "Architects of Tomorrow: How Student Innovation is Redefining Industry Standards",
+    "description": null,
+    "type": "Fireside Chat",
+    "startTime": "2026-10-29T12:30:00+00:00",
+    "endTime": "2026-10-29T13:00:00+00:00",
+    "room": "Nakamoto Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Gopi Mehta",
+      "speaker_2": "Antoine Manival"
+    },
+    "speakers": [
+      {
+        "name": "Gopi Mehta"
+      },
+      {
+        "name": "Antoine Manival"
+      }
+    ]
+  },
+  {
+    "documentId": "qm9mcvmvc4zeyyp3acdo056t",
+    "sessionId": "bugs-in-zkp-programs",
+    "event": "conference",
+    "title": "Language-Agnostic Detection of Bugs in ZKP Programs",
+    "description": "Zero-knowledge proofs (ZKPs) allow a prover to convince a verifier of a statement's truth without revealing any other information. In recent years, ZKPs have matured into a practical technology underpinning major applications. However, implementing ZKP programs remains challenging, as they operate over arithmetic circuits that encode the logic of both the prover and the verifier. Therefore, developers must not only express the computations for generating proofs, but also explicitly specify the constraints for verification. As recent studies have shown, this decoupling may lead to critical ZKP-specific vulnerabilities. Unfortunately, existing tools for detecting them are limited, as they: (1) are tightly coupled to specific ZKP languages, (2) are confined to the constraint level, preventing reasoning about the underlying computations, (3) target only a narrow class of bugs, and (4) suffer from scalability bottlenecks due to reliance on SMT solvers.\nTo address these limitations, we propose a language-agnostic formal model, called the Domain Consistency Model (DCM), which captures the relationship between computations and constraints. Using this model, we provide a taxonomy of vulnerabilities based on computation-constraint mismatches, including novel subclasses overlooked by existing models. Next, we implement an IR-based bug detection tool, called CCC-Check, which is based on abstract interpretation. Our evaluation shows that CCC-Check is, on average, two orders of magnitude faster than the SoTA verification tool CIVER, while achieving comparable precision. Finally, using the DCM, we examine six widely adopted ZKP projects and uncover 15 previously unknown vulnerabilities. We reported these bugs to the projects' maintainers, 13 of which have since been patched. Of these 15 vulnerabilities, 12 could not be captured by existing models.",
+    "type": "Keynote",
+    "startTime": "2026-10-29T12:30:00+00:00",
+    "endTime": "2026-10-29T12:55:00+00:00",
+    "room": "Hopper Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Arman Kolozyan"
+    },
+    "speakers": [
+      {
+        "name": "Arman Kolozyan"
+      }
+    ]
+  },
+  {
+    "documentId": "mc5uvxtsfq39m5m5h1a8cuwx",
+    "sessionId": "qubic-useful-proof-of-work",
+    "event": "conference",
+    "title": "Useful Proof of Work in Production: What Happens When Mining Has to Learn",
+    "description": "Since Bitcoin, proof of work has secured blockchains by burning compute on puzzles nobody needs solved. Replacing those puzzles with useful work sounds simple until you run it on a live network. Qubic has done exactly that: every week, 676 validator seats go to the miners who best optimize small neural networks on a shared forecasting task, instead of to whoever grinds the most hashes.\n\nThis talk is a field report on what that takes. We walk through the constraints a useful-work puzzle has to meet (cheap verification, bit-exact determinism across different hardware, tasks that can't be precomputed) and how they shaped the current design: integer-only ternary networks, a new task every epoch, and solutions anyone can re-score from public data. Then we look at what actually happened. Miners optimize the metric, not the intent, and scoring rules get gamed in ways the designers didn't anticipate. We close with the open problems: verification cost on the consensus critical path, and who decides what \"useful\" means.",
+    "type": "Keynote",
+    "startTime": "2026-10-29T12:40:00+00:00",
+    "endTime": "2026-10-29T13:05:00+00:00",
+    "room": "Turing Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Roman Thommen aka J0ET0M"
+    },
+    "speakers": [
+      {
+        "name": "Roman Thommen aka J0ET0M"
+      }
+    ]
+  },
+  {
+    "documentId": "x9gmmqfhymllrmre6s3t7afq",
+    "sessionId": "arkworks-pq-merkle-commitments",
+    "event": "conference",
+    "title": "Arkworks PQ + Merkle Commitments",
+    "description": null,
+    "type": "Talk",
+    "startTime": "2026-10-29T13:00:00+00:00",
+    "endTime": "2026-10-29T13:25:00+00:00",
+    "room": "Hopper Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Andrew Zitek-Estrada"
+    },
+    "speakers": [
+      {
+        "name": "Andrew Zitek-Estrada"
+      }
+    ]
+  },
+  {
+    "documentId": "xnlysvztemh26cqeg5s1ecmt",
+    "sessionId": "private-on-a-public-blockchain",
+    "event": "conference",
+    "title": "How to be Private on a Public Blockchain",
+    "description": "All transactions on blockchains like Ethereum are public. In my talk I will explain how users can reclaim their privacy of transferring tokens. \nIt covers real production implementations of stealth address, mixer and FHE confidential token protocols. I will also dive into practical shortcomings of these protocols and best practices of interacting with them. The talk is based on the privacy dashboard of L2BEAT.",
+    "type": "Keynote",
+    "startTime": "2026-10-29T13:05:00+00:00",
+    "endTime": "2026-10-29T13:30:00+00:00",
+    "room": "Nakamoto Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Sergey Shemyakov"
+    },
+    "speakers": [
+      {
+        "name": "Sergey Shemyakov"
+      }
+    ]
+  },
+  {
+    "documentId": "nmnqwhajltswo26tb6zkk7cw",
+    "sessionId": "1inch-aqua",
+    "event": "conference",
+    "title": "1inch Aqua: How Shared Liquidity Unlocks Capital Efficiency",
+    "description": "Dune found 29.5% of concentrated DEX liquidity sits out of range and earns no fees. With 1inch Aqua, one wallet balance backs many positions at once. Tokens stay in your wallet until a swap fills. The talk explains how it works and shows a demo.",
+    "type": "Keynote",
+    "startTime": "2026-10-29T13:10:00+00:00",
+    "endTime": "2026-10-29T13:35:00+00:00",
+    "room": "Turing Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Vadim Fadeev"
+    },
+    "speakers": [
+      {
+        "name": "Vadim Fadeev"
+      }
+    ]
+  },
+  {
+    "documentId": "fkcy3mjr3d8qdgh433aazldy",
+    "sessionId": "track-me-if-you-can",
+    "event": "conference",
+    "title": "Track me if you can: Ephemeral coin tracing",
+    "description": "Privacy-preserving payment systems are well understood, yet concerns about their misuse for financial crime have led to only limited adoption in regulated settings such as central bank digital currencies (CBDCs) and institutional stablecoins. Tracing is one tool for addressing these concerns: acting on external evidence implicating a user, law enforcement follows the suspect's funds through the ledger to uncover laundering routes and accomplices. Existing coin-tracing schemes, however, provide no cryptographic bound on tracing reach: once initiated, a trace may propagate indefinitely through the transaction graph or persist across all future transactions of a targeted user. Keeping surveillance targeted and temporary therefore depends on the restraint of the authority or a committee.\n\nWe introduce ephemeral coin tracing (ECT), a primitive that bounds tracing reach by construction. Each account carries an encrypted tag that records which traced identifiers its funds carry while hiding its tracing status from users. When funds move, the sender's tag degrades and merges with the recipient's tag. Each tracing contribution expires independently after a policy-defined number of hops and then becomes unrecoverable even to the tracing authority, without affecting other live contributions in the same tag. Public parameters also bound how many identifiers a tag can distinguish simultaneously. We formalize ECT and give constructions based on exponential ElGamal, Damgård-Jurik encryption, and Ring-LWE, the last providing post-quantum security.",
+    "type": "Talk",
+    "startTime": "2026-10-29T13:30:00+00:00",
+    "endTime": "2026-10-29T13:55:00+00:00",
+    "room": "Hopper Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "François-Xavier Wicht"
+    },
+    "speakers": [
+      {
+        "name": "François-Xavier Wicht"
+      }
+    ]
+  },
+  {
+    "documentId": "vs4nsjoximmamauli580d90g",
+    "sessionId": "inside-cryptos-race-for-speed",
+    "event": "conference",
+    "title": "Chasing the Spread: Inside an Atomic Arbitrage Bot",
+    "description": "Two decentralized exchanges, one token pair, two different prices. An arbitrage opportunity appears, but what does it take to capture it?\n\nFollow one trade from discovery to execution and explore the toolkit behind an atomic arbitrage bot: chain data, pool math, simulation, and transaction submission.",
+    "type": "Keynote",
+    "startTime": "2026-10-29T13:35:00+00:00",
+    "endTime": "2026-10-29T14:00:00+00:00",
+    "room": "Nakamoto Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Shouvik Ghosh"
+    },
+    "speakers": [
+      {
+        "name": "Shouvik Ghosh"
+      }
+    ]
+  },
+  {
+    "documentId": "bh1ng1qava12lp2ylkx42vjk",
+    "sessionId": "people-use-products",
+    "event": "conference",
+    "title": "Building for Humans",
+    "description": "The internet is losing its humans to bots and deepfakes. I show how proof of personhood built on open, decentralized rails can prove a real, unique human is present without identifying them, and why we must build products for humans, not just tech.",
+    "type": "Keynote",
+    "startTime": "2026-10-29T13:40:00+00:00",
+    "endTime": "2026-10-29T14:05:00+00:00",
+    "room": "Turing Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Karim Jedda"
+    },
+    "speakers": [
+      {
+        "name": "Karim Jedda"
+      }
+    ]
+  },
+  {
+    "documentId": "xb14lrbtyuur17xb1gg05f3h",
+    "sessionId": "beyond-the-hype-cycle",
+    "event": "conference",
+    "title": "Beyond the Hype Cycle: Where Crypto VCs Are Deploying Capital Now",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-29T14:05:00+00:00",
+    "endTime": "2026-10-29T14:45:00+00:00",
+    "room": "Nakamoto Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "moderator": "Jeremy Prasetyo",
+      "speaker_1": "Anies Khan",
+      "speaker_2": "Sveinn Valfells"
+    },
+    "speakers": [
+      {
+        "name": "Anies Khan"
+      },
+      {
+        "name": "Jeremy Prasetyo"
+      },
+      {
+        "name": "Sveinn Valfells"
+      }
+    ]
+  },
+  {
+    "documentId": "pgtiawpp30py4stb79k7qfy9",
+    "sessionId": "chainalysis-hacks-and-investigations",
+    "event": "conference",
+    "title": "Chasing $387M: How On-Chain Investigations Outpaced a State-Sponsored Attacker",
+    "description": null,
+    "type": "Keynote",
+    "startTime": "2026-10-29T14:10:00+00:00",
+    "endTime": "2026-10-29T14:35:00+00:00",
+    "room": "Turing Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Andy Kramer"
+    },
+    "speakers": [
+      {
+        "name": "Andy Kramer"
+      }
+    ]
+  },
+  {
+    "documentId": "tce6xr43nc05c9vsueqtkor0",
+    "sessionId": "atomic-composability-evm",
+    "event": "conference",
+    "title": "Atomic composability in Ethereum's ecosystem and beyond",
+    "description": "We will explore 1. atomicity on Ethereum, 2. the composability characteristics of L1-L2  or L2-L2 interactions, 3. economic atomicity through hashed time-lock contracts (HTLC), and 4. true, consensus based atomic composability, with Zenith EVM on Canton as an example.",
+    "type": "Keynote",
+    "startTime": "2026-10-29T14:30:00+00:00",
+    "endTime": "2026-10-29T14:55:00+00:00",
+    "room": "Hopper Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Norbert Vadas"
+    },
+    "speakers": [
+      {
+        "name": "Norbert Vadas"
+      }
+    ]
+  },
+  {
+    "documentId": "i917omg7mewhrewj0ccr4qpd",
+    "sessionId": "hyperscalers-meet-crypto-rails",
+    "event": "conference",
+    "title": "Hyperscalers Meet Crypto Rails — Cloud Infrastructure for the Machine Economy",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-29T14:40:00+00:00",
+    "endTime": "2026-10-29T15:20:00+00:00",
+    "room": "Turing Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Shouvik Ghosh",
+      "speaker_2": "Arslan Brömme",
+      "speaker_3": "Andre Liesenfeld"
+    },
+    "speakers": [
+      {
+        "name": "Andre Liesenfeld"
+      },
+      {
+        "name": "Arslan Brömme"
+      }
+    ]
+  },
+  {
+    "documentId": "oylzwim2amyuogp31my6ooe6",
+    "sessionId": "learners-builders-speculators",
+    "event": "conference",
+    "title": "Learners, Builders, Speculators — Who Is Community For?",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-29T14:50:00+00:00",
+    "endTime": "2026-10-29T15:30:00+00:00",
+    "room": "Nakamoto Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "moderator": "Aleksandra Matuszewska",
+      "speaker_1": "Andi Schmitt",
+      "speaker_2": "Carlo"
+    },
+    "speakers": [
+      {
+        "name": "Andi Schmitt"
+      },
+      {
+        "name": "Carlo"
+      },
+      {
+        "name": "Aleksandra Matuszewska"
+      }
+    ]
+  },
+  {
+    "documentId": "jd1rhpcr6vqtead29917hclz",
+    "sessionId": "the-floor-that-keeps-moving",
+    "event": "conference",
+    "title": "The Floor That Keeps Moving: Six Months of Breaking ECDSA on a Public Benchmark",
+    "description": "Between March and August 2026, the cost of breaking ECDSA on a quantum computer dropped 62%. Field notes from inside the public benchmark, and what the trajectory means for crypto migration.",
+    "type": "Talk",
+    "startTime": "2026-10-29T15:00:00+00:00",
+    "endTime": "2026-10-29T15:25:00+00:00",
+    "room": "Hopper Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Gopi Kannappan"
+    },
+    "speakers": [
+      {
+        "name": "Gopi Kannappan"
+      }
+    ]
+  },
+  {
+    "documentId": "qzcf80nyp0tnmwb49w5lwabv",
+    "sessionId": "day1-turing-1635",
+    "event": "conference",
+    "title": "Network Coding as a Latency Edge: Evidence from Ethereum Mainnet",
+    "description": null,
+    "type": "Keynote",
+    "startTime": "2026-10-29T15:30:00+00:00",
+    "endTime": "2026-10-29T15:55:00+00:00",
+    "room": "Hopper Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "Dr. Slobodan Sudaric-Hefner"
+    },
+    "speakers": [
+      {
+        "name": "Dr. Slobodan Sudaric-Hefner"
+      }
+    ]
+  },
+  {
+    "documentId": "ygh5mye5vdmhokugh4zsetpz",
+    "sessionId": "flock",
+    "event": "conference",
+    "title": "Flock: Fast Proving for Batch Boolean Computations",
+    "description": "For many applications of SNARKs, a key bottleneck is proving large batches of standard cryptographic hash evaluations, such as SHA-256, Keccak, or BLAKE3. We introduce Flock, a hash-based SNARK for extremely fast proving of such batched Boolean computations. Flock proves batches of the same R1CS circuit (plus input/output relations between them), can prove hash-chains and Merkle path openings, and in principle can be extended to full-fledged hash-based signature verification. At its core, Flock combines new optimizations for the lincheck and zerocheck protocols with an aggressively optimized proof-of-concept implementation co-designed by coding agents.\n\nOn a single core of an M4 Max processor, Flock proves 82k evaluations of the BLAKE3 compression function, 42k SHA-256 compressions, and 30k Keccak permutations per second  -  less than a 250x overhead over native execution. On ten cores, throughput exceeds 660k BLAKE3 compressions per second; in proving SHA-256, Flock is more than 9x faster than Binius64, the prior state of the art, and more than 500x faster than the fastest elliptic curve-based SNARK we measured against.",
+    "type": "Talk",
+    "startTime": "2026-10-29T16:00:00+00:00",
+    "endTime": "2026-10-29T16:25:00+00:00",
+    "room": "Hopper Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": {
+      "speaker_1": "William Wang"
+    },
+    "speakers": [
+      {
+        "name": "William Wang"
+      }
+    ]
+  },
+  {
+    "documentId": "v1319rupnkxcjhfry4vs1mek",
+    "sessionId": "break-2026-10-30-0800-main-stage",
+    "event": "digital-assets-day",
+    "title": "Arrival & Networking",
+    "description": null,
+    "type": "Break",
+    "startTime": "2026-10-30T07:00:00+00:00",
+    "endTime": "2026-10-30T07:45:00+00:00",
+    "room": "Main Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": null,
+    "speakers": []
+  },
+  {
+    "documentId": "sgn30mudzpx4w8rj0o3bjlsp",
+    "sessionId": "dad-welcome-and-opening",
+    "event": "digital-assets-day",
+    "title": "Welcome & Opening",
+    "description": null,
+    "type": "Opening",
+    "startTime": "2026-10-30T07:50:00+00:00",
+    "endTime": "2026-10-30T08:00:00+00:00",
+    "room": "Main Stage",
+    "timeTba": null,
+    "track": "General Interest",
+    "speakerNames": {
+      "speaker_1": "Daniela Boback",
+      "speaker_2": "Felix Rihacek",
+      "speaker_3": "Dr. Hagen Weiss"
+    },
+    "speakers": [
+      {
+        "name": "Dr. Hagen Weiss"
+      },
+      {
+        "name": "Daniela Boback"
+      },
+      {
+        "name": "Felix Rihacek"
+      }
+    ]
+  },
+  {
+    "documentId": "xnawt0sy10fuqpiqfvt74szc",
+    "sessionId": "dad-opening-speech",
+    "event": "digital-assets-day",
+    "title": "Opening Speech",
+    "description": null,
+    "type": "Opening",
+    "startTime": "2026-10-30T08:00:00+00:00",
+    "endTime": "2026-10-30T08:10:00+00:00",
+    "room": "Main Stage",
+    "timeTba": null,
+    "track": "General Interest",
+    "speakerNames": {
+      "moderator": "Sebastian Becker",
+      "speaker_1": "Florian Haller"
+    },
+    "speakers": [
+      {
+        "name": "Sebastian Becker"
+      },
+      {
+        "name": "Florian Haller"
+      }
+    ]
+  },
+  {
+    "documentId": "ojips11ycevfwphjjwedlccg",
+    "sessionId": "the-state-of-digital-assets-2026",
+    "event": "digital-assets-day",
+    "title": "The State of Digital Assets 2026",
+    "description": "The State of Digital Assets 2026 - From Tokens to a Financial System\nFrom stablecoins and deposit tokens to tokenized money market funds and new settlement infrastructures: Digital assets are evolving from individual innovations into the building blocks of a new financial system.\nBut the real transformation may still lie ahead. By making assets, liquidity and capital more mobile, tokenization and DLT could fundamentally reshape financial markets and unlock new opportunities for the real economy.\nThis keynote explores the key developments of 2026, offers an outlook on 2027, and examins how programmable money, interconnected infrastructures and AI could enable the next level of finance.",
+    "type": "Keynote",
+    "startTime": "2026-10-30T08:10:00+00:00",
+    "endTime": "2026-10-30T08:25:00+00:00",
+    "room": "Main Stage",
+    "timeTba": null,
+    "track": "General Interest",
+    "speakerNames": {
+      "speaker_1": "Manfred Richels"
+    },
+    "speakers": [
+      {
+        "name": "Manfred Richels"
+      }
+    ]
+  },
+  {
+    "documentId": "yk19c9csth9dl70a3kyzqw98",
+    "sessionId": "a-european-digital-assets-strategy",
+    "event": "digital-assets-day",
+    "title": "A European Digital Assets Strategy? The French-German Task Force on the Future of Financial Markets",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-30T08:25:00+00:00",
+    "endTime": "2026-10-30T08:45:00+00:00",
+    "room": "Main Stage",
+    "timeTba": null,
+    "track": "Policy & Regulation",
+    "speakerNames": {
+      "remote": "Tim Armbruster",
+      "moderator": "Dr. Hagen Weiss",
+      "speaker_1": "Tim Armbruster",
+      "speaker_2": "Christoph Hock"
+    },
+    "speakers": [
+      {
+        "name": "Christoph Hock"
+      },
+      {
+        "name": "Dr. Hagen Weiss"
+      }
+    ]
+  },
+  {
+    "documentId": "xorp05tz0opjmf0jdyiesnu6",
+    "sessionId": "ai-x-blockchain-decision-maker-briefing",
+    "event": "digital-assets-day",
+    "title": "AI x Blockchain Beyond Payments - Decision-Maker Briefing",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-30T08:35:00+00:00",
+    "endTime": "2026-10-30T09:15:00+00:00",
+    "room": "Executive Forum",
+    "timeTba": null,
+    "track": "General Interest",
+    "speakerNames": {
+      "moderator": "Anna Marasina",
+      "speaker_1": "Peter Busch",
+      "speaker_2": "Silvan Jongerius",
+      "speaker_3": "Lukas Beckenbauer"
+    },
+    "speakers": [
+      {
+        "name": "Peter Busch"
+      },
+      {
+        "name": "Silvan Jongerius"
+      },
+      {
+        "name": "Lukas Beckenbauer"
+      },
+      {
+        "name": "Anna Marasina"
+      }
+    ]
+  },
+  {
+    "documentId": "hnuq9i8ggwsewila6dm8usqp",
+    "sessionId": "from-digital-euro-to-stablecoin-rails",
+    "event": "digital-assets-day",
+    "title": "From Digital Euro to Stablecoin Rails - The New Money Stack",
+    "description": null,
+    "type": "Keynote",
+    "startTime": "2026-10-30T08:45:00+00:00",
+    "endTime": "2026-10-30T09:00:00+00:00",
+    "room": "Main Stage",
+    "timeTba": null,
+    "track": "Stablecoins & Payments",
+    "speakerNames": {
+      "speaker_1": "Franziska Huber"
+    },
+    "speakers": [
+      {
+        "name": "Franziska Huber"
+      }
+    ]
+  },
+  {
+    "documentId": "gou2lgnmyzc5u89dz9gccinl",
+    "sessionId": "the-new-money-stack",
+    "event": "digital-assets-day",
+    "title": "The New Money Stack - what's Europe's positioning",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-30T09:00:00+00:00",
+    "endTime": "2026-10-30T09:35:00+00:00",
+    "room": "Main Stage",
+    "timeTba": null,
+    "track": "Stablecoins & Payments",
+    "speakerNames": {
+      "moderator": "Matthias Kröner",
+      "speaker_1": "Claus George",
+      "speaker_2": "Courtney Lamar Williams",
+      "speaker_3": "Ramin Ghafari",
+      "speaker_4": "Henri de Jong"
+    },
+    "speakers": [
+      {
+        "name": "Ramin Ghafari"
+      },
+      {
+        "name": "Henri de Jong"
+      },
+      {
+        "name": "Matthias Kröner"
+      },
+      {
+        "name": "Claus George"
+      },
+      {
+        "name": "Courtney Lamar Williams"
+      }
+    ]
+  },
+  {
+    "documentId": "vs4n1fxric2nv084p0w8zcpn",
+    "sessionId": "digital-product-passport",
+    "event": "digital-assets-day",
+    "title": "Digital Product Passport",
+    "description": null,
+    "type": "Fireside Chat",
+    "startTime": "2026-10-30T09:00:00+00:00",
+    "endTime": "2026-10-30T09:20:00+00:00",
+    "room": "Future Stage",
+    "timeTba": null,
+    "track": "General Interest",
+    "speakerNames": {
+      "speaker_1": "Asgeir Thor Oskarsson"
+    },
+    "speakers": [
+      {
+        "name": "Asgeir Thor Oskarsson"
+      }
+    ]
+  },
+  {
+    "documentId": "hl9eyhxr4ruae6qdrdopisok",
+    "sessionId": "value-chain-re-modelling",
+    "event": "digital-assets-day",
+    "title": "The Race for Value Chain Re-Modelling: How AI & Digital Assets will drive Business Value and Impact",
+    "description": null,
+    "type": "Executive Talk",
+    "startTime": "2026-10-30T09:15:00+00:00",
+    "endTime": "2026-10-30T09:40:00+00:00",
+    "room": "Executive Forum",
+    "timeTba": null,
+    "track": "General Interest",
+    "speakerNames": {
+      "speaker_1": "Eduard Grün",
+      "speaker_2": "Stephan Lutz"
+    },
+    "speakers": [
+      {
+        "name": "Stephan Lutz"
+      },
+      {
+        "name": "Eduard Grün"
+      }
+    ]
+  },
+  {
+    "documentId": "ej9lazi1m9nav90ktz181sop",
+    "sessionId": "managing-energy-in-the-future",
+    "event": "digital-assets-day",
+    "title": "How to manage energy in the future",
+    "description": null,
+    "type": "Executive Talk",
+    "startTime": "2026-10-30T09:20:00+00:00",
+    "endTime": "2026-10-30T09:40:00+00:00",
+    "room": "Future Stage",
+    "timeTba": null,
+    "track": "General Interest",
+    "speakerNames": {
+      "speaker_1": "Prof. Dr. Jens Strüker",
+      "speaker_2": "Jochen Kaßberger"
+    },
+    "speakers": [
+      {
+        "name": "Prof. Dr. Jens Strüker"
+      },
+      {
+        "name": "Jochen Kaßberger"
+      }
+    ]
+  },
+  {
+    "documentId": "lwby3bqck3mfpgfawzc7nkot",
+    "sessionId": "break-2026-10-30-1035-main-stage",
+    "event": "digital-assets-day",
+    "title": "Coffee Break",
+    "description": null,
+    "type": "Break",
+    "startTime": "2026-10-30T09:35:00+00:00",
+    "endTime": "2026-10-30T09:55:00+00:00",
+    "room": "Main Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": null,
+    "speakers": []
+  },
+  {
+    "documentId": "t3y2tnkxpfach8ekl4ykvz03",
+    "sessionId": "break-2026-10-30-1040-executive-forum",
+    "event": "digital-assets-day",
+    "title": "Coffee-Break",
+    "description": null,
+    "type": "Break",
+    "startTime": "2026-10-30T09:40:00+00:00",
+    "endTime": "2026-10-30T10:00:00+00:00",
+    "room": "Executive Forum",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": null,
+    "speakers": []
+  },
+  {
+    "documentId": "uq0lf02el3c06wendil2wbl5",
+    "sessionId": "break-2026-10-30-1050-future-stage",
+    "event": "digital-assets-day",
+    "title": "Coffee-Break",
+    "description": null,
+    "type": "Break",
+    "startTime": "2026-10-30T09:40:00+00:00",
+    "endTime": "2026-10-30T10:05:00+00:00",
+    "room": "Future Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": null,
+    "speakers": []
+  },
+  {
+    "documentId": "v8i8n05u50d09otaivof8d51",
+    "sessionId": "institutional-trust-infrastructure",
+    "event": "digital-assets-day",
+    "title": "Institutional Trust Infrastructure - What enables Trust?",
+    "description": null,
+    "type": "Fireside Chat",
+    "startTime": "2026-10-30T09:55:00+00:00",
+    "endTime": "2026-10-30T10:10:00+00:00",
+    "room": "Main Stage",
+    "timeTba": null,
+    "track": "Institutional Trust Infrastructure",
+    "speakerNames": {
+      "moderator": "Sebastian Becker",
+      "speaker_1": "Jacek Trzmiel"
+    },
+    "speakers": [
+      {
+        "name": "Jacek Trzmiel"
+      },
+      {
+        "name": "Sebastian Becker"
+      }
+    ]
+  },
+  {
+    "documentId": "f0gaeriy7pg6tzygin3ube3b",
+    "sessionId": "corporate-treasuries-and-agentic-ai-payments",
+    "event": "digital-assets-day",
+    "title": "Corporate Treasuries & Agentic AI Payments - must-have Capabilities for the German Economy",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-30T10:00:00+00:00",
+    "endTime": "2026-10-30T10:50:00+00:00",
+    "room": "Executive Forum",
+    "timeTba": null,
+    "track": "Stablecoins & Payments",
+    "speakerNames": {
+      "moderator": "Philipp Maume",
+      "speaker_1": "Claus George",
+      "speaker_2": "Valerie von Lucke",
+      "speaker_3": "Bernhard Schweizer",
+      "speaker_4": "Paul Wong",
+      "speaker_5": "Victor Bergmann"
+    },
+    "speakers": [
+      {
+        "name": "Claus George"
+      },
+      {
+        "name": "Valerie von Lucke"
+      },
+      {
+        "name": "Bernhard Schweizer"
+      },
+      {
+        "name": "Paul Wong"
+      },
+      {
+        "name": "Victor Bergmann"
+      },
+      {
+        "name": "Philipp Maume"
+      }
+    ]
+  },
+  {
+    "documentId": "ha2nf6nvg0camfj8f2e2zxdu",
+    "sessionId": "from-erp-to-autonomous-enterprises",
+    "event": "digital-assets-day",
+    "title": "Data Tokenization & Industrial Utility: The M-Trust Example",
+    "description": null,
+    "type": "Talk",
+    "startTime": "2026-10-30T10:10:00+00:00",
+    "endTime": "2026-10-30T10:25:00+00:00",
+    "room": "Future Stage",
+    "timeTba": null,
+    "track": "Tokenization & RWA",
+    "speakerNames": {
+      "speaker_1": "Dr. Thomas Endress"
+    },
+    "speakers": [
+      {
+        "name": "Dr. Thomas Endress"
+      }
+    ]
+  },
+  {
+    "documentId": "i8friltot4qudjfb87awduur",
+    "sessionId": "capital-markets-2-0",
+    "event": "digital-assets-day",
+    "title": "Capital Markets 2.0 - Digital Securities & Market Infrastructure",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-30T10:10:00+00:00",
+    "endTime": "2026-10-30T10:45:00+00:00",
+    "room": "Main Stage",
+    "timeTba": null,
+    "track": "Digital Capital Markets",
+    "speakerNames": {
+      "moderator": "Stefan Grasmann",
+      "speaker_1": "Simone Cortese",
+      "speaker_2": "Michael Reinhard",
+      "speaker_3": "Christian Bock"
+    },
+    "speakers": [
+      {
+        "name": "Simone Cortese"
+      },
+      {
+        "name": "Michael Reinhard"
+      },
+      {
+        "name": "Christian Bock"
+      },
+      {
+        "name": "Stefan Grasmann"
+      }
+    ]
+  },
+  {
+    "documentId": "a4m4qfbc5ppcu2e6a51wlipm",
+    "sessionId": "tokenization-steel-sector",
+    "event": "digital-assets-day",
+    "title": "Tokenization & Industry Utility in the Steel Sector",
+    "description": null,
+    "type": "Talk",
+    "startTime": "2026-10-30T10:25:00+00:00",
+    "endTime": "2026-10-30T10:35:00+00:00",
+    "room": "Future Stage",
+    "timeTba": null,
+    "track": "Tokenization & RWA",
+    "speakerNames": {
+      "speaker_1": "Tobias Rethmeyer"
+    },
+    "speakers": [
+      {
+        "name": "Tobias Rethmeyer"
+      }
+    ]
+  },
+  {
+    "documentId": "ptszfg246k0us62jyrhuqk9g",
+    "sessionId": "tokenization-industry-utility-in-the-real-estate-sector",
+    "event": "digital-assets-day",
+    "title": "Tokenization & Industry Utility in the Real Estate Sector",
+    "description": null,
+    "type": "Talk",
+    "startTime": "2026-10-30T10:35:00+00:00",
+    "endTime": "2026-10-30T10:45:00+00:00",
+    "room": "Future Stage",
+    "timeTba": null,
+    "track": "Tokenization & RWA",
+    "speakerNames": {
+      "speaker_1": "Radoslav Albrecht"
+    },
+    "speakers": [
+      {
+        "name": "Radoslav Albrecht"
+      }
+    ]
+  },
+  {
+    "documentId": "anmiaop1vyva72mjv2gxnfqs",
+    "sessionId": "from-the-cockpit-to-the-blockchain",
+    "event": "digital-assets-day",
+    "title": "From the cockpit to the blockchain: How & why an aviation company is building a MiCAR-compliant token",
+    "description": null,
+    "type": "Talk",
+    "startTime": "2026-10-30T10:45:00+00:00",
+    "endTime": "2026-10-30T10:55:00+00:00",
+    "room": "Future Stage",
+    "timeTba": null,
+    "track": "Tokenization & RWA",
+    "speakerNames": {},
+    "speakers": []
+  },
+  {
+    "documentId": "sqtp06ydz4k95qg76ye32ner",
+    "sessionId": "ai-x-blockchain-agents-data-markets",
+    "event": "digital-assets-day",
+    "title": "AI x Blockchain Beyond Payments - Agents, Data Markets & Trusted Automation",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-30T10:45:00+00:00",
+    "endTime": "2026-10-30T11:20:00+00:00",
+    "room": "Main Stage",
+    "timeTba": null,
+    "track": "General Interest",
+    "speakerNames": {
+      "moderator": "Sarah Gottwald",
+      "speaker_1": "Prof. Dr. Jens Strüker",
+      "speaker_2": "Andre Liesenfeld",
+      "speaker_3": "Phil Isenmann"
+    },
+    "speakers": [
+      {
+        "name": "Prof. Dr. Jens Strüker"
+      },
+      {
+        "name": "Andre Liesenfeld"
+      },
+      {
+        "name": "Sarah Gottwald"
+      },
+      {
+        "name": "Phil Isenmann"
+      }
+    ]
+  },
+  {
+    "documentId": "umrifmp7jzyc52or2ax2aqwd",
+    "sessionId": "portfolio-construction-and-institutional-allocation",
+    "event": "digital-assets-day",
+    "title": "Portfolio Construction & Institutional Allocation",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-30T10:50:00+00:00",
+    "endTime": "2026-10-30T11:40:00+00:00",
+    "room": "Executive Forum",
+    "timeTba": null,
+    "track": "Digital Capital Markets",
+    "speakerNames": {
+      "moderator": "Daniela Boback",
+      "speaker_1": "Marcel Uhlmann",
+      "speaker_2": "Ralf Kubli",
+      "speaker_3": "Christian Bock",
+      "speaker_4": "Hannes Claut"
+    },
+    "speakers": [
+      {
+        "name": "Marcel Uhlmann"
+      },
+      {
+        "name": "Ralf Kubli"
+      },
+      {
+        "name": "Christian Bock"
+      },
+      {
+        "name": "Hannes Claut"
+      },
+      {
+        "name": "Daniela Boback"
+      }
+    ]
+  },
+  {
+    "documentId": "qx6fpt5d3vseknacqjlpohmh",
+    "sessionId": "the-programmable-company",
+    "event": "digital-assets-day",
+    "title": "The programmable Company",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-30T10:55:00+00:00",
+    "endTime": "2026-10-30T11:30:00+00:00",
+    "room": "Future Stage",
+    "timeTba": null,
+    "track": "Tokenization & RWA",
+    "speakerNames": {
+      "moderator": "Tobias Krug",
+      "speaker_1": "Jürgen Kleeberger",
+      "speaker_2": "Christoph Jentzsch",
+      "speaker_3": "Jan-Gero Alexander Hannemann"
+    },
+    "speakers": [
+      {
+        "name": "Christoph Jentzsch"
+      },
+      {
+        "name": "Tobias Krug"
+      },
+      {
+        "name": "Jürgen Kleeberger"
+      },
+      {
+        "name": "Jan-Gero Alexander Hannemann"
+      }
+    ]
+  },
+  {
+    "documentId": "fiiswqb2uolekqt82yi4vsjv",
+    "sessionId": "break-2026-10-30-1220-main-stage",
+    "event": "digital-assets-day",
+    "title": "Lunch Break",
+    "description": null,
+    "type": "Break",
+    "startTime": "2026-10-30T11:20:00+00:00",
+    "endTime": "2026-10-30T12:15:00+00:00",
+    "room": "Main Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": null,
+    "speakers": []
+  },
+  {
+    "documentId": "glshkakn9boggxbg7crjrgrp",
+    "sessionId": "x402-m2m-payments",
+    "event": "digital-assets-day",
+    "title": "x402 & the different ways for Agentic and Machine-to-Machine Payments",
+    "description": "Machines are starting to pay: AI agents buy data, content and services on their own. Many standards are emerging. x402 relies mainly on blockchain and stablecoins, while card networks and payment providers are working on approaches without one. NemosGo takes a different path and integrates payment, billing and delivery. When machines become customers, which approach will they choose?",
+    "type": "Fireside Chat",
+    "startTime": "2026-10-30T11:30:00+00:00",
+    "endTime": "2026-10-30T11:50:00+00:00",
+    "room": "Future Stage",
+    "timeTba": null,
+    "track": "Stablecoins & Payments",
+    "speakerNames": {
+      "speaker_1": "Peter Wiedmann",
+      "speaker_2": "Holger Köther"
+    },
+    "speakers": [
+      {
+        "name": "Peter Wiedmann"
+      },
+      {
+        "name": "Holger Köther"
+      }
+    ]
+  },
+  {
+    "documentId": "hg8hpjm64ord1n6s3gn3jbhf",
+    "sessionId": "break-2026-10-30-1240-executive-forum",
+    "event": "digital-assets-day",
+    "title": "Lunch Break",
+    "description": null,
+    "type": "Break",
+    "startTime": "2026-10-30T11:40:00+00:00",
+    "endTime": "2026-10-30T12:25:00+00:00",
+    "room": "Executive Forum",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": null,
+    "speakers": []
+  },
+  {
+    "documentId": "pehesmm7e5bhunr56sgsw43v",
+    "sessionId": "break-2026-10-30-1250-future-stage",
+    "event": "digital-assets-day",
+    "title": "Lunch-Break",
+    "description": null,
+    "type": "Break",
+    "startTime": "2026-10-30T11:50:00+00:00",
+    "endTime": "2026-10-30T12:25:00+00:00",
+    "room": "Future Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": null,
+    "speakers": []
+  },
+  {
+    "documentId": "ynb7hdtkp591n00jdpuk9mi3",
+    "sessionId": "tokenization-real-world-influence",
+    "event": "digital-assets-day",
+    "title": "Long-term investing: How Digital Assets Infrastructure, Tokenization and the New Money Stack will shape our digital future",
+    "description": null,
+    "type": "Fireside Chat",
+    "startTime": "2026-10-30T12:15:00+00:00",
+    "endTime": "2026-10-30T12:35:00+00:00",
+    "room": "Main Stage",
+    "timeTba": null,
+    "track": "Tokenization & RWA",
+    "speakerNames": {
+      "speaker_1": "Dominic Briggs",
+      "speaker_2": "Prof. Dr. Jens Strüker"
+    },
+    "speakers": [
+      {
+        "name": "Dominic Briggs"
+      },
+      {
+        "name": "Prof. Dr. Jens Strüker"
+      }
+    ]
+  },
+  {
+    "documentId": "d0nt3uftcfn9mm4nqwkkcch3",
+    "sessionId": "ai-act-trust-design",
+    "event": "digital-assets-day",
+    "title": "AI & Blockchain: Trust Design & the AI Act",
+    "description": "As artificial intelligence expands beyond prediction to increasingly autonomous action, trust becomes an architectural, regulatory, and strategic challenge.\n\nThis keynote explores trust as a design task: What technical, legal, and organizational foundations are needed to make AI systems not only powerful, but also verifiable and accountable?\n\nIt examines where blockchain can deliver tangible value—from data provenance and process documentation to clear attribution of responsibility—and where its limits lie. An immutable record is not proof of truth, and technical traceability is no substitute for effective governance.\n\nTaking the EU AI Act as a regulatory reference point, the keynote connects technological possibilities with the practical demands of accountability. Its central question: How can we design the interplay between AI, digital infrastructure, and human responsibility so that trust is not merely claimed, but substantiated?",
+    "type": "Talk",
+    "startTime": "2026-10-30T12:25:00+00:00",
+    "endTime": "2026-10-30T12:35:00+00:00",
+    "room": "Future Stage",
+    "timeTba": null,
+    "track": "Institutional Trust Infrastructure",
+    "speakerNames": {
+      "speaker_1": "Dr. Annette Doms"
+    },
+    "speakers": [
+      {
+        "name": "Dr. Annette Doms"
+      }
+    ]
+  },
+  {
+    "documentId": "usw69nfm8ahe67pnywo38ji8",
+    "sessionId": "european-banking-consortia",
+    "event": "digital-assets-day",
+    "title": "European Banking Consortia driving Digital Capital Markets",
+    "description": null,
+    "type": "Talk",
+    "startTime": "2026-10-30T12:25:00+00:00",
+    "endTime": "2026-10-30T12:55:00+00:00",
+    "room": "Executive Forum",
+    "timeTba": null,
+    "track": "Digital Capital Markets",
+    "speakerNames": {
+      "speaker_1": "Michael Cyrus"
+    },
+    "speakers": [
+      {
+        "name": "Michael Cyrus"
+      }
+    ]
+  },
+  {
+    "documentId": "rlxp36qtill77cdw2uq4k44w",
+    "sessionId": "two-technologies-one-bottleneck",
+    "event": "digital-assets-day",
+    "title": "Two Technologies, One Bottleneck: Why AI and Digital Assets get stuck at the same place in banks",
+    "description": "Your next big customer won’t be a person. It will be an AI agent, and today no bank knows who it is. AI agents are ready to act and pay. Blockchain wallets are ready to enforce rules in code, settle around the clock and keep records nobody can change. Yet both get stuck at the same place in banks: risk nobody has put a number on.\n\nDrawing on over 20 years in banking IT, including the PSD2/XS2A rollout from inside a bank, Carsten Fritz looks at the problem through three lenses at once: business, technology and foresight. The result is a practical frame for making agent risk countable: Identity, Limit, Trace. Followed by a short fireside chat with Birgit Hass, founder of The Finfluencer Circle.",
+    "type": "Fireside Chat",
+    "startTime": "2026-10-30T12:35:00+00:00",
+    "endTime": "2026-10-30T12:55:00+00:00",
+    "room": "Future Stage",
+    "timeTba": null,
+    "track": "General Interest",
+    "speakerNames": {
+      "speaker_1": "Carsten Fritz",
+      "speaker_2": "Birgit Hass"
+    },
+    "speakers": [
+      {
+        "name": "Carsten Fritz"
+      },
+      {
+        "name": "Birgit Hass"
+      }
+    ]
+  },
+  {
+    "documentId": "w62sdug0he0izg1wmowc47h1",
+    "sessionId": "what-should-be-tokenized-first",
+    "event": "digital-assets-day",
+    "title": "What should be Tokenized First?",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-30T12:35:00+00:00",
+    "endTime": "2026-10-30T13:15:00+00:00",
+    "room": "Main Stage",
+    "timeTba": null,
+    "track": "Tokenization & RWA",
+    "speakerNames": {
+      "moderator": "Jessica Kreysar",
+      "speaker_1": "Raphael Neuberger",
+      "speaker_2": "Lorenzo Rigatti",
+      "speaker_3": "Christian Million",
+      "speaker_4": "Moritz Stumpf"
+    },
+    "speakers": [
+      {
+        "name": "Raphael Neuberger"
+      },
+      {
+        "name": "Lorenzo Rigatti"
+      },
+      {
+        "name": "Moritz Stumpf"
+      },
+      {
+        "name": "Jessica Kreysar"
+      },
+      {
+        "name": "Christian Million"
+      }
+    ]
+  },
+  {
+    "documentId": "i0h8uxigmx5nlcsquchu7372",
+    "sessionId": "the-innovation-challenge",
+    "event": "digital-assets-day",
+    "title": "The Innovation Challenge - a Call to Action",
+    "description": null,
+    "type": "Talk",
+    "startTime": "2026-10-30T12:55:00+00:00",
+    "endTime": "2026-10-30T13:15:00+00:00",
+    "room": "Executive Forum",
+    "timeTba": null,
+    "track": "General Interest",
+    "speakerNames": {
+      "moderator": "Jessica Wright",
+      "speaker_1": "Rupertus Rothenhaeuser"
+    },
+    "speakers": [
+      {
+        "name": "Rupertus Rothenhaeuser"
+      },
+      {
+        "name": "Jessica Wright"
+      }
+    ]
+  },
+  {
+    "documentId": "wyx5d95uv0bknk9zgb51jz77",
+    "sessionId": "all-ways-lead-to-rome",
+    "event": "digital-assets-day",
+    "title": "All ways lead to Rome: Pontes, Appia & the necessary marriage of financial & technical sovereignty",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-30T12:55:00+00:00",
+    "endTime": "2026-10-30T13:40:00+00:00",
+    "room": "Future Stage",
+    "timeTba": null,
+    "track": "Institutional Trust Infrastructure",
+    "speakerNames": {
+      "moderator": "Magnus Jones",
+      "speaker_1": "Jens Paulsen",
+      "speaker_2": "Dolf Diederichsen",
+      "speaker_3": "Jork Leonhardt"
+    },
+    "speakers": [
+      {
+        "name": "Magnus Jones"
+      },
+      {
+        "name": "Jens Paulsen"
+      },
+      {
+        "name": "Dolf Diederichsen"
+      },
+      {
+        "name": "Jork Leonhardt"
+      }
+    ]
+  },
+  {
+    "documentId": "w2tjlgp4u9ejgg4oyilmm6d3",
+    "sessionId": "european-champions",
+    "event": "digital-assets-day",
+    "title": "European Champions: Forming Future Financial Players in the German-speaking Markets",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-30T13:15:00+00:00",
+    "endTime": "2026-10-30T13:40:00+00:00",
+    "room": "Main Stage",
+    "timeTba": null,
+    "track": "Policy & Regulation",
+    "speakerNames": {
+      "moderator": "Oliver Schmitt",
+      "speaker_1": "Dr. Lewin Boehnke",
+      "speaker_2": "Nils von Schoenaich-Carolath"
+    },
+    "speakers": [
+      {
+        "name": "Dr. Lewin Boehnke"
+      },
+      {
+        "name": "Nils von Schoenaich-Carolath"
+      },
+      {
+        "name": "Oliver Schmitt"
+      }
+    ]
+  },
+  {
+    "documentId": "h1tpiasysnp3ntdsi0knnk1z",
+    "sessionId": "tokenization-deep-dive",
+    "event": "digital-assets-day",
+    "title": "Tokenization Deep Dive - Assets, Adoption & Distribution",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-30T13:20:00+00:00",
+    "endTime": "2026-10-30T14:15:00+00:00",
+    "room": "Executive Forum",
+    "timeTba": null,
+    "track": "Tokenization & RWA",
+    "speakerNames": {
+      "moderator": "Sebastian Seitz",
+      "speaker_1": "Markus Kluge",
+      "speaker_2": "Christoph Jentzsch",
+      "speaker_3": "Carlos Ficola",
+      "speaker_4": "Simon Heinze"
+    },
+    "speakers": [
+      {
+        "name": "Markus Kluge"
+      },
+      {
+        "name": "Christoph Jentzsch"
+      },
+      {
+        "name": "Carlos Ficola"
+      },
+      {
+        "name": "Simon Heinze"
+      },
+      {
+        "name": "Sebastian Seitz"
+      }
+    ]
+  },
+  {
+    "documentId": "a8359pucb9tzatr3jlxzctpi",
+    "sessionId": "leaders-vs-laggards",
+    "event": "digital-assets-day",
+    "title": "Leaders vs. Laggards: Financial Institutions of the Future",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-30T13:40:00+00:00",
+    "endTime": "2026-10-30T14:20:00+00:00",
+    "room": "Future Stage",
+    "timeTba": null,
+    "track": "Digital Capital Markets",
+    "speakerNames": {
+      "moderator": "Alireza Siadat",
+      "speaker_1": "David Kurz",
+      "speaker_2": "Charles Moussy",
+      "speaker_3": "Marco Bodewein",
+      "speaker_4": "Jonas Jünger"
+    },
+    "speakers": [
+      {
+        "name": "Alireza Siadat"
+      },
+      {
+        "name": "David Kurz"
+      },
+      {
+        "name": "Marco Bodewein"
+      },
+      {
+        "name": "Charles Moussy"
+      },
+      {
+        "name": "Jonas Jünger"
+      }
+    ]
+  },
+  {
+    "documentId": "mghy6vfcb2gegv8px5i7izks",
+    "sessionId": "digital-assets-for-family-offices",
+    "event": "digital-assets-day",
+    "title": "What Digital Assets can do for Family Offices",
+    "description": null,
+    "type": "Fireside Chat",
+    "startTime": "2026-10-30T13:40:00+00:00",
+    "endTime": "2026-10-30T13:55:00+00:00",
+    "room": "Main Stage",
+    "timeTba": false,
+    "track": "Digital Capital Markets",
+    "speakerNames": {
+      "moderator": "Marcel Kaiser",
+      "speaker_1": "Rony Vogel"
+    },
+    "speakers": [
+      {
+        "name": "Rony Vogel"
+      },
+      {
+        "name": "Marcel Kaiser"
+      }
+    ]
+  },
+  {
+    "documentId": "d2cxcyscxa952ecacfsj9idc",
+    "sessionId": "scaling-institutional-trust",
+    "event": "digital-assets-day",
+    "title": "Scaling Institutional Trust: Custody, Wallets, Identity & Security",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-30T13:55:00+00:00",
+    "endTime": "2026-10-30T14:30:00+00:00",
+    "room": "Main Stage",
+    "timeTba": null,
+    "track": "Institutional Trust Infrastructure",
+    "speakerNames": {
+      "moderator": "Oliver Naegele",
+      "speaker_1": "Martin Kreitmair",
+      "speaker_2": "Niclas Voigt",
+      "speaker_3": "Jonas Gantenbein"
+    },
+    "speakers": [
+      {
+        "name": "Martin Kreitmair"
+      },
+      {
+        "name": "Jonas Gantenbein"
+      },
+      {
+        "name": "Niclas Voigt"
+      },
+      {
+        "name": "Oliver Naegele"
+      }
+    ]
+  },
+  {
+    "documentId": "qrx28u3yurzuxmelxx6b6t71",
+    "sessionId": "break-2026-10-30-1515-executive-forum",
+    "event": "digital-assets-day",
+    "title": "Coffee Break",
+    "description": null,
+    "type": "Break",
+    "startTime": "2026-10-30T14:15:00+00:00",
+    "endTime": "2026-10-30T14:40:00+00:00",
+    "room": "Executive Forum",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": null,
+    "speakers": []
+  },
+  {
+    "documentId": "l3htdok4itbksy0fiolc3xmx",
+    "sessionId": "break-2026-10-30-1525-future-stage",
+    "event": "digital-assets-day",
+    "title": "Coffee Break",
+    "description": null,
+    "type": "Break",
+    "startTime": "2026-10-30T14:20:00+00:00",
+    "endTime": "2026-10-30T14:45:00+00:00",
+    "room": "Future Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": null,
+    "speakers": []
+  },
+  {
+    "documentId": "g36kmthqef772z2haafojspg",
+    "sessionId": "break-2026-10-30-1530-main-stage",
+    "event": "digital-assets-day",
+    "title": "Coffee Break",
+    "description": null,
+    "type": "Break",
+    "startTime": "2026-10-30T14:30:00+00:00",
+    "endTime": "2026-10-30T14:50:00+00:00",
+    "room": "Main Stage",
+    "timeTba": null,
+    "track": null,
+    "speakerNames": null,
+    "speakers": []
+  },
+  {
+    "documentId": "ubp9hsob6j04gqe4pl55smji",
+    "sessionId": "from-tokenization-to-allocation",
+    "event": "digital-assets-day",
+    "title": "Tokenization & Automation: How to reduce the cost of future Digital Capital Markets",
+    "description": null,
+    "type": "Fireside Chat",
+    "startTime": "2026-10-30T14:40:00+00:00",
+    "endTime": "2026-10-30T15:00:00+00:00",
+    "room": "Executive Forum",
+    "timeTba": null,
+    "track": "Tokenization & RWA",
+    "speakerNames": {
+      "speaker_1": "Dominik Auricht",
+      "speaker_2": "Radoslav Albrecht"
+    },
+    "speakers": [
+      {
+        "name": "Dominik Auricht"
+      },
+      {
+        "name": "Radoslav Albrecht"
+      }
+    ]
+  },
+  {
+    "documentId": "myhbl8uujpdi4y3thuumht6n",
+    "sessionId": "day2-future-stage-1550",
+    "event": "digital-assets-day",
+    "title": "From Code to Conduct: How MiCAR Turns CASPs into Fiduciaries",
+    "description": null,
+    "type": "Keynote",
+    "startTime": "2026-10-30T14:45:00+00:00",
+    "endTime": "2026-10-30T14:55:00+00:00",
+    "room": "Future Stage",
+    "timeTba": null,
+    "track": "General Interest",
+    "speakerNames": {
+      "speaker_1": "Florian Möslein"
+    },
+    "speakers": [
+      {
+        "name": "Florian Möslein"
+      }
+    ]
+  },
+  {
+    "documentId": "lhvwwami038cict0e1wpjcbh",
+    "sessionId": "regulation-tax-and-competitiveness",
+    "event": "digital-assets-day",
+    "title": "Regulation & Competitiveness in the EU",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-30T14:50:00+00:00",
+    "endTime": "2026-10-30T15:15:00+00:00",
+    "room": "Main Stage",
+    "timeTba": null,
+    "track": "Policy & Regulation",
+    "speakerNames": {
+      "moderator": "Dr. Nina-Luisa Siedler",
+      "speaker_1": "Alireza Siadat",
+      "speaker_2": "Dr. Mara Hartsperger",
+      "speaker_3": "Magnus Jones"
+    },
+    "speakers": [
+      {
+        "name": "Alireza Siadat"
+      },
+      {
+        "name": "Dr. Mara Hartsperger"
+      },
+      {
+        "name": "Dr. Nina-Luisa Siedler"
+      },
+      {
+        "name": "Magnus Jones"
+      }
+    ]
+  },
+  {
+    "documentId": "kxqlyc8oaxs7ziqik1c9oshe",
+    "sessionId": "bridging-the-crypto-language-gap",
+    "event": "digital-assets-day",
+    "title": "Bridging the crypto Language gap - how Technology, Institutions and Regulators can understand each other",
+    "description": null,
+    "type": "Fireside Chat",
+    "startTime": "2026-10-30T14:55:00+00:00",
+    "endTime": "2026-10-30T15:20:00+00:00",
+    "room": "Future Stage",
+    "timeTba": null,
+    "track": "General Interest",
+    "speakerNames": {
+      "speaker_1": "Afra Stöhr",
+      "speaker_2": "Stephan D. Meyer"
+    },
+    "speakers": [
+      {
+        "name": "Stephan D. Meyer"
+      },
+      {
+        "name": "Afra Stöhr"
+      }
+    ]
+  },
+  {
+    "documentId": "qg8bevw3aj795xzfhksfxfiz",
+    "sessionId": "trust-infrastructure-for-institutions",
+    "event": "digital-assets-day",
+    "title": "Trust Infrastructure for Institutions - Custody, Wallets, Identity & Compliance",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-30T15:05:00+00:00",
+    "endTime": "2026-10-30T16:00:00+00:00",
+    "room": "Executive Forum",
+    "timeTba": null,
+    "track": "Institutional Trust Infrastructure",
+    "speakerNames": {
+      "moderator": "Philipp Sandor",
+      "speaker_1": "Dr. Lewin Boehnke",
+      "speaker_2": "Alexandra Lloyd",
+      "speaker_3": "Jacek Trzmiel"
+    },
+    "speakers": [
+      {
+        "name": "Dr. Lewin Boehnke"
+      },
+      {
+        "name": "Alexandra Lloyd"
+      },
+      {
+        "name": "Jacek Trzmiel"
+      },
+      {
+        "name": "Philipp Sandor"
+      }
+    ]
+  },
+  {
+    "documentId": "pkhes3hmsy26oiupy86tbkyo",
+    "sessionId": "how-to-collaborate",
+    "event": "digital-assets-day",
+    "title": "How to Collaborate: Industry x Blockchain Foundations",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-30T15:15:00+00:00",
+    "endTime": "2026-10-30T15:40:00+00:00",
+    "room": "Main Stage",
+    "timeTba": null,
+    "track": "General Interest",
+    "speakerNames": {
+      "moderator": "Sebastian Becker",
+      "speaker_1": "Patricia Albrecht",
+      "speaker_2": "Fabian Bormann",
+      "speaker_3": "Dr. Daniel Kliche"
+    },
+    "speakers": [
+      {
+        "name": "Patricia Albrecht"
+      },
+      {
+        "name": "Fabian Bormann"
+      },
+      {
+        "name": "Sebastian Becker"
+      },
+      {
+        "name": "Dr. Daniel Kliche"
+      }
+    ]
+  },
+  {
+    "documentId": "tk8bmkzxcfedr20o49vqqfxb",
+    "sessionId": "crypto-taxation-germany-austria",
+    "event": "digital-assets-day",
+    "title": "A strategic look at the Crypto Taxation Debate in Germany & Austria",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-30T15:20:00+00:00",
+    "endTime": "2026-10-30T16:05:00+00:00",
+    "room": "Future Stage",
+    "timeTba": null,
+    "track": "General Interest",
+    "speakerNames": {
+      "moderator": "Paul Pöltner",
+      "speaker_1": "Marie Christin Rinke",
+      "speaker_2": "Florian Wimmer",
+      "speaker_3": "Michael Jäger"
+    },
+    "speakers": [
+      {
+        "name": "Marie Christin Rinke"
+      },
+      {
+        "name": "Florian Wimmer"
+      },
+      {
+        "name": "Paul Pöltner"
+      },
+      {
+        "name": "Michael Jäger"
+      }
+    ]
+  },
+  {
+    "documentId": "ltrebcvvfyuc73rm3r3skmjf",
+    "sessionId": "digital-public-infrastructure",
+    "event": "digital-assets-day",
+    "title": "Digital Public Infrastructure - EU Business Wallet, Trust Stacks & European Sovereignty",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-30T15:40:00+00:00",
+    "endTime": "2026-10-30T16:05:00+00:00",
+    "room": "Main Stage",
+    "timeTba": null,
+    "track": "Institutional Trust Infrastructure",
+    "speakerNames": {
+      "speaker_1": "Sebastian Becker",
+      "speaker_2": "Raido Saar",
+      "speaker_3": "Philipp Saxer"
+    },
+    "speakers": [
+      {
+        "name": "Raido Saar"
+      },
+      {
+        "name": "Philipp Saxer"
+      },
+      {
+        "name": "Sebastian Becker"
+      }
+    ]
+  },
+  {
+    "documentId": "obtyrrtiblwa9lz1wnh3jtt9",
+    "sessionId": "rewiring-financial-market-infrastructure",
+    "event": "digital-assets-day",
+    "title": "Rewiring of Financial Market Infrastructure & the vision for a Deutschland AG 2.0",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-30T16:05:00+00:00",
+    "endTime": "2026-10-30T16:45:00+00:00",
+    "room": "Executive Forum",
+    "timeTba": null,
+    "track": "Digital Capital Markets",
+    "speakerNames": {
+      "moderator": "Dr. Hagen Weiss",
+      "speaker_1": "Oliver Naegele",
+      "speaker_2": "Robert Heinze",
+      "speaker_3": "Dr. Anja Raden",
+      "speaker_4": "Stefan Kunz"
+    },
+    "speakers": [
+      {
+        "name": "Oliver Naegele"
+      },
+      {
+        "name": "Dr. Hagen Weiss"
+      },
+      {
+        "name": "Robert Heinze"
+      },
+      {
+        "name": "Stefan Kunz"
+      },
+      {
+        "name": "Dr. Anja Raden"
+      }
+    ]
+  },
+  {
+    "documentId": "cbx6gcwqx3egff38d3qqfkxf",
+    "sessionId": "society-2035",
+    "event": "digital-assets-day",
+    "title": "Society 2035 - AI, Digital Assets & our Future Economic Backend",
+    "description": null,
+    "type": "Panel",
+    "startTime": "2026-10-30T16:10:00+00:00",
+    "endTime": "2026-10-30T16:50:00+00:00",
+    "room": "Main Stage",
+    "timeTba": null,
+    "track": "General Interest",
+    "speakerNames": {
+      "moderator": "Max Muth",
+      "speaker_1": "Stephan Lutz",
+      "speaker_2": "Joachim Schwerin",
+      "speaker_3": "Dmytro Budorin",
+      "speaker_4": "Dirk Röder"
+    },
+    "speakers": [
+      {
+        "name": "Stephan Lutz"
+      },
+      {
+        "name": "Dmytro Budorin"
+      },
+      {
+        "name": "Joachim Schwerin"
+      },
+      {
+        "name": "Max Muth"
+      },
+      {
+        "name": "Dirk Röder"
+      }
+    ]
+  },
+  {
+    "documentId": "rywx68wl1wridk8s1gpkj3mq",
+    "sessionId": "closing-remarks-transition-to-drinks-reception",
+    "event": "digital-assets-day",
+    "title": "Closing Remarks",
+    "description": null,
+    "type": "Talk",
+    "startTime": "2026-10-30T16:50:00+00:00",
+    "endTime": "2026-10-30T16:55:00+00:00",
+    "room": "Main Stage",
+    "timeTba": null,
+    "track": "General Interest",
+    "speakerNames": {
+      "speaker_1": "Daniela Boback",
+      "speaker_2": "Sebastian Becker"
+    },
+    "speakers": [
+      {
+        "name": "Daniela Boback"
+      },
+      {
+        "name": "Sebastian Becker"
+      }
+    ]
+  }
+]

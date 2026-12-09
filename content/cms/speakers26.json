@@ -1,0 +1,2121 @@
+[
+  {
+    "documentId": "acrrqbdq7tazejufrxe5sslf",
+    "slug": "c26-ondrej-kovarik",
+    "name": "Ondřej Kovařík",
+    "position": "Senior Advisor",
+    "company_name": "European Ethereum Institute",
+    "url": "https://www.linkedin.com/in/okovarik/",
+    "priority": 1,
+    "profile_photo": {
+      "url": "/cms/speakers26/acrrqbdq7tazejufrxe5sslf.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "z8wdtmw8edl0tgbtk2on8vrf",
+    "slug": "c26-lewin-boehnke",
+    "name": "Dr. Lewin Boehnke",
+    "position": "Chief Strategy Officer",
+    "company_name": "Crypto Finance | Deutsche Börse Group",
+    "url": "https://www.linkedin.com/in/lewinboehnke/",
+    "priority": 2,
+    "profile_photo": {
+      "url": "/cms/speakers26/z8wdtmw8edl0tgbtk2on8vrf.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "j2qw4iryhwklxu1zavmwumv8",
+    "slug": "c26-matthias-kroener",
+    "name": "Matthias Kröner",
+    "position": "Managing Partner",
+    "company_name": "GFTN Europe",
+    "url": "https://www.gftn.co",
+    "priority": 3,
+    "profile_photo": {
+      "url": "/cms/speakers26/j2qw4iryhwklxu1zavmwumv8.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "kw4yaj99ziogrfd1f6zpq1jz",
+    "slug": "c26-florian-haller",
+    "name": "Florian Haller",
+    "position": "CEO",
+    "company_name": "Serviceplan Group",
+    "url": "https://www.linkedin.com/company/serviceplan-group/home/",
+    "priority": 4,
+    "profile_photo": {
+      "url": "/cms/speakers26/kw4yaj99ziogrfd1f6zpq1jz.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "udsbtauiin16ktiqiiah973e",
+    "slug": "c26-rupertus-rothenhaeuser",
+    "name": "Rupertus Rothenhaeuser",
+    "position": "Chief Commercial Officer",
+    "company_name": "AllUnity",
+    "url": "https://www.linkedin.com/in/rupertus-rothenhaeuser-572b713a/",
+    "priority": 5,
+    "profile_photo": {
+      "url": "/cms/speakers26/udsbtauiin16ktiqiiah973e.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "y1lqg3i4gq02n0u4zc9lw255",
+    "slug": "c26-manfred-richels",
+    "name": "Manfred Richels",
+    "position": "Head of Corporate Payments",
+    "company_name": "Deutscher Sparkassen- und Giroverband",
+    "url": "https://www.linkedin.com/in/manfred-richels-8a15a342/",
+    "priority": 6,
+    "profile_photo": {
+      "url": "/cms/speakers26/y1lqg3i4gq02n0u4zc9lw255.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "iz8l1inbfpsv783g00hwwfo7",
+    "slug": "c26-sandra-vengadasalam",
+    "name": "Dr. Sandra Vengadasalam",
+    "position": "Co-Founder, bloxberg | Deputy Director, MPDL",
+    "company_name": "Max Planck Information & Technology",
+    "url": "https://www.linkedin.com/in/sandra-vengadasalam-7089a4262/",
+    "priority": 7,
+    "profile_photo": {
+      "url": "/cms/speakers26/iz8l1inbfpsv783g00hwwfo7.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "riihoa3e2yvqxbjynxz1huef",
+    "slug": "c26-christoph-hock",
+    "name": "Christoph Hock",
+    "position": "Head of Tokenisation & Digital Assets",
+    "company_name": "Union Investment",
+    "url": "https://www.linkedin.com/in/christoph-hock-75312329/",
+    "priority": 8,
+    "profile_photo": {
+      "url": "/cms/speakers26/riihoa3e2yvqxbjynxz1huef.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "oyaqld8ywpajeo3z3f97rcey",
+    "slug": "c26-andre-liesenfeld",
+    "name": "Andre Liesenfeld",
+    "position": "AI & Web3 Transformation Leader",
+    "company_name": "Microsoft Germany",
+    "url": "https://www.linkedin.com/in/andre-liesenfeld/",
+    "priority": 9,
+    "profile_photo": {
+      "url": "/cms/speakers26/oyaqld8ywpajeo3z3f97rcey.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "yc0ntt2j3e4dhki6cm9cgjs6",
+    "slug": "c26-victor-bergmann",
+    "name": "Victor Bergmann",
+    "position": "Go to Market Lead EMEA",
+    "company_name": "Google Cloud Universal Ledger Lead - EMEA",
+    "url": "https://www.linkedin.com/in/victor-bergmann-4963924a",
+    "priority": 10,
+    "profile_photo": {
+      "url": "/cms/speakers26/yc0ntt2j3e4dhki6cm9cgjs6.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "o8fwkaqwzeejle96gw3fo10f",
+    "slug": "c26-philipp-maume",
+    "name": "Philipp Maume",
+    "position": "Professor of Law",
+    "company_name": "Technical University of Munich",
+    "url": "https://www.linkedin.com/in/philipp-maume-06877071",
+    "priority": 11,
+    "profile_photo": {
+      "url": "/cms/speakers26/o8fwkaqwzeejle96gw3fo10f.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "rpcuocd02lk81rem7rmy83o6",
+    "slug": "c26-michael-reinhard",
+    "name": "Michael Reinhard",
+    "position": "Chief Digital Assets Officer / CEO",
+    "company_name": "Boerse Stuttgart Group/ Tradias GmbH",
+    "url": "https://www.linkedin.com/in/michael-reinhard-b0863b14/",
+    "priority": 12,
+    "profile_photo": {
+      "url": "/cms/speakers26/rpcuocd02lk81rem7rmy83o6.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "xxyk9ziponko5viirpyi36jt",
+    "slug": "c26-asgeir-thor-oskarsson",
+    "name": "Asgeir Thor Oskarsson",
+    "position": "CEO",
+    "company_name": "BSV Association",
+    "url": "https://www.linkedin.com/in/asgeirthor/",
+    "priority": 13,
+    "profile_photo": {
+      "url": "/cms/speakers26/xxyk9ziponko5viirpyi36jt.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "i2r0quqdpb0edyja17ndy20k",
+    "slug": "c26-ramin-ghafari",
+    "name": "Ramin Ghafari",
+    "position": "Head of Financial Technologies",
+    "company_name": "Siemens AG",
+    "url": "https://www.linkedin.com/in/ramin-ghafari/",
+    "priority": 14,
+    "profile_photo": {
+      "url": "/cms/speakers26/i2r0quqdpb0edyja17ndy20k.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "oxbmoz9j7gpvrr2tbt3v20xo",
+    "slug": "c26-peter-busch",
+    "name": "Peter Busch",
+    "position": "Director Technology Enablement",
+    "company_name": "Robert Bosch GmbH",
+    "url": "https://www.linkedin.com/in/peter-busch-18286923",
+    "priority": 15,
+    "profile_photo": {
+      "url": "/cms/speakers26/oxbmoz9j7gpvrr2tbt3v20xo.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "vz1vtydu7if10ng0qvj7y7tz",
+    "slug": "c26-simone-cortese",
+    "name": "Simone Cortese",
+    "position": "Chief Product Officer",
+    "company_name": "Fnality",
+    "url": "https://www.linkedin.com/in/simone-cortese/",
+    "priority": 16,
+    "profile_photo": {
+      "url": "/cms/speakers26/vz1vtydu7if10ng0qvj7y7tz.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "guot1n9drt1v7kumo22g6ugm",
+    "slug": "c26-mara-hartsperger",
+    "name": "Dr. Mara Hartsperger",
+    "position": "Head of Crypto Services",
+    "company_name": "Baader Bank AG",
+    "url": "https://www.linkedin.com/in/dr-mara-hartsperger",
+    "priority": 17,
+    "profile_photo": {
+      "url": "/cms/speakers26/guot1n9drt1v7kumo22g6ugm.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "v75w4bxdmq0ity2hlt2o59tm",
+    "slug": "c26-dyma-budorin",
+    "name": "Dmytro Budorin",
+    "position": "CEO and cofounder",
+    "company_name": "Hacken",
+    "url": "https://x.com/buda_kyiv",
+    "priority": 18,
+    "profile_photo": {
+      "url": "/cms/speakers26/v75w4bxdmq0ity2hlt2o59tm.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "bru14qll8ag4dwc0bbbukl61",
+    "slug": "c26-stephan-lutz",
+    "name": "Stephan Lutz",
+    "position": "Partner | Risk Transformation & Digital Assets",
+    "company_name": "PwC",
+    "url": "https://www.linkedin.com/in/stephan-lutz-7957a6a/",
+    "priority": 19,
+    "profile_photo": {
+      "url": "/cms/speakers26/bru14qll8ag4dwc0bbbukl61.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "llf5dp5midnlmfkzsj37hndc",
+    "slug": "c26-michael-cyrus",
+    "name": "Michael Cyrus",
+    "position": "Head of Collateral Trading",
+    "company_name": "DekaBank",
+    "url": "https://www.linkedin.com/in/michael-j-cyrus-635a0036",
+    "priority": 20,
+    "profile_photo": {
+      "url": "/cms/speakers26/llf5dp5midnlmfkzsj37hndc.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "xjdestl8keiu6geac1purpu9",
+    "slug": "c26-bernhard-schweizer",
+    "name": "Bernhard Schweizer",
+    "position": "Head of Digital Currency Payments and Assets",
+    "company_name": "SAP",
+    "url": "https://www.linkedin.com/in/bernhard-schweizer-ab26401b8/",
+    "priority": 21,
+    "profile_photo": {
+      "url": "/cms/speakers26/xjdestl8keiu6geac1purpu9.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "ab5ha68vf967op2tohbx3x4p",
+    "slug": "c26-valerie-von-lucke",
+    "name": "Valerie von Lucke",
+    "position": "Principal Product Owner DLT & Digital Assets",
+    "company_name": "Commerzbank AG",
+    "url": "https://www.linkedin.com/in/valerie-von-lucke-0423672",
+    "priority": 22,
+    "profile_photo": {
+      "url": "/cms/speakers26/ab5ha68vf967op2tohbx3x4p.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "xeerl6mp481w0d0cmgk101rq",
+    "slug": "c26-hagen-weiss",
+    "name": "Dr. Hagen Weiss",
+    "position": "Digital Assets Lead",
+    "company_name": "PwC Legal",
+    "url": "https://www.linkedin.com/in/dr-hagen-weiss-432149104/",
+    "priority": 23,
+    "profile_photo": {
+      "url": "/cms/speakers26/xeerl6mp481w0d0cmgk101rq.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "gsmcg0i77ash2mn8iz6p70l7",
+    "slug": "c26-marco-bodewein",
+    "name": "Marco Bodewein",
+    "position": "Managing Director",
+    "company_name": "Bullish",
+    "url": "https://www.linkedin.com/in/marco-bodewein-9a808414",
+    "priority": 24,
+    "profile_photo": {
+      "url": "/cms/speakers26/gsmcg0i77ash2mn8iz6p70l7.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "gw2kihdtggtk0zsv400gy6jm",
+    "slug": "c26-alireza-siadat",
+    "name": "Alireza Siadat",
+    "position": "Lead Blockchain & Digital Assets EMEA",
+    "company_name": "Deloitte Legal",
+    "url": "https://www.linkedin.com/in/alireza-siadat/",
+    "priority": 25,
+    "profile_photo": {
+      "url": "/cms/speakers26/gw2kihdtggtk0zsv400gy6jm.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "fpxzd1968gngsrnrs80ztflg",
+    "slug": "c26-jens-paulsen",
+    "name": "Jens Paulsen",
+    "position": "Lead Digital Assets - Strategy and Transformation",
+    "company_name": "Deloitte",
+    "url": "https://www.linkedin.com/in/jens-hermann-paulsen-5907aa9",
+    "priority": 26,
+    "profile_photo": {
+      "url": "/cms/speakers26/fpxzd1968gngsrnrs80ztflg.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "vqycm4lwtecj3i71cbl7wfis",
+    "slug": "c26-charles-moussy",
+    "name": "Charles Moussy",
+    "position": "EU Policy Director",
+    "company_name": "Bybit",
+    "url": "https://www.linkedin.com/in/charlesmoussy",
+    "priority": 27,
+    "profile_photo": {
+      "url": "/cms/speakers26/vqycm4lwtecj3i71cbl7wfis.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "bjx4a2q5oq8jacex2tcl71je",
+    "slug": "c26-paul-wong",
+    "name": "Paul Wong",
+    "position": "Strategic Impact",
+    "company_name": "Stellar Development Foundation",
+    "url": "https://www.linkedin.com/in/paul-wong-dc/",
+    "priority": 28,
+    "profile_photo": {
+      "url": "/cms/speakers26/bjx4a2q5oq8jacex2tcl71je.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "s4w5tf4273e9wsgsc7kflll3",
+    "slug": "c26-niclas-voigt",
+    "name": "Niclas Voigt",
+    "position": "VP Digital Assets",
+    "company_name": "Commerzbank AG",
+    "url": "https://www.linkedin.com/in/niclas-g-voigt-870097181/",
+    "priority": 29,
+    "profile_photo": {
+      "url": "/cms/speakers26/s4w5tf4273e9wsgsc7kflll3.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "jqmuhm00r406lj2s1lqrkidb",
+    "slug": "c26-fabian-bormann",
+    "name": "Fabian Bormann",
+    "position": "Director of Ecosystem Engineering",
+    "company_name": "Cardano Foundation",
+    "url": "https://www.linkedin.com/in/fabian-bormann-748642130",
+    "priority": 30,
+    "profile_photo": {
+      "url": "/cms/speakers26/jqmuhm00r406lj2s1lqrkidb.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "egugggvqftz3b8lkfymf9zsc",
+    "slug": "c26-lorenzo-rigatti",
+    "name": "Lorenzo Rigatti",
+    "position": "CEO & Co-Founder",
+    "company_name": "BlockInvest",
+    "url": "https://www.linkedin.com/in/lorenzo-rigatti-1a317994/",
+    "priority": 31,
+    "profile_photo": {
+      "url": "/cms/speakers26/egugggvqftz3b8lkfymf9zsc.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "pouvv30f2zuhfi4we2nlygns",
+    "slug": "c26-thomas-endress",
+    "name": "Dr. Thomas Endress",
+    "position": "Head of M-Trust - Executive Director EMD Digital",
+    "company_name": "Merck KGaA",
+    "url": "https://linkedin.com/in/thomas-endress",
+    "priority": 32,
+    "profile_photo": {
+      "url": "/cms/speakers26/pouvv30f2zuhfi4we2nlygns.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "hf029uwmv79j6klw31lkt0i5",
+    "slug": "c26-patricia-albrecht",
+    "name": "Patricia Albrecht",
+    "position": "Country Lead",
+    "company_name": "Solana Germany",
+    "url": "https://www.linkedin.com/in/pattiruss",
+    "priority": 33,
+    "profile_photo": {
+      "url": "/cms/speakers26/hf029uwmv79j6klw31lkt0i5.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "zm4eurrysic7w5epu59pu70c",
+    "slug": "c26-shouvik-ghosh",
+    "name": "Shouvik Ghosh",
+    "position": "Software engineer",
+    "company_name": "Staking Facilities",
+    "url": "https://www.linkedin.com/in/shouvik-ghosh/",
+    "priority": 34,
+    "profile_photo": {
+      "url": "/cms/speakers26/zm4eurrysic7w5epu59pu70c.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "gzvnndy7jm3b7f9keqit4ll3",
+    "slug": "c26-jens-strueker",
+    "name": "Prof. Dr. Jens Strüker",
+    "position": "Professor for Information Systems",
+    "company_name": "University of Bayreuth & Fraunhofer FIT",
+    "url": "https://linkedin.com/in/jensstrüker",
+    "priority": 35,
+    "profile_photo": {
+      "url": "/cms/speakers26/gzvnndy7jm3b7f9keqit4ll3.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "shiuxxivz0r8tii3q8r8tp95",
+    "slug": "c26-vadim-lyubashevsky",
+    "name": "Vadim Lyubashevsky",
+    "position": "Research Scientist",
+    "company_name": "IBM Research Europe",
+    "url": "https://vadimlyubash.github.io/",
+    "priority": 36,
+    "profile_photo": {
+      "url": "/cms/speakers26/shiuxxivz0r8tii3q8r8tp95.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "zm8x03imrnzgwwyhhavzb9ba",
+    "slug": "c26-norbert-vadas",
+    "name": "Norbert Vadas",
+    "position": "Head of Product",
+    "company_name": "Zenith",
+    "url": "https://www.linkedin.com/in/norbert-vadas-1b32b9242",
+    "priority": 37,
+    "profile_photo": {
+      "url": "/cms/speakers26/zm8x03imrnzgwwyhhavzb9ba.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "lgouezqnck2wrv5xq9u38esz",
+    "slug": "c26-markus-schofnegger",
+    "name": "Markus Schofnegger",
+    "position": "Cryptography Researcher",
+    "company_name": "[[alloc] init]",
+    "url": "https://x.com/mschofnegger",
+    "priority": 38,
+    "profile_photo": {
+      "url": "/cms/speakers26/lgouezqnck2wrv5xq9u38esz.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "q43bzieegpvy0dqmteh4fk7e",
+    "slug": "c26-andy-kramer",
+    "name": "Andy Kramer",
+    "position": "Solutions Architect",
+    "company_name": "Chainalysis",
+    "url": "https://www.linkedin.com/in/andre-kramer-b99a41251/",
+    "priority": 39,
+    "profile_photo": {
+      "url": "/cms/speakers26/q43bzieegpvy0dqmteh4fk7e.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "wcpq4oh6fazvuxg9ot7asikg",
+    "slug": "c26-franziska-huber",
+    "name": "Franziska Huber",
+    "position": "Economist / Expert CBDC",
+    "company_name": "Deutsche Bundesbank",
+    "url": "https://www.linkedin.com/in/franziska-huber-35ab65234/",
+    "priority": 40,
+    "profile_photo": {
+      "url": "/cms/speakers26/wcpq4oh6fazvuxg9ot7asikg.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "zosp4gh7ydtmsvdc9e59jpnn",
+    "slug": "c26-chen-da-liu-zhang",
+    "name": "Chen-Da Liu-Zhang",
+    "position": "Professor",
+    "company_name": "Lucerne University of Applied Sciences and Arts",
+    "url": "https://www.linkedin.com/in/chen-da-liu-zhang-197806281",
+    "priority": 41,
+    "profile_photo": {
+      "url": "/cms/speakers26/zosp4gh7ydtmsvdc9e59jpnn.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "kzobbq41678a239xbewrd4w0",
+    "slug": "c26-christoph-jentzsch",
+    "name": "Christoph Jentzsch",
+    "position": "Founder",
+    "company_name": "beel",
+    "url": "https://www.linkedin.com/in/cjentzsch/",
+    "priority": 42,
+    "profile_photo": {
+      "url": "/cms/speakers26/kzobbq41678a239xbewrd4w0.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "oa1tod9y32izwoypv83ypet5",
+    "slug": "c26-alexandra-lloyd",
+    "name": "Alexandra Lloyd",
+    "position": "Head of AML",
+    "company_name": "Youhodler",
+    "url": "https://www.linkedin.com/in/lxlloyd",
+    "priority": 43,
+    "profile_photo": {
+      "url": "/cms/speakers26/oa1tod9y32izwoypv83ypet5.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "jaq5na1tb7dq8x4rvrdv3zdi",
+    "slug": "c26-carlo",
+    "name": "Carlo",
+    "position": "Community Lead",
+    "company_name": "Superteam Germany",
+    "url": "https://x.com/zCase_",
+    "priority": 44,
+    "profile_photo": {
+      "url": "/cms/speakers26/jaq5na1tb7dq8x4rvrdv3zdi.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "cxm1zobcsc6xirvyw6mfyt4a",
+    "slug": "c26-henri-de-jong",
+    "name": "Henri de Jong",
+    "position": "Chief Business Development Officer",
+    "company_name": "Quantoz Payments",
+    "url": "https://www.linkedin.com/in/henrijcldejong/",
+    "priority": 45,
+    "profile_photo": {
+      "url": "/cms/speakers26/cxm1zobcsc6xirvyw6mfyt4a.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "o7odbi9swq8o2vpa5w9yfrk6",
+    "slug": "c26-karim-jedda",
+    "name": "Karim Jedda",
+    "position": "Director of Applied Engineering",
+    "company_name": "Parity Technologies",
+    "url": "https://karimjedda.com/",
+    "priority": 46,
+    "profile_photo": {
+      "url": "/cms/speakers26/o7odbi9swq8o2vpa5w9yfrk6.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "mo1bzxzd38i0f2t1qaeq046l",
+    "slug": "c26-oliver-naegele",
+    "name": "Oliver Naegele",
+    "position": "Board Member",
+    "company_name": "Blockchain Bundesverband",
+    "url": "https://www.linkedin.com/in/olivernaegele/",
+    "priority": 47,
+    "profile_photo": {
+      "url": "/cms/speakers26/mo1bzxzd38i0f2t1qaeq046l.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "cq2iv5i4hohz67x8yr8klqbe",
+    "slug": "c26-courtney-lamar-williams",
+    "name": "Courtney Lamar Williams",
+    "position": "Executive Advisor, Digital Assets and Market Infrastructure",
+    "company_name": "Clius Global Partners",
+    "url": "https://www.linkedin.com/in/courtneylamarwilliams",
+    "priority": 48,
+    "profile_photo": {
+      "url": "/cms/speakers26/cq2iv5i4hohz67x8yr8klqbe.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "uql02yajm8o7r5pns8yl8x6e",
+    "slug": "c26-stefan-grasmann",
+    "name": "Stefan Grasmann",
+    "position": "Signal in the Noise · Digital Assets",
+    "company_name": "Independent",
+    "url": "https://www.linkedin.com/in/sgrasmann/",
+    "priority": 49,
+    "profile_photo": {
+      "url": "/cms/speakers26/uql02yajm8o7r5pns8yl8x6e.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "e3p9jpmwomxawm49hcvaji6e",
+    "slug": "c26-ralf-kubli",
+    "name": "Ralf Kubli",
+    "position": "Board Member",
+    "company_name": "Validation Cloud",
+    "url": "https://www.linkedin.com/in/ralf-kubli-644393/",
+    "priority": 50,
+    "profile_photo": {
+      "url": "/cms/speakers26/e3p9jpmwomxawm49hcvaji6e.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "kx7ytw2r7wwq438xvt0bjay7",
+    "slug": "c26-dominik-auricht",
+    "name": "Dominik Auricht",
+    "position": "Strategic Project Partner",
+    "company_name": "UniCredit Bank GmbH",
+    "url": "https://www.linkedin.com/in/dominik-auricht/",
+    "priority": 51,
+    "profile_photo": {
+      "url": "/cms/speakers26/kx7ytw2r7wwq438xvt0bjay7.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "lsijhle4wr4rgcmw806iwr9q",
+    "slug": "c26-eduard-gruen",
+    "name": "Eduard Grün",
+    "position": "Lead Architect, Agentic Commerce & Monetization",
+    "company_name": "GFT",
+    "url": "https://www.linkedin.com/in/eduard-gruen",
+    "priority": 52,
+    "profile_photo": {
+      "url": "/cms/speakers26/lsijhle4wr4rgcmw806iwr9q.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "t4aoj6iywmr4n1lac2il93az",
+    "slug": "c26-robert-heinze",
+    "name": "Robert Heinze",
+    "position": "Director Technology & Innovation",
+    "company_name": "Giesecke+Devrient",
+    "url": "https://www.linkedin.com/in/robert-heinze-1b971048",
+    "priority": 53,
+    "profile_photo": {
+      "url": "/cms/speakers26/t4aoj6iywmr4n1lac2il93az.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "b3l67q92d8xe6pb4ftmix28x",
+    "slug": "c26-david-kurz",
+    "name": "David Kurz",
+    "position": "Business Development",
+    "company_name": "Bitvavo",
+    "url": "https://www.linkedin.com/in/itsdavid-kurz/",
+    "priority": 54,
+    "profile_photo": {
+      "url": "/cms/speakers26/b3l67q92d8xe6pb4ftmix28x.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "g8alq93gxtxmi334h0v1a6xy",
+    "slug": "c26-nina-luisa-siedler",
+    "name": "Dr. Nina-Luisa Siedler",
+    "position": "Lawyer, Board Member",
+    "company_name": "siedler legal, DAAvern, Bundesblock",
+    "url": "https://www.linkedin.com/in/dr-nina-luisa-siedler/",
+    "priority": 55,
+    "profile_photo": {
+      "url": "/cms/speakers26/g8alq93gxtxmi334h0v1a6xy.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "fcv1ygc57862aes5lzix0lt8",
+    "slug": "c26-magnus-jones",
+    "name": "Magnus Jones",
+    "position": "Board Member",
+    "company_name": "Nordic Blockchain Association",
+    "url": "https://www.linkedin.com/in/magnus-jones/",
+    "priority": 56,
+    "profile_photo": {
+      "url": "/cms/speakers26/fcv1ygc57862aes5lzix0lt8.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "v4vsqwf9lnels5snsa30p8yl",
+    "slug": "c26-antoine-manival",
+    "name": "Antoine Manival",
+    "position": "Global Education Partnership Lead",
+    "company_name": "Ledger",
+    "url": "https://x.com/AntoineM_eth",
+    "priority": 57,
+    "profile_photo": {
+      "url": "/cms/speakers26/v4vsqwf9lnels5snsa30p8yl.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "so32rxpbzqjfhb989c39johb",
+    "slug": "c26-roman-thommen",
+    "name": "Roman Thommen aka J0ET0M",
+    "position": "Founder, CTO",
+    "company_name": "Qubic",
+    "url": "https://www.linkedin.com/in/roman-thommen/",
+    "priority": 58,
+    "profile_photo": {
+      "url": "/cms/speakers26/so32rxpbzqjfhb989c39johb.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "fg4lr7gwfai8uj3lyzffll0z",
+    "slug": "c26-ali-parvizi",
+    "name": "Ali Parvizi",
+    "position": "Builder",
+    "company_name": "World Foundation & Ivy Research",
+    "url": "https://x.com/ZKFriendly",
+    "priority": 59,
+    "profile_photo": {
+      "url": "/cms/speakers26/fg4lr7gwfai8uj3lyzffll0z.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "fpmv19d5pzr0e3jejmxshpdn",
+    "slug": "c26-oliver-schmitt",
+    "name": "Oliver Schmitt",
+    "position": "CEO",
+    "company_name": "VALUEX / VI3NNA Congress",
+    "url": "https://vi3nna.com/",
+    "priority": 60,
+    "profile_photo": {
+      "url": "/cms/speakers26/fpmv19d5pzr0e3jejmxshpdn.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "yhv8jq20atjx05w21tnbqwjc",
+    "slug": "c26-martin-kreitmair",
+    "name": "Martin Kreitmair",
+    "position": "CEO",
+    "company_name": "Tangany GmbH",
+    "url": "https://www.linkedin.com/in/martin-kreitmair/",
+    "priority": 61,
+    "profile_photo": {
+      "url": "/cms/speakers26/yhv8jq20atjx05w21tnbqwjc.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "uait9jihs1tb9pfuzqx2qncj",
+    "slug": "c26-raphael-neuberger",
+    "name": "Raphael Neuberger",
+    "position": "COO & CFO",
+    "company_name": "Cashlink",
+    "url": "https://www.linkedin.com/in/raphael-neuberger-21btc/",
+    "priority": 62,
+    "profile_photo": {
+      "url": "/cms/speakers26/uait9jihs1tb9pfuzqx2qncj.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "gctjz4kmuk11jv1zzqyo40yf",
+    "slug": "c26-peter-wiedmann",
+    "name": "Peter Wiedmann",
+    "position": "Agentic Commerce",
+    "company_name": "NemosGo",
+    "url": "https://www.linkedin.com/in/wiedmann-peter/",
+    "priority": 63,
+    "profile_photo": {
+      "url": "/cms/speakers26/gctjz4kmuk11jv1zzqyo40yf.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "bfhh2vllrhcb0cnm6l7fp8fm",
+    "slug": "c26-markus-kluge",
+    "name": "Markus Kluge",
+    "position": "CPO & Co-Founder",
+    "company_name": "tokenforge GmbH",
+    "url": "https://www.linkedin.com/in/markus-kluge-8785a98/",
+    "priority": 64,
+    "profile_photo": {
+      "url": "/cms/speakers26/bfhh2vllrhcb0cnm6l7fp8fm.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "p57fvj6n6820xhm7bkm79vdy",
+    "slug": "c26-jeremy-prasetyo",
+    "name": "Jeremy Prasetyo",
+    "position": "CEO & Co-Founder",
+    "company_name": "Lanesra AI",
+    "url": "https://www.linkedin.com/in/jeremyprasetyo/",
+    "priority": 65,
+    "profile_photo": {
+      "url": "/cms/speakers26/p57fvj6n6820xhm7bkm79vdy.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "emhlvjv2gwylizvvt5z5wwk5",
+    "slug": "c26-stephan-d-meyer",
+    "name": "Stephan D. Meyer",
+    "position": "Co-Founder",
+    "company_name": "Obligate & LEXR",
+    "url": null,
+    "priority": 66,
+    "profile_photo": {
+      "url": "/cms/speakers26/emhlvjv2gwylizvvt5z5wwk5.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "s89yl1my1rg03pk4b84qlczg",
+    "slug": "c26-silvan-jongerius",
+    "name": "Silvan Jongerius",
+    "position": "Managing Partner",
+    "company_name": "TechGDPR",
+    "url": null,
+    "priority": 67,
+    "profile_photo": {
+      "url": "/cms/speakers26/s89yl1my1rg03pk4b84qlczg.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "tsit4xz47nahs57y84smovc5",
+    "slug": "c26-giulia-scaffino",
+    "name": "Giulia Scaffino",
+    "position": "Blockchain Researcher",
+    "company_name": "TU Wien & Common Prefix",
+    "url": null,
+    "priority": 68,
+    "profile_photo": {
+      "url": "/cms/speakers26/tsit4xz47nahs57y84smovc5.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "cx5gj3sijzvy8uzejivind44",
+    "slug": "c26-gopi-kannappan",
+    "name": "Gopi Kannappan",
+    "position": "Builder",
+    "company_name": "Tirai",
+    "url": null,
+    "priority": 69,
+    "profile_photo": {
+      "url": "/cms/speakers26/cx5gj3sijzvy8uzejivind44.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "bf2xy1c7kchuedgkqq7j4aod",
+    "slug": "c26-nikita-eriashev",
+    "name": "Nikita Eriashev",
+    "position": "DACH Growth Lead",
+    "company_name": "Tangem",
+    "url": null,
+    "priority": 70,
+    "profile_photo": {
+      "url": "/cms/speakers26/bf2xy1c7kchuedgkqq7j4aod.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "rtt8765mop3imj10t2irl16f",
+    "slug": "c26-raido-saar",
+    "name": "Raido Saar",
+    "position": "CEO Founder",
+    "company_name": "ComplyOnce Ltd",
+    "url": "https://www.linkedin.com/in/raido-saar-43115b169/",
+    "priority": 71,
+    "profile_photo": {
+      "url": "/cms/speakers26/rtt8765mop3imj10t2irl16f.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "djat5n7avusjf22znxzif8x7",
+    "slug": "c26-claus-george",
+    "name": "Claus George",
+    "position": "Head of Digitalization and Innovation TxB",
+    "company_name": "DZ Bank AG",
+    "url": "https://www.linkedin.com/in/claus-george-9662bb257/",
+    "priority": 72,
+    "profile_photo": {
+      "url": "/cms/speakers26/djat5n7avusjf22znxzif8x7.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "aoxu4r2zcrxagi506woiocjy",
+    "slug": "c26-irfan-khan",
+    "name": "Irfan Khan",
+    "position": "Founder",
+    "company_name": "Hypermine",
+    "url": "https://www.linkedin.com/in/iakhan/",
+    "priority": 73,
+    "profile_photo": {
+      "url": "/cms/speakers26/aoxu4r2zcrxagi506woiocjy.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "lcmyxf25pp5rw2m0g42i41i4",
+    "slug": "c26-arslan-broemme",
+    "name": "Arslan Brömme",
+    "position": "Co-Founder",
+    "company_name": "Chain Horizon",
+    "url": "http://linkedin.com/in/arslan-br%C3%B6mme-6818a316",
+    "priority": 74,
+    "profile_photo": {
+      "url": "/cms/speakers26/lcmyxf25pp5rw2m0g42i41i4.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "lcmjpj1vkdxaj2f3chfd7wuw",
+    "slug": "c26-christian-smorra",
+    "name": "Christian Smorra",
+    "position": "CTO",
+    "company_name": "Zeit Finance",
+    "url": "https://x.com/bettercallsmo",
+    "priority": 74,
+    "profile_photo": {
+      "url": "/cms/speakers26/lcmjpj1vkdxaj2f3chfd7wuw.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "injt5hy1hc1qqwbf1kwgujr1",
+    "slug": "c26-dirk-roeder",
+    "name": "Dirk Röder",
+    "position": "Head of Web3 Infrastructure & Solutions",
+    "company_name": "Deutsche Telekom MMS",
+    "url": "https://www.linkedin.com/in/droeder72/",
+    "priority": 74,
+    "profile_photo": {
+      "url": "/cms/speakers26/injt5hy1hc1qqwbf1kwgujr1.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "omperkn1ys6fsgkfjvjpiuif",
+    "slug": "c26-daniel-kliche",
+    "name": "Dr. Daniel Kliche",
+    "position": "SVP Innovation Center",
+    "company_name": "IABG mbH",
+    "url": "https://www.linkedin.com/in/dr-daniel-kliche-2147a49/",
+    "priority": 74,
+    "profile_photo": {
+      "url": "/cms/speakers26/omperkn1ys6fsgkfjvjpiuif.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "oop1wvrwchlt9gxi12qz7cyb",
+    "slug": "c26-matej-falat",
+    "name": "Matej Falat",
+    "position": "Software Engineer",
+    "company_name": "API3",
+    "url": "https://github.com/matejfalat",
+    "priority": 74,
+    "profile_photo": {
+      "url": "/cms/speakers26/oop1wvrwchlt9gxi12qz7cyb.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "gc9ukfuoobu2x4wjl0k2pj7i",
+    "slug": "c26-rony-vogel",
+    "name": "Rony Vogel",
+    "position": "CEO",
+    "company_name": "Vogel Family Office ltd.",
+    "url": "http://www.linkedin.com/in/rony-vogel-895750178",
+    "priority": 74,
+    "profile_photo": {
+      "url": "/cms/speakers26/gc9ukfuoobu2x4wjl0k2pj7i.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "srifz4mm6wat1m0azs9yfzxs",
+    "slug": "c26-tarkan-yavas",
+    "name": "Tarkan Yavas",
+    "position": "CEO",
+    "company_name": "Chain Horizon",
+    "url": "http://linkedin.com/in/tarkanya",
+    "priority": 74,
+    "profile_photo": {
+      "url": "/cms/speakers26/srifz4mm6wat1m0azs9yfzxs.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "a0ws9hvcdffj14tus88yt11m",
+    "slug": "c26-ugur-schenk",
+    "name": "Ugur Schenk",
+    "position": "Strategy Lead",
+    "company_name": "API3",
+    "url": "https://www.linkedin.com/in/ugur-schenk-a80265118",
+    "priority": 75,
+    "profile_photo": {
+      "url": "/cms/speakers26/a0ws9hvcdffj14tus88yt11m.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "yyzwoqfsm6q6xfpat23qhks7",
+    "slug": "c26-annette-doms",
+    "name": "Dr. Annette Doms",
+    "position": "CEO",
+    "company_name": "ICAA Strategists",
+    "url": "https://www.linkedin.com/in/annettedoms",
+    "priority": 76,
+    "profile_photo": {
+      "url": "/cms/speakers26/yyzwoqfsm6q6xfpat23qhks7.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "orott77osq15t33wynv2hntm",
+    "slug": "c26-nils-von-schoenaich-carolath",
+    "name": "Nils von Schoenaich-Carolath",
+    "position": "Chief Growth Officer",
+    "company_name": "tradias GmbH",
+    "url": "https://www.linkedin.com/in/nils-schoenaich-carolath/",
+    "priority": 77,
+    "profile_photo": {
+      "url": "/cms/speakers26/orott77osq15t33wynv2hntm.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "ewijyas5w6hqb2zabgi36m5v",
+    "slug": "c26-philipp-sandor",
+    "name": "Philipp Sandor",
+    "position": "CEO",
+    "company_name": "Schmankerl Management Consultancy",
+    "url": "https://www.linkedin.com/in/philippsandor/",
+    "priority": 78,
+    "profile_photo": {
+      "url": "/cms/speakers26/ewijyas5w6hqb2zabgi36m5v.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "psm4z2zwyutpopmvpxd3g34f",
+    "slug": "c26-veronika-bauer",
+    "name": "Veronika Bauer",
+    "position": "Research Associate",
+    "company_name": "Chair of Network Architectures and Services, TUM",
+    "url": "https://net.in.tum.de/members/bauerve/",
+    "priority": 79,
+    "profile_photo": {
+      "url": "/cms/speakers26/psm4z2zwyutpopmvpxd3g34f.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "tgl8rzc31ajvcbt5g1y7iwxb",
+    "slug": "c26-simon-heinze",
+    "name": "Simon Heinze",
+    "position": "Solutions Architect",
+    "company_name": "Tangany GmbH",
+    "url": "https://www.linkedin.com/in/simonheinze/",
+    "priority": 80,
+    "profile_photo": {
+      "url": "/cms/speakers26/tgl8rzc31ajvcbt5g1y7iwxb.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "y1ferjw0yxvh3ily8b56drwp",
+    "slug": "c26-stefan-kunz",
+    "name": "Stefan Kunz",
+    "position": "Sales & Business Development Digital Securities Services",
+    "company_name": "Clearstream",
+    "url": "https://www.linkedin.com/in/stefan-kunz-ab038ab1/",
+    "priority": 81,
+    "profile_photo": {
+      "url": "/cms/speakers26/y1ferjw0yxvh3ily8b56drwp.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "lk3synvv8ourp6zigg9mkfz9",
+    "slug": "c26-jonas-juenger",
+    "name": "Jonas Jünger",
+    "position": "Head of Europe",
+    "company_name": "Cyclops",
+    "url": "https://x.com/Cyclops_inc",
+    "priority": 82,
+    "profile_photo": {
+      "url": "/cms/speakers26/lk3synvv8ourp6zigg9mkfz9.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "x0blcp7os2qdu9zvd9yxv4dd",
+    "slug": "c26-tobias-krug",
+    "name": "Tobias Krug",
+    "position": "Founder, SW Engineer",
+    "company_name": "CronAI UG, kontext.security",
+    "url": "https://www.linkedin.com/in/tobias-krug",
+    "priority": 83,
+    "profile_photo": {
+      "url": "/cms/speakers26/x0blcp7os2qdu9zvd9yxv4dd.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "wa2jt8dwyyssl213z32x14fe",
+    "slug": "c26-holger-koether",
+    "name": "Holger Köther",
+    "position": "Founder",
+    "company_name": "Blocksize One",
+    "url": "https://www.linkedin.com/in/koether",
+    "priority": 84,
+    "profile_photo": {
+      "url": "/cms/speakers26/wa2jt8dwyyssl213z32x14fe.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "ibrvce1povrjkrhopcmvnncx",
+    "slug": "c26-florian-moeslein",
+    "name": "Florian Möslein",
+    "position": "Professor of Innovation and Law",
+    "company_name": "University of Vienna",
+    "url": "https://www.linkedin.com/in/florian-möslein-795b662",
+    "priority": 85,
+    "profile_photo": {
+      "url": "/cms/speakers26/ibrvce1povrjkrhopcmvnncx.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "rj3s7mfa78jdac66fovedesb",
+    "slug": "c26-moritz-stumpf",
+    "name": "Moritz Stumpf",
+    "position": "Founder & MD",
+    "company_name": "tokenforge GmbH",
+    "url": "https://de.linkedin.com/in/moritz-stumpf",
+    "priority": 86,
+    "profile_photo": {
+      "url": "/cms/speakers26/rj3s7mfa78jdac66fovedesb.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "y9gcfl6i9aj58nmw3qh02yrb",
+    "slug": "c26-carlos-ficola",
+    "name": "Carlos Ficola",
+    "position": "Head of Growth",
+    "company_name": "NYALA Digital Assets AG",
+    "url": "https://www.linkedin.com/in/carlosficola/",
+    "priority": 87,
+    "profile_photo": {
+      "url": "/cms/speakers26/y9gcfl6i9aj58nmw3qh02yrb.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "yf4t6hqe1smz8otzeiqfriuk",
+    "slug": "c26-paul-poeltner",
+    "name": "Paul Pöltner",
+    "position": "Chairman",
+    "company_name": "Digital Assets Association Austria",
+    "url": "https://www.linkedin.com/in/poeltner/",
+    "priority": 88,
+    "profile_photo": {
+      "url": "/cms/speakers26/yf4t6hqe1smz8otzeiqfriuk.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "wjiuedhmw706s1ttre56zwer",
+    "slug": "c26-billy-rennekamp",
+    "name": "Billy Rennekamp",
+    "position": "CTO",
+    "company_name": "0xcounting",
+    "url": "https://x.com/billyrennekamp",
+    "priority": 89,
+    "profile_photo": {
+      "url": "/cms/speakers26/wjiuedhmw706s1ttre56zwer.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "ef95lz2m7aw5jrujmsist9wp",
+    "slug": "c26-sebastian-banescu",
+    "name": "Dr. Sebastian Banescu",
+    "position": "Founder & CEO",
+    "company_name": "Adevar Labs",
+    "url": "https://www.linkedin.com/in/sebastianbanescu",
+    "priority": 90,
+    "profile_photo": {
+      "url": "/cms/speakers26/ef95lz2m7aw5jrujmsist9wp.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "gliyzdyjlnzhg4hmzdj5ev09",
+    "slug": "c26-max-muth",
+    "name": "Max Muth",
+    "position": "Journalist",
+    "company_name": "Süddeutsche Zeitung",
+    "url": "https://www.linkedin.com/in/max-muth-069b9613a/",
+    "priority": 91,
+    "profile_photo": {
+      "url": "/cms/speakers26/gliyzdyjlnzhg4hmzdj5ev09.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "axt0qxh829rnn2i23ti6lrv1",
+    "slug": "c26-thomas-niedermayer",
+    "name": "Thomas Niedermayer",
+    "position": "Head of Data Engineering",
+    "company_name": "Iknaio Cryptoasset Analytics",
+    "url": "https://www.linkedin.com/in/thomas-niedermayer",
+    "priority": 92,
+    "profile_photo": {
+      "url": "/cms/speakers26/axt0qxh829rnn2i23ti6lrv1.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "mc2wn1pemrhnmarhe8cbbycl",
+    "slug": "c26-florian-wimmer",
+    "name": "Florian Wimmer",
+    "position": "Co-Founder & CEO",
+    "company_name": "Blockpit AG",
+    "url": "https://at.linkedin.com/in/florian-wimmer",
+    "priority": 93,
+    "profile_photo": {
+      "url": "/cms/speakers26/mc2wn1pemrhnmarhe8cbbycl.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "f2flmdl4c627pgvx24m91150",
+    "slug": "c26-juergen-kleeberger",
+    "name": "Jürgen Kleeberger",
+    "position": "CPO",
+    "company_name": "Reef Innovation GmbH",
+    "url": "https://www.linkedin.com/in/jürgen-kleeberger-39449511",
+    "priority": 94,
+    "profile_photo": {
+      "url": "/cms/speakers26/f2flmdl4c627pgvx24m91150.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "xu3l95ry0npc6ji5fqje6l8k",
+    "slug": "c26-radoslav-albrecht",
+    "name": "Radoslav Albrecht",
+    "position": "Founder & CEO",
+    "company_name": "Bitbond",
+    "url": "https://www.linkedin.com/in/radoslavalbrecht/",
+    "priority": 95,
+    "profile_photo": {
+      "url": "/cms/speakers26/xu3l95ry0npc6ji5fqje6l8k.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "vxcol96emk9kxn94s7djmnsj",
+    "slug": "c26-dolf-diederichsen",
+    "name": "Dolf Diederichsen",
+    "position": "Co-founder and CEO",
+    "company_name": "Hyphe Markets GmbH",
+    "url": "https://www.linkedin.com/in/dolf-diederichsen",
+    "priority": 96,
+    "profile_photo": {
+      "url": "/cms/speakers26/vxcol96emk9kxn94s7djmnsj.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "y1h5bk4o55wujh6p8tquvvbv",
+    "slug": "c26-vadim-fadeev",
+    "name": "Vadim Fadeev",
+    "position": "Blockchain Tech Lead",
+    "company_name": "1inch",
+    "url": "https://www.linkedin.com/in/vadim-fadeev/",
+    "priority": 97,
+    "profile_photo": {
+      "url": "/cms/speakers26/y1h5bk4o55wujh6p8tquvvbv.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "bcbh8fur1yk504pbi37zkipe",
+    "slug": "c26-sarah-gottwald",
+    "name": "Sarah Gottwald",
+    "position": "CSO",
+    "company_name": "deAI Labs GmbH",
+    "url": "https://www.linkedin.com/in/sarahgottwald/",
+    "priority": 98,
+    "profile_photo": {
+      "url": "/cms/speakers26/bcbh8fur1yk504pbi37zkipe.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "yztwscaz6z8stmhhjcp2clk8",
+    "slug": "c26-jonas-gantenbein",
+    "name": "Jonas Gantenbein",
+    "position": "Head of Product Innovation & Business Solutions",
+    "company_name": "Celsion Bank AG",
+    "url": "https://www.linkedin.com/in/jonasgantenbein/",
+    "priority": 99,
+    "profile_photo": {
+      "url": "/cms/speakers26/yztwscaz6z8stmhhjcp2clk8.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "fxnzvfq4fai0yarkakdv3ry4",
+    "slug": "c26-phil-isenmann",
+    "name": "Phil Isenmann",
+    "position": "Chief of Staff",
+    "company_name": "Masumi",
+    "url": "https://www.linkedin.com/in/phil-isenmann-56101626b",
+    "priority": 100,
+    "profile_photo": {
+      "url": "/cms/speakers26/fxnzvfq4fai0yarkakdv3ry4.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "tdlk8ad8o88apkxoc5rqacsz",
+    "slug": "c26-christian-bock",
+    "name": "Christian Bock",
+    "position": "Sales Director",
+    "company_name": "Talos",
+    "url": "https://www.linkedin.com/in/christian-bock-a3659b8/",
+    "priority": 101,
+    "profile_photo": {
+      "url": "/cms/speakers26/tdlk8ad8o88apkxoc5rqacsz.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "vypzuuofrp5gm31z66d42voc",
+    "slug": "c26-marcel-uhlmann",
+    "name": "Marcel Uhlmann",
+    "position": "Managing Director",
+    "company_name": "Tradevest Digital Assets GmbH",
+    "url": "https://www.linkedin.com/in/marceluhlmann/",
+    "priority": 102,
+    "profile_photo": {
+      "url": "/cms/speakers26/vypzuuofrp5gm31z66d42voc.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "gc8jscqay65g4h0bnffkupe4",
+    "slug": "c26-sergey-shemyakov",
+    "name": "Sergey Shemyakov",
+    "position": "ZK Researcher",
+    "company_name": "L2BEAT",
+    "url": "https://www.linkedin.com/in/sergey-shemyakov/",
+    "priority": 103,
+    "profile_photo": {
+      "url": "/cms/speakers26/gc8jscqay65g4h0bnffkupe4.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "wc6fza2p1tjqkj1fw2mf891g",
+    "slug": "c26-marcel-kaiser",
+    "name": "Marcel Kaiser",
+    "position": "Senior Consultant",
+    "company_name": "FinPlanet",
+    "url": "https://www.linkedin.com/in/marcel-kaiser1",
+    "priority": 104,
+    "profile_photo": {
+      "url": "/cms/speakers26/wc6fza2p1tjqkj1fw2mf891g.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "m9h9wkyugwos6bmuiw3f5l0a",
+    "slug": "c26-david-an",
+    "name": "Dr. David An",
+    "position": "Partner & Co-Founder",
+    "company_name": "Dracoon Ventures",
+    "url": "https://www.linkedin.com/in/davidan/",
+    "priority": 105,
+    "profile_photo": {
+      "url": "/cms/speakers26/m9h9wkyugwos6bmuiw3f5l0a.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "uhnhncnxmr3h1wynjezylkvr",
+    "slug": "c26-anies-khan",
+    "name": "Anies Khan",
+    "position": "Investment Associate",
+    "company_name": "Greenfield Capital",
+    "url": "https://www.linkedin.com/in/anies-khan/",
+    "priority": 106,
+    "profile_photo": {
+      "url": "/cms/speakers26/uhnhncnxmr3h1wynjezylkvr.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "rnwouxpha7r6k6uclfzhld10",
+    "slug": "c26-marco-gortan",
+    "name": "Marco Gortan",
+    "position": "PhD Student",
+    "company_name": "University of Basel / Swiss Finance Institute",
+    "url": "https://www.linkedin.com/in/marco-gortan/",
+    "priority": 107,
+    "profile_photo": {
+      "url": "/cms/speakers26/rnwouxpha7r6k6uclfzhld10.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "ihlzak2ffghrrlpgdwwppil2",
+    "slug": "c26-birgit-hass",
+    "name": "Birgit Hass",
+    "position": "Founder",
+    "company_name": "The Finfluencer Circle",
+    "url": "https://www.linkedin.com/in/birgit-hass/",
+    "priority": 108,
+    "profile_photo": {
+      "url": "/cms/speakers26/ihlzak2ffghrrlpgdwwppil2.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "exhl21sq6e7qc5m7z4eg0i3j",
+    "slug": "c26-lukas-beckenbauer",
+    "name": "Lukas Beckenbauer",
+    "position": "CEO",
+    "company_name": "deAI Labs",
+    "url": "https://www.linkedin.com/in/lukas-beckenbauer/",
+    "priority": 109,
+    "profile_photo": {
+      "url": "/cms/speakers26/exhl21sq6e7qc5m7z4eg0i3j.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "x6jkh0p2lyh8pa50a3pw42a9",
+    "slug": "c26-afra-stoehr",
+    "name": "Afra Stöhr",
+    "position": "Founder",
+    "company_name": "0xcounting",
+    "url": "https://www.linkedin.com/in/afra-st%C3%B6hr-bb850110a/",
+    "priority": 110,
+    "profile_photo": {
+      "url": "/cms/speakers26/x6jkh0p2lyh8pa50a3pw42a9.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "n5qedsd91lwbfvmwyys8rc90",
+    "slug": "c26-andi-schmitt",
+    "name": "Andi Schmitt",
+    "position": "Crypto-YouTuber",
+    "company_name": "LIGHT UP",
+    "url": "https://www.youtube.com/c/lightupkryptos",
+    "priority": 111,
+    "profile_photo": {
+      "url": "/cms/speakers26/n5qedsd91lwbfvmwyys8rc90.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "r48t9q3shwcf99bpf7zn5o9n",
+    "slug": "c26-aleksandra-matuszewska",
+    "name": "Aleksandra Matuszewska",
+    "position": "Solution Consultant",
+    "company_name": "DLT Talents Alumni",
+    "url": "https://www.linkedin.com/in/aleksandra-matuszewska-274014143",
+    "priority": 112,
+    "profile_photo": {
+      "url": "/cms/speakers26/r48t9q3shwcf99bpf7zn5o9n.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "kliirl3ae14i6rbn4obee9f7",
+    "slug": "c26-per-moller",
+    "name": "Per Möller",
+    "position": "Business Development Lead (DACH)",
+    "company_name": "SwissBorg",
+    "url": "https://www.linkedin.com/in/per-moeller/",
+    "priority": 113,
+    "profile_photo": {
+      "url": "/cms/speakers26/kliirl3ae14i6rbn4obee9f7.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "tr83ycq06y69mpgwyafwxzb5",
+    "slug": "c26-sebastian-seitz",
+    "name": "Sebastian Seitz",
+    "position": "CEO",
+    "company_name": "True Wine - Tokenized Wine",
+    "url": "https://www.linkedin.com/in/sebastian-seitz-bc/",
+    "priority": 114,
+    "profile_photo": {
+      "url": "/cms/speakers26/tr83ycq06y69mpgwyafwxzb5.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "qbvr6s4qwvio0wz7vyn8sfu6",
+    "slug": "c26-marie-christin-rinke",
+    "name": "Marie Christin Rinke",
+    "position": "Partner, Tax Advisor",
+    "company_name": "Möhrle Happ Luther",
+    "url": "https://www.linkedin.com/in/marie-christin-rinke-a1388b237/",
+    "priority": 115,
+    "profile_photo": {
+      "url": "/cms/speakers26/qbvr6s4qwvio0wz7vyn8sfu6.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "fep28qlzktirctgkb7du3i6f",
+    "slug": "c26-yannik-heinze",
+    "name": "Yannik Heinze",
+    "position": "CEO",
+    "company_name": "Softstack",
+    "url": "https://www.linkedin.com/in/yannik-heinze",
+    "priority": 116,
+    "profile_photo": {
+      "url": "/cms/speakers26/fep28qlzktirctgkb7du3i6f.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "hqfrmj1dwflpuhypist2f5w7",
+    "slug": "c26-robin-hellmann",
+    "name": "Robin Hellmann",
+    "position": "Head of BD",
+    "company_name": "Reef Data eG",
+    "url": "https://www.linkedin.com/in/robin-hellmann-2927b529b/",
+    "priority": 117,
+    "profile_photo": {
+      "url": "/cms/speakers26/hqfrmj1dwflpuhypist2f5w7.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "qhq91rheeoso8vp05uwjz233",
+    "slug": "c26-julian-ullrich",
+    "name": "Julian Ullrich",
+    "position": "Co-Founder",
+    "company_name": "stabble / Markowitz Finance",
+    "url": "https://www.linkedin.com/in/julian-ullrich-/",
+    "priority": 118,
+    "profile_photo": {
+      "url": "/cms/speakers26/qhq91rheeoso8vp05uwjz233.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "toxyrmy1ltwrlgjz29eh83bk",
+    "slug": "c26-jessica-wright",
+    "name": "Jessica Wright",
+    "position": "Growth and Account Management",
+    "company_name": "Stealth Mode",
+    "url": "https://x.com/yesjess",
+    "priority": 119,
+    "profile_photo": {
+      "url": "/cms/speakers26/toxyrmy1ltwrlgjz29eh83bk.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "w9evq21pfa2ec7y19qpqmni5",
+    "slug": "c26-jessica-kreysar",
+    "name": "Jessica Kreysar",
+    "position": "Founder, Financial Educator",
+    "company_name": "Turn the Curve",
+    "url": "https://www.linkedin.com/in/jessica-kreysar-73806338/",
+    "priority": 120,
+    "profile_photo": {
+      "url": "/cms/speakers26/w9evq21pfa2ec7y19qpqmni5.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "nunqt71novwoc2r16rf3lci4",
+    "slug": "c26-tobias-rethmeyer",
+    "name": "Tobias Rethmeyer",
+    "position": "Director",
+    "company_name": "SC Steelcoin GmbH",
+    "url": "https://www.linkedin.com/in/tobias-rethmeyer/",
+    "priority": 121,
+    "profile_photo": {
+      "url": "/cms/speakers26/nunqt71novwoc2r16rf3lci4.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "tohs2qy1tw5jzuk56m57w37x",
+    "slug": "c26-mahsa-doorfard",
+    "name": "Mahsa Doorfard",
+    "position": "Sales & Marketing Manager",
+    "company_name": "coinIX Capital",
+    "url": "https://www.linkedin.com/in/doorfard",
+    "priority": 122,
+    "profile_photo": {
+      "url": "/cms/speakers26/tohs2qy1tw5jzuk56m57w37x.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "tqf0yey5fi7pe7nmp5jemwew",
+    "slug": "c26-axel-maisonneuve",
+    "name": "Axel Maisonneuve",
+    "position": "Head of DevRel",
+    "company_name": "BSV Association",
+    "url": "https://www.linkedin.com/in/axel-maisonneuve-997493330/",
+    "priority": 123,
+    "profile_photo": {
+      "url": "/cms/speakers26/tqf0yey5fi7pe7nmp5jemwew.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "jzggmglsgghtv64fx97h8zsj",
+    "slug": "c26-slobodan-sudaric-hefner",
+    "name": "Dr. Slobodan Sudaric-Hefner",
+    "position": "Chief Economist",
+    "company_name": "Optimum",
+    "url": "https://www.linkedin.com/in/sudarics/",
+    "priority": 124,
+    "profile_photo": {
+      "url": "/cms/speakers26/jzggmglsgghtv64fx97h8zsj.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "g82w60vcqe4i2rkqv34jfh2k",
+    "slug": "c26-joachim-schwerin",
+    "name": "Joachim Schwerin",
+    "position": "PhD Economist",
+    "company_name": "Preußen",
+    "url": "https://bundesblock.de/en/experts/",
+    "priority": 125,
+    "profile_photo": {
+      "url": "/cms/speakers26/g82w60vcqe4i2rkqv34jfh2k.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "udgsorkqsqmcq9x3hyowlzt9",
+    "slug": "c26-michael-jager",
+    "name": "Michael Jäger",
+    "position": "Vizepräsident",
+    "company_name": "Bund der Steuerzahler in Bayern",
+    "url": "https://www.steuerzahler.de",
+    "priority": 126,
+    "profile_photo": {
+      "url": "/cms/speakers26/udgsorkqsqmcq9x3hyowlzt9.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "i86k80umuj87xd1xh4u6ggyn",
+    "slug": "c26-matthias-steger",
+    "name": "Matthias Steger",
+    "position": "Steuerberater, Vizepräsident StB Verband Berlin-Brandenburg",
+    "company_name": "Bitcoin Steuerberater",
+    "url": "https://www.linkedin.com/in/matthias-steger-a55165153/",
+    "priority": 127,
+    "profile_photo": {
+      "url": "/cms/speakers26/i86k80umuj87xd1xh4u6ggyn.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "tjrozs3s9hacc8hpbj1a2ac5",
+    "slug": "c26-hannes-claut",
+    "name": "Hannes Claut",
+    "position": "Manager",
+    "company_name": "PwC GmbH",
+    "url": "https://www.linkedin.com/in/hannesclaut/",
+    "priority": 128,
+    "profile_photo": {
+      "url": "/cms/speakers26/tjrozs3s9hacc8hpbj1a2ac5.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "x2om2dqdu7z9xv03f261okya",
+    "slug": "c26-gopi-mehta",
+    "name": "Gopi Mehta",
+    "position": "R&D Engineer, MIM BCS | Advisory Board",
+    "company_name": "TUM Blockchain Club",
+    "url": "https://www.linkedin.com/in/gopimehta",
+    "priority": 129,
+    "profile_photo": {
+      "url": "/cms/speakers26/x2om2dqdu7z9xv03f261okya.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "slbnijr6jnah615usdn5k75a",
+    "slug": "c26-raj-patil",
+    "name": "Raj Patil",
+    "position": "Solutions Architect",
+    "company_name": "Hypermine Labs",
+    "url": "https://www.linkedin.com/in/identitykid",
+    "priority": 130,
+    "profile_photo": {
+      "url": "/cms/speakers26/slbnijr6jnah615usdn5k75a.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "oh4vrkir3x0770r62noe7nca",
+    "slug": "c26-christian-million",
+    "name": "Christian Million",
+    "position": "Managing Partner",
+    "company_name": "Convista Consulting AG",
+    "url": "https://www.linkedin.com/in/christian-million-8053351/",
+    "priority": 131,
+    "profile_photo": {
+      "url": "/cms/speakers26/oh4vrkir3x0770r62noe7nca.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "htys7peonsvwdlbc1000x5v6",
+    "slug": "c26-jacek-trzmiel",
+    "name": "Jacek Trzmiel",
+    "position": "Associate Director of Sales, DACH",
+    "company_name": "Crystal Intelligence",
+    "url": "https://www.linkedin.com/in/jacek-trzmiel-99b77a47/",
+    "priority": 133,
+    "profile_photo": {
+      "url": "/cms/speakers26/htys7peonsvwdlbc1000x5v6.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "i14b909adph5ifbd3c0493jr",
+    "slug": "c26-jan-gero-hannemann",
+    "name": "Jan-Gero Alexander Hannemann",
+    "position": "PhD Researcher (AI, Blockchain & IP)",
+    "company_name": "University of Cambridge",
+    "url": "https://www.linkedin.com/in/j-g-a-hannemann/",
+    "priority": 134,
+    "profile_photo": {
+      "url": "/cms/speakers26/i14b909adph5ifbd3c0493jr.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "djkeo30qa6ujc0cko1ef6gnl",
+    "slug": "c26-jork-leonhardt",
+    "name": "Jork Leonhardt",
+    "position": "Co-Founder & Co-CEO",
+    "company_name": "corpus.core GmbH",
+    "url": "https://www.linkedin.com/in/jorkleonhardt",
+    "priority": 135,
+    "profile_photo": {
+      "url": "/cms/speakers26/djkeo30qa6ujc0cko1ef6gnl.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "mu76dft5vfrfwxiyg3n6g5v9",
+    "slug": "c26-jonas-gebele",
+    "name": "Jonas Gebele",
+    "position": "Research Associate",
+    "company_name": "Technical University of Munich",
+    "url": "https://x.com/j9ebele",
+    "priority": 136,
+    "profile_photo": {
+      "url": "/cms/speakers26/mu76dft5vfrfwxiyg3n6g5v9.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "fzmhsuhquexauy576ewvs5g3",
+    "slug": "c26-pavel-hubacek",
+    "name": "Pavel Hubáček",
+    "position": "cryptographer",
+    "company_name": "Czech Academy of Sciences and Charles University",
+    "url": "https://pavelhubacek.com",
+    "priority": 137,
+    "profile_photo": {
+      "url": "/cms/speakers26/fzmhsuhquexauy576ewvs5g3.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "ai055mcf9oe6mwel30lxsz2q",
+    "slug": "c26-marek-sefranek",
+    "name": "Marek Sefranek",
+    "position": "PhD Researcher (ZK proofs, SNARKs)",
+    "company_name": "TU Wien",
+    "url": "https://secpriv.wien/team/310340-marek-sefranek/",
+    "priority": 138,
+    "profile_photo": {
+      "url": "/cms/speakers26/ai055mcf9oe6mwel30lxsz2q.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "t1xqkboec85p5t9ntei3b1xi",
+    "slug": "c26-william-wang",
+    "name": "William Wang",
+    "position": "PhD Student",
+    "company_name": "New York University",
+    "url": "https://x.com/kleptographic",
+    "priority": 139,
+    "profile_photo": {
+      "url": "/cms/speakers26/t1xqkboec85p5t9ntei3b1xi.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "vc6k5rf3e3kdsmkng4f91l30",
+    "slug": "c26-sebastian-fritsch",
+    "name": "Sebastian Fritsch",
+    "position": "Security Researcher",
+    "company_name": "Neodyme",
+    "url": "https://x.com/siintemal",
+    "priority": 140,
+    "profile_photo": {
+      "url": "/cms/speakers26/vc6k5rf3e3kdsmkng4f91l30.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "xef6nkx6o4rb940ddb2zob85",
+    "slug": "c26-arman-kolozyan",
+    "name": "Arman Kolozyan",
+    "position": "Predoctoral Researcher",
+    "company_name": "CISPA",
+    "url": "https://armankolozyan.com",
+    "priority": 141,
+    "profile_photo": {
+      "url": "/cms/speakers26/xef6nkx6o4rb940ddb2zob85.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "i0o7p1ebeohybfqunrxwijr0",
+    "slug": "c26-francois-xavier-wicht",
+    "name": "François-Xavier Wicht",
+    "position": "Researcher",
+    "company_name": "University of Bern",
+    "url": "https://wichtfx.github.io",
+    "priority": 142,
+    "profile_photo": {
+      "url": "/cms/speakers26/i0o7p1ebeohybfqunrxwijr0.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "odo83g0ehxftgsc4gyvkmwgy",
+    "slug": "c26-andrew-zitek-estrada",
+    "name": "Andrew Zitek-Estrada",
+    "position": "Research Engineer",
+    "company_name": "EPFL",
+    "url": "https://andrewzitek.xyz",
+    "priority": 143,
+    "profile_photo": {
+      "url": "/cms/speakers26/odo83g0ehxftgsc4gyvkmwgy.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "ju7ki4b53h81n9skx92m1etq",
+    "slug": "c26-sebastian-becker",
+    "name": "Sebastian Becker",
+    "position": "Managing Director",
+    "company_name": "Bundesblock",
+    "url": "https://www.linkedin.com/in/sebastianbecker2/",
+    "priority": 145,
+    "profile_photo": {
+      "url": "/cms/speakers26/ju7ki4b53h81n9skx92m1etq.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "zmygblv8uz1s8zowgkxgefru",
+    "slug": "c26-daniela-boback",
+    "name": "Daniela Boback",
+    "position": "Head of Ecosystem & Strategic Partnerships",
+    "company_name": "Bundesblock",
+    "url": "https://www.linkedin.com/in/daniela-boback-82681a80/",
+    "priority": 146,
+    "profile_photo": {
+      "url": "/cms/speakers26/zmygblv8uz1s8zowgkxgefru.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "kk7zdprcisgq7rodzh2snuxh",
+    "slug": "c26-felix-rihacek",
+    "name": "Felix Rihacek",
+    "position": "President & Head of Industry",
+    "company_name": "TUM Blockchain Club",
+    "url": "https://www.linkedin.com/in/felix-rihacek/",
+    "priority": 147,
+    "profile_photo": {
+      "url": "/cms/speakers26/kk7zdprcisgq7rodzh2snuxh.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "w9920ddwxy1aa8kuduz6lmhd",
+    "slug": "c26-amelie-leininger",
+    "name": "Amelie Leininger",
+    "position": "Head of Marketing",
+    "company_name": "TUM Blockchain Club",
+    "url": null,
+    "priority": 148,
+    "profile_photo": {
+      "url": "/cms/speakers26/w9920ddwxy1aa8kuduz6lmhd.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "rpinnistvxsy6cc7hk9w1vj5",
+    "slug": "c26-ivan-von-greiff",
+    "name": "Ivan von Greiff",
+    "position": "Portfolio Manager",
+    "company_name": "TUM CryptoFund",
+    "url": "https://www.linkedin.com/in/ivan-von-greiff/",
+    "priority": 148,
+    "profile_photo": {
+      "url": "/cms/speakers26/rpinnistvxsy6cc7hk9w1vj5.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "w7r8zrmu8ieny3o9rg8bh2uh",
+    "slug": "c26-sveinn-valfells",
+    "name": "Sveinn Valfells",
+    "position": "Co-founder and chair",
+    "company_name": "Monerium",
+    "url": "https://www.linkedin.com/in/sveinn-valfells/",
+    "priority": 149,
+    "profile_photo": {
+      "url": "/cms/speakers26/w7r8zrmu8ieny3o9rg8bh2uh.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "d66npob90rthz9va12eksnhx",
+    "slug": "c26-anja-raden",
+    "name": "Dr. Anja Raden",
+    "position": "Board Member Bundesblock",
+    "company_name": "Blockchain Bundesverband",
+    "url": "https://www.linkedin.com/in/anjaraden/",
+    "priority": 150,
+    "profile_photo": {
+      "url": "/cms/speakers26/d66npob90rthz9va12eksnhx.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "rcx7u6bdrxlco8do7hd6s7er",
+    "slug": "c26-carsten-fritz",
+    "name": "Carsten Fritz",
+    "position": "Founder",
+    "company_name": "Carsten Fritz Advisory",
+    "url": "https://www.linkedin.com/in/fritz-carsten/",
+    "priority": 151,
+    "profile_photo": {
+      "url": "/cms/speakers26/rcx7u6bdrxlco8do7hd6s7er.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "pcx3bupnwvsp4xculzrhjvdl",
+    "slug": "c26-bora-oben",
+    "name": "Bora Oben",
+    "position": "Developer Advocate",
+    "company_name": "Cardano Foundation",
+    "url": "https://x.com/boraonchain",
+    "priority": 152,
+    "profile_photo": {
+      "url": "/cms/speakers26/pcx3bupnwvsp4xculzrhjvdl.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "dxcxi1ml83rfpyqlo6e8gwtn",
+    "slug": "c26-philipp-saxer",
+    "name": "Philipp Saxer",
+    "position": "Head of Banking Europe",
+    "company_name": "Schwarz Digits",
+    "url": "https://www.linkedin.com/in/philipp-saxer/",
+    "priority": 153,
+    "profile_photo": {
+      "url": "/cms/speakers26/dxcxi1ml83rfpyqlo6e8gwtn.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "gf22afwakbu2319r0jnr5ixu",
+    "slug": "c26-dominic-briggs",
+    "name": "Dominic Briggs",
+    "position": "Co-Founder & General Partner",
+    "company_name": "Blockwall",
+    "url": "https://www.linkedin.com/in/dobriggs/",
+    "priority": 154,
+    "profile_photo": {
+      "url": "/cms/speakers26/gf22afwakbu2319r0jnr5ixu.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "lgnpripi60iqp3xmym1jcwwf",
+    "slug": "c26-vladislav-kudrin",
+    "name": "Vladislav Kudrin",
+    "position": "Web3 Solutions Architect",
+    "company_name": "Cardano Foundation",
+    "url": "https://www.linkedin.com/in/vladislav-kudrin-68bbb5165",
+    "priority": 155,
+    "profile_photo": {
+      "url": "/cms/speakers26/lgnpripi60iqp3xmym1jcwwf.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "nu6m27ixasjbftp6mt2pejzj",
+    "slug": "c26-jochen-kassberger",
+    "name": "Jochen Kaßberger",
+    "position": "CEO",
+    "company_name": "51nodes GmbH",
+    "url": "https://www.linkedin.com/in/jochen-ka%C3%9Fberger-b8219a13/",
+    "priority": 156,
+    "profile_photo": {
+      "url": "/cms/speakers26/nu6m27ixasjbftp6mt2pejzj.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "xzditvgahzzuezneazyq8rte",
+    "slug": "c26-anna-marasina",
+    "name": "Anna Marasina",
+    "position": "AI Developer & Computer Science Student",
+    "company_name": "TUM Blockchain Club | Technical University of Munich",
+    "url": "https://www.linkedin.com/in/annasdomain/",
+    "priority": 157,
+    "profile_photo": {
+      "url": "/cms/speakers26/xzditvgahzzuezneazyq8rte.jpg",
+      "ext": ".jpg"
+    }
+  },
+  {
+    "documentId": "jgx4ey72tpdqq2yxv4djfdwa",
+    "slug": null,
+    "name": "Tim Armbruster ",
+    "position": "Group Treasurer & Head of Financial Markets ",
+    "company_name": "KfW ",
+    "url": null,
+    "priority": null,
+    "profile_photo": {
+      "url": "/cms/speakers26/jgx4ey72tpdqq2yxv4djfdwa.jpeg",
+      "ext": ".jpeg"
+    }
+  }
+]
