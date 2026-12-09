@@ -31,13 +31,12 @@ Up next → Intro → On stage → Slides 1…n → next session
   and big panels shrink step by step (never below 60 percent) so all of it
   fits.
   It is also the fallback while a talk has no slides.
-- **Slides**, one page per press: the files uploaded on the session in
-  Strapi (Agenda 26, field `slides`; PDFs and images, in their order), or a
-  PDF uploaded in the room's studio on that computer, which takes
-  precedence. On Nakamoto (`FRAMED_DECK`, on its LED wall) they sit as a card on the right
+- **Slides**, one page per press: a PDF uploaded in the room's studio on that
+  computer. On Nakamoto (`FRAMED_DECK`, on its LED wall) they sit as a card on the right
   over the screen's background, centred in the right part of the screen, with
   the stage name and clock always centred above it and the session's title
   and speakers at the top left, under the conference mark; Turing and Hopper show them full screen on black.
+  Talks without a local deck keep the photo slide ("On stage") as fallback.
 - **Breaks** in the programme are their own cue; **P** puts up a short-pause
   screen at any time, **B** blacks out.
 
@@ -74,12 +73,9 @@ cue (the studio's preview link uses it).
 
 ## Data
 
-Sessions, speakers, photos and roles come from Strapi (`getAgendaEntries`,
-`getSpeakers`); the screen refreshes every minute and keeps its cue, so an
-edit in Strapi shows without the screen jumping.
-
-Slides from Strapi load straight from the Strapi server, not through Vercel;
-pdf.js reads each PDF's page count when the day is chosen.
+Sessions, speakers, photos, roles, and sponsors come from the committed CMS
+snapshot (`content/cms/*.json`, loaded through `getAgendaEntries`,
+`getSpeakers`, and `getSponsors`; see `docs/cms-snapshot.md`).
 
 Studio PDFs live in the browser's IndexedDB on the stage computer
 (`decks.ts`), rendered with pdf.js (`DeckPage.tsx`, worker in
@@ -117,7 +113,7 @@ after the "C26 Opening" deck in Figma: title, our story (timeline, then
 2023 to 2026 one by one), why we do this, what we want to achieve, agenda,
 stages with the floor plans, the agenda QR code, the sponsors and organized
 by. They follow "On stage" one press each and keep the screen's background.
-The sponsors come live from Strapi, grouped by tier. Figma's first slide
+The sponsors come from the committed CMS snapshot, grouped by tier. Figma's first slide
 (the hosts) is what "On stage" already shows. A PDF uploaded for the session
 replaces them, as for any other session. Pictures are in
 `public/stage/opening/`. The look is deliberately plain: solid type, thin
@@ -154,8 +150,8 @@ and beside the slides on Nakamoto, so a session keeps the same size
 from one cue to the next.
 
 Someone joining by video is named, comma-separated, under `remote` in the
-session's `speakerNames` in Strapi; the screen then adds a small
-"(remote)" beside their name.
+session's `speakerNames` field in `content/cms/agenda26.json`; the screen then
+adds a small "(remote)" beside their name.
 
 Scene changes: the old scene fades out in 0.35 s before the new one rises
 in, keeping its own size while it fades (the shrink-to-fit is set on each
@@ -172,9 +168,9 @@ days in that format too.
 
 ## Sponsors thank-you
 
-Every lunch break shows all sponsors from Strapi with "Thank you to our
-sponsors" and what comes after the break. Each day ends on its own cue
-after the last session: "That's a wrap for today" with all sponsors.
+Every lunch break shows all sponsors from the committed CMS snapshot with
+"Thank you to our sponsors" and what comes after the break. Each day ends on
+its own cue after the last session: "That's a wrap for today" with all sponsors.
 
 The wall (`SponsorWall` in `OpeningDeck.tsx`) shows every sponsor together
 as tiles, one row per level of importance and the tiles larger the higher
@@ -197,7 +193,7 @@ Only claims with a source are on the opening slides (kept to one idea each, no f
   constants/mediaPortal.ts).
 - 2026: dates and venue from the site; sessions (by distinct title),
   speakers (distinct people on stage, moderators included) and sponsors
-  counted live from Strapi.
+  counted from the committed CMS snapshot.
 - Why we do this: the site's own words (media portal, manifesto).
 - Goals: as the organisers wrote them in the "C26 Opening" Figma deck.
 - Agenda: the Hackathon's 32 hours from the media portal, its Friday 09:00

@@ -9,22 +9,22 @@ stage grid on the day pages still shows it.
 
 ## Abstracts
 
-The abstract is the `description` field of the session in Strapi
-(`agenda-26s`). It renders as plain text under the title, keeping any line
-breaks typed in the admin, and serves as the dialog's accessible description.
-An empty or whitespace-only field renders nothing, which is the case for every
-panel. The fallback list in `constants/` carries no abstracts, so they only
-appear while the agenda is read from Strapi.
+The abstract is the `description` field of each session in the committed CMS
+snapshot (`content/cms/agenda26.json`). It renders as plain text under the
+title, keeping any line breaks, and serves as the dialog's accessible
+description. An empty or whitespace-only field renders nothing, which is the
+case for every panel.
 
 ## Links
 
-- Each talk in `constants/digitalAssetsDayAgenda.ts` has a hand-assigned `id`.
-  Its permanent link is `/agenda/<id>`, so keep the id when re-importing the
-  exports, even if the title, time or stage changed. The module throws at
-  build time if two talks share an id.
+- Each talk in `content/cms/agenda26.json` has a permanent `sessionId` (falling
+  back to `documentId`). Its permanent link is `/agenda/<id>`. `conference26.ts`
+  throws at build time if two talks share an id.
 - `app/agenda/[sessionId]/page.tsx` renders the agenda with that session's
   dialog open, with the session's own title and description in its metadata.
-  All pages are generated at build time; unknown ids are a 404.
+  All non-hackathon session pages are generated at build time via
+  `generateStaticParams`; hackathon session links redirect to the Hackathon
+  agenda, and unknown ids return 404.
 - On `/agenda`, opening a session changes the URL to `/agenda/<id>` with
   `history.pushState`; the back button closes the dialog. The day pages
   (`/conference-day`, `/digital-assets-day`) add `?session=<id>` instead so a
@@ -69,14 +69,8 @@ the sheet scrolls there instead of cutting content off.
 
 ## Slides
 
-Speakers' slides are not public. Files uploaded to a session's `slides`
-field in Strapi only reach the stage screens: `getAgendaEntries()` leaves
-them out unless called with `{ withSlides: true }`, which only
-`components/stage/stageData.ts` does. So neither the agenda, the session
-dialog nor their page payload links to them. (30 October 2026: the Slides
-button in the dialog and the "Slides" chip on the agenda card were removed.)
-
-The files themselves still sit in Strapi's public media library under a
-hashed URL; anyone who already has a link can still open it. A file named
-`slides-pdf-<hash of the original>.pdf` stands in for a PowerPoint, Keynote
-or ODP file of that hash on the stage.
+Speakers' slides are not public and are not shipped in the static CMS snapshot.
+Stage screens (`stage-76803f8f95/**`) support local PDF uploads in each room's
+studio; talks without a local deck show the speaker photo slide. (30 October
+2026: the Slides button in the dialog and the "Slides" chip on the agenda card
+were removed.)

@@ -14,7 +14,7 @@ description: High-level repo map and conventions for navigation
 - **API routes**: App Router handlers under `app/api/*/route.ts`, e.g. [app/api/check-in/route.ts](mdc:app/api/check-in/route.ts), [app/api/version/route.ts](mdc:app/api/version/route.ts).
 - **Components**: Reusable UI under [components/*](mdc:components). Many folders expose a barrel [index.ts](mdc:components/button/index.ts) for concise imports.
 - **Sections**: Home-page sections and larger page blocks in [sections/*](mdc:sections). These compose page content.
-- **Constants and models**: Typed data in [constants/*](mdc:constants) and TypeScript types in [model/*](mdc:model).
+- **Constants and models**: Typed configuration data in [constants/*](mdc:constants), committed CMS snapshots in `content/cms/*` (read through `components/service/conference26.ts`, `components/service/cmsContent.ts`, and `components/service/cmsArchive25.ts`; see `docs/cms-snapshot.md`), and TypeScript types in [model/*](mdc:model).
 - **Hooks**: Client-side utilities in [hooks/*](mdc:hooks). Prefer server-side fetching in pages; use hooks only when needed on the client.
 - **Styling**: TailwindCSS in [tailwind.config.ts](mdc:tailwind.config.ts) and global styles in [app/globals.css](mdc:app/globals.css).
 - **Public assets**: Images/videos/docs under [public/*](mdc:public). Use with `next/image` via absolute `/...` paths.
