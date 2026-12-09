@@ -109,8 +109,8 @@ const SponsorLogo = ({
           alt={name}
           fill
           sizes="(max-width: 768px) 208px, 320px"
-          // Logos from Strapi may be SVG, which the optimizer refuses.
-          unoptimized={src.startsWith("http")}
+          // Local SVG logos bypass the raster image optimizer.
+          unoptimized={src.endsWith(".svg")}
           style={{ objectFit: "contain" }}
         />
       </div>
@@ -206,9 +206,8 @@ const TrackRows = ({ rows }: { rows: TrackRow[] }) => (
  * track, because the conference and the Hackathon have their own tier
  * ladders — side by side they would read as one ranking. */
 const CurrentSponsors = async () => {
-  // From Strapi, so a sponsor can be added without a deploy. The tier ladder
-  // itself stays in code: it comes from the sponsorship deck, not from an
-  // editor.
+  // Read from the committed CMS snapshot. The tier ladder itself stays in
+  // code: it comes from the sponsorship deck.
   const sponsors26 = await getSponsors();
 
   // The Digital Assets Day sells its focus tracks rather than a tier ladder,

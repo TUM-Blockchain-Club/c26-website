@@ -301,9 +301,9 @@ export const StageGridAgenda = async ({
   accent: GridAccent;
   intro: React.ReactNode;
 }) => {
-  // The published programme and the speakers behind the faces, both from
-  // Strapi. The grid is laid out here on the server; the dialog and the
-  // portraits read the same data through the provider below.
+  // The published programme and the speakers behind the faces, read from the
+  // committed CMS snapshot. The grid is laid out here on the server; the dialog
+  // and the portraits read the same data through the provider below.
   const [entries, speakers] = await Promise.all([
     getAgendaEntries(),
     getSpeakers(),

@@ -1,7 +1,4 @@
-import type {
-  ProfilePicture,
-  Speaker,
-} from "@/components/service/contentStrapi";
+import type { ProfilePicture, Speaker } from "@/components/service/cmsContent";
 
 const profilePhoto = (url: string): ProfilePicture =>
   ({

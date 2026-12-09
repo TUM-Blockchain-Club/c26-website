@@ -5,25 +5,15 @@ import type {
   AgendaEntry,
   AgendaTalk,
 } from "@/constants/digitalAssetsDayAgenda";
-import { agendaTalks as fallbackTalks } from "@/constants/digitalAssetsDayAgenda";
-import {
-  bareName,
-  speakerLinkFor as staticSpeakerLinkFor,
-  type SpeakerLink,
-} from "@/util/speakerPortraits";
+import { bareName, type SpeakerLink } from "@/util/speakerPortraits";
 
 /**
- * The live programme, handed from the server to the parts of the agenda that
- * run in the browser.
+ * The conference programme, handed from the server to the parts of the agenda
+ * that run in the browser.
  *
- * The agenda and the speakers come from Strapi, which can only be read on the
- * server, while the feed's filters, the session dialog and the speaker faces
- * run in the browser. Rather than thread the whole programme through a dozen
- * component props, a page fetches once and puts it here.
- *
- * Without a provider every reader falls back to the lists compiled into the
- * bundle, so a component rendered outside the agenda pages still shows the
- * same thing it showed before Strapi fed it.
+ * The agenda and speaker snapshots are loaded on the server and passed down
+ * once through `AgendaDataProvider` so the feed's filters, the session dialog,
+ * and speaker faces all read the same data.
  */
 export type AgendaData = {
   entries: AgendaEntry[];
@@ -53,9 +43,9 @@ export const useAgendaEntries = (): AgendaEntry[] =>
 export const useTalkById = (id?: string): AgendaTalk | undefined => {
   const data = useContext(AgendaDataContext);
   const byId = useMemo(() => {
-    const talks = data
-      ? data.entries.filter((e): e is AgendaTalk => e.kind === "talk")
-      : fallbackTalks;
+    const talks = (data?.entries ?? []).filter(
+      (e): e is AgendaTalk => e.kind === "talk",
+    );
     return new Map(talks.map((t) => [t.id, t]));
   }, [data]);
   return id ? byId.get(id) : undefined;
@@ -65,9 +55,9 @@ export const useTalkById = (id?: string): AgendaTalk | undefined => {
 export const useHasTalk = (): ((id: string) => boolean) => {
   const data = useContext(AgendaDataContext);
   const ids = useMemo(() => {
-    const talks = data
-      ? data.entries.filter((e): e is AgendaTalk => e.kind === "talk")
-      : fallbackTalks;
+    const talks = (data?.entries ?? []).filter(
+      (e): e is AgendaTalk => e.kind === "talk",
+    );
     return new Set(talks.map((t) => t.id));
   }, [data]);
   return (id: string) => ids.has(id);
@@ -88,6 +78,5 @@ export const useSpeakerLookup = (): ((
       data ? new Map(data.speakers.map((s) => [bareName(s.name), s])) : null,
     [data],
   );
-  return (name: string) =>
-    byName ? byName.get(bareName(name)) : staticSpeakerLinkFor(name);
+  return (name: string) => byName?.get(bareName(name));
 };

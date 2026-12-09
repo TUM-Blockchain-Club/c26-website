@@ -28,8 +28,7 @@ export type Sponsor26 = {
   /** Only for the "track" tier: which focus track of the Digital Assets Day
    * they back. Its name and colour come from the agenda. */
   dayTrack?: string;
-  /** Which card the logo needs — see util/logoTone.ts. All four are dark ink
-   * on a transparent canvas, so they all sit on the white card. */
+  /** Which card the logo needs — see util/logoTone.ts. */
   background: LogoBackground;
 };
 
@@ -70,88 +69,5 @@ export const SPONSOR26_TRACKS: Sponsor26Track[] = [
       { key: "bounty", label: "Bounty" },
       { key: "travel", label: "Travel" },
     ],
-  },
-];
-
-export const sponsors26: Sponsor26[] = [
-  {
-    name: "Crypto Finance",
-    tier: "gold",
-    src: "/sponsors26/crypto-finance.png",
-    website: "https://www.crypto-finance.com",
-    background: "light",
-  },
-  {
-    name: "Cardano",
-    tier: "gold",
-    src: "/sponsors26/cardano.png",
-    website: "https://cardano.org",
-    background: "light",
-  },
-  {
-    name: "Staking Facilities",
-    tier: "silver",
-    src: "/sponsors26/staking-facilities.png",
-    website: "https://stakingfacilities.com",
-    background: "light",
-  },
-  {
-    name: "softstack",
-    tier: "bronze",
-    src: "/sponsors26/softstack.svg",
-    website: "https://softstack.io",
-    background: "light",
-  },
-  {
-    name: "Cake Wallet",
-    tier: "bronze",
-    src: "/sponsors26/cake-wallet.svg",
-    website: "https://cakewallet.com",
-    background: "light",
-  },
-  {
-    name: "Tangany",
-    tier: "bronze",
-    src: "/sponsors26/tangany.png",
-    website: "https://tangany.com",
-    background: "light",
-  },
-  {
-    name: "Talos",
-    tier: "bronze",
-    src: "/sponsors26/talos.png",
-    website: "https://www.talos.com",
-    background: "light",
-  },
-  {
-    name: "Fnality",
-    tier: "bronze",
-    src: "/sponsors26/fnality.svg",
-    website: "https://fnality.com",
-    background: "light",
-  },
-  {
-    name: "Little Unusual GM",
-    tier: "bronze",
-    src: "/sponsors26/little-unusual-gm.png",
-    website: "https://www.littleunusual.com",
-    background: "light",
-  },
-  {
-    name: "BSV Association",
-    tier: "premium",
-    src: "/sponsors26/bsv-association.png",
-    website: "https://bsvassociation.org",
-    background: "light",
-  },
-  // Cardano backs both tracks, so it appears twice: Gold on the conference
-  // side and Standard on the Hackathon side. The two tracks have their own
-  // tier ladders, so this is one sponsor in two places, not a duplicate.
-  {
-    name: "Cardano",
-    tier: "standard",
-    src: "/sponsors26/cardano.png",
-    website: "https://cardano.org",
-    background: "light",
   },
 ];

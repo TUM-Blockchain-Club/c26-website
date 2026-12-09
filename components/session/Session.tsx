@@ -5,7 +5,7 @@ import { Text } from "@/components/text";
 import {
   Session as SessionModel,
   Speaker,
-} from "@/components/service/contentStrapi_static";
+} from "@/components/service/cmsArchive25";
 import { ClockIcon, SewingPinIcon } from "@radix-ui/react-icons";
 
 import classNames from "classnames";

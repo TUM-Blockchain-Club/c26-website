@@ -1,5 +1,3 @@
-import { speakers26 } from "@/constants/Speakers26";
-
 /**
  * The agenda carries speaker names as plain strings, spelled the way
  * Bundesblock's internal export writes them, while the portraits and the
@@ -42,10 +40,9 @@ export type SpeakerLink = {
 };
 
 /**
- * The same projection for a speaker list that came from Strapi rather than
- * from the file below, so the live agenda and the compiled fallback describe a
- * speaker identically. Anyone without a photo is left out: the agenda shows a
- * silhouette for them either way, and a link to an empty card would be worse.
+ * Projects a speaker list into portrait links for the agenda and stage views.
+ * Anyone without a photo is left out: the agenda shows a silhouette for them
+ * either way, and a link to an empty card would be worse.
  */
 export const speakerLinksFrom = (
   speakers: {
@@ -70,36 +67,8 @@ export const speakerLinksFrom = (
       : [],
   );
 
-const BY_NAME = new Map<string, SpeakerLink>(
-  speakers26.flatMap((s) =>
-    s.profile_photo?.url
-      ? [
-          [
-            bareName(s.name),
-            {
-              name: s.name,
-              photo: s.profile_photo.url,
-              anchor: s.documentId,
-              position: s.position,
-              company: s.company_name,
-            },
-          ],
-        ]
-      : [],
-  ),
-);
-
-/** Everything the agenda can show about a speaker, or undefined if the speaker
- * page does not carry them. */
-export const speakerLinkFor = (name: string): SpeakerLink | undefined =>
-  BY_NAME.get(bareName(name));
-
 /** "Head of Treasury, WIBank", or just the one half we have. */
 export const roleLine = (s?: SpeakerLink): string | undefined =>
   s
     ? [s.position, s.company].filter(Boolean).join(", ") || undefined
     : undefined;
-
-/** Just the portrait, for callers that do not need the link. */
-export const portraitFor = (name: string): string | undefined =>
-  BY_NAME.get(bareName(name))?.photo;

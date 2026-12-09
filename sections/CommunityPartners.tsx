@@ -1,8 +1,7 @@
 import Image from "next/image";
 import { Text } from "@/components/text";
 import { Link } from "@/components/link";
-import { fetchCommunityPartners } from "@/components/service/contentStrapi";
-import { staticCommunityPartners } from "@/constants/communityPartners";
+import { fetchCommunityPartners } from "@/components/service/cmsContent";
 import { extraPartners } from "@/constants/extraPartners";
 import { LogoBackground } from "@/util/logoTone";
 
@@ -17,9 +16,8 @@ const PartnerLogo = ({ name, src, website, background }: PartnerLogoProps) => {
   // Light logos would vanish on the white card, so they get a dark one.
   // See util/logoTone.ts — the tone is measured from the logo's pixels.
   const cardBackground = background === "dark" ? "bg-white/[0.06]" : "bg-white";
-  // Logos added after the last build are served from Strapi; the optimizer
-  // would need the host allow-listed and would reject their SVGs.
-  const isRemote = src.startsWith("http");
+  // Local SVG logos bypass the raster image optimizer.
+  const isSvg = src.endsWith(".svg");
 
   const logo = (
     <div
@@ -31,7 +29,7 @@ const PartnerLogo = ({ name, src, website, background }: PartnerLogoProps) => {
           alt={name}
           fill
           sizes="(max-width: 768px) 160px, 208px"
-          unoptimized={isRemote}
+          unoptimized={isSvg}
           style={{ objectFit: "contain" }}
         />
       </div>
@@ -54,29 +52,21 @@ const PartnerLogo = ({ name, src, website, background }: PartnerLogoProps) => {
 
 /**
  * This year's community, media and association partners, in one section.
- * Strapi is the source of truth; the
- * committed snapshot in constants/communityPartners.ts stands in whenever it
- * answers with nothing, which it did for a while when the production token
- * had no read access. Renders nothing if both are empty.
+ * Reads the committed CMS snapshot and appends code-maintained extra partners,
+ * deduplicating by name so the snapshot version wins.
  */
 const CommunityPartners = async () => {
-  const fromStrapi = await fetchCommunityPartners();
+  const snapshot = await fetchCommunityPartners();
 
-  const community: PartnerLogoProps[] = fromStrapi.length
-    ? fromStrapi
-        .filter((partner) => partner.logo?.url)
-        .map((partner) => ({
-          name: partner.name,
-          src: partner.logo!.url,
-          website: partner.website ?? undefined,
-          background: partner.logoBackground ?? "light",
-        }))
-    : staticCommunityPartners;
+  const community: PartnerLogoProps[] = snapshot
+    .filter((partner) => partner.logo?.url)
+    .map((partner) => ({
+      name: partner.name,
+      src: partner.logo!.url,
+      website: partner.website ?? undefined,
+      background: partner.logoBackground ?? "light",
+    }));
 
-  // Appended rather than merged into the Strapi list, so they stay on the
-  // page once Strapi starts serving the community ones. Once Strapi does
-  // carry one of them, the extra entry would show the same logo a second
-  // time, so match on the name and let the Strapi version win.
   const key = (name: string) => name.trim().toLowerCase();
   const alreadyThere = new Set(community.map((partner) => key(partner.name)));
   const partners: PartnerLogoProps[] = [

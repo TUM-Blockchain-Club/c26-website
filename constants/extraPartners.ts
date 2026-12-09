@@ -1,14 +1,18 @@
 import { LogoBackground } from "@/util/logoTone";
-import type { StaticCommunityPartner } from "@/constants/communityPartners";
+
+export type StaticCommunityPartner = {
+  name: string;
+  src: string;
+  website?: string;
+  background: LogoBackground;
+};
 
 /**
- * Partners kept in code rather than in Strapi, shown in the Community & Media
- * Partners section alongside whatever the community list resolves to.
+ * Additional community and media partners maintained in code alongside the
+ * committed CMS snapshot (`content/cms/community-partners26.json`).
  *
- * They live here and not in `staticCommunityPartners` on purpose: that list is
- * only a stand-in and is replaced wholesale the moment Strapi answers, so an
- * entry added there would disappear as soon as the API token gets read access.
- * These are appended either way.
+ * Appended in `sections/CommunityPartners.tsx` and deduplicated by name so
+ * the snapshot version wins when both carry the same partner.
  */
 export const extraPartners: StaticCommunityPartner[] = [
   {

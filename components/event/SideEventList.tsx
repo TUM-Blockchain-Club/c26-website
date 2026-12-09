@@ -2,8 +2,10 @@ import { Button } from "@/components/button";
 import Image from "next/image";
 import NextLink from "next/link";
 import { Text } from "@/components/text";
-import { type SideEvent26 } from "@/constants/sideEvents26";
-import { getSideEvents } from "@/components/service/conference26";
+import {
+  getSideEvents,
+  type SideEvent26,
+} from "@/components/service/conference26";
 
 /**
  * The side events, in the card shape last year's page used: a square visual on
@@ -133,8 +135,6 @@ const LAYOUT: Record<number, string> = {
 };
 
 export const SideEventList = async () => {
-  // From Strapi, so an event can be added without a deploy; falls back to the
-  // list in the repo when Strapi is unreachable.
   const events = await getSideEvents();
   const sorted = [...events].sort((a, b) =>
     `${a.date}${a.start}`.localeCompare(`${b.date}${b.start}`),

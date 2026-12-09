@@ -283,7 +283,7 @@ const SessionDialogContent = ({ talk }: { talk: AgendaTalk }) => {
           </h2>
         </Dialog.Title>
 
-        {/* Plain text from Strapi; line breaks typed in the admin are kept. */}
+        {/* Plain text from the CMS snapshot; line breaks are preserved. */}
         {talk.description && (
           <Dialog.Description asChild>
             <Text
