@@ -14,6 +14,8 @@ permissions:
 jobs:
   cleanup:
     name: "cleanup-preview"
+    # Workflows on Dependabot PRs get a read-only token and cannot comment.
+    if: github.event.pull_request.user.login != 'dependabot[bot]'
     runs-on: ubuntu-latest
     steps:
       - name: Comment PR with Cleanup Message
