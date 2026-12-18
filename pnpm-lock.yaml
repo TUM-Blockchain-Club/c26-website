@@ -37,10 +37,10 @@ importers:
         version: 1.1.10(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
       '@splinetool/react-spline':
         specifier: ^4.1.0
-        version: 4.1.0(@splinetool/runtime@1.12.90)(next@16.4.3(@babel/core@7.29.0)(@types/node@20.19.39)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
+        version: 4.1.0(@splinetool/runtime@2.0.249)(next@16.4.3(@babel/core@7.29.0)(@types/node@20.19.39)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
       '@splinetool/runtime':
-        specifier: ^1.12.32
-        version: 1.12.90
+        specifier: ^2.0.249
+        version: 2.0.249
       '@vercel/speed-insights':
         specifier: ^1.0.12
         version: 1.3.1(next@16.4.3(@babel/core@7.29.0)(@types/node@20.19.39)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(react@19.2.5)
@@ -1881,8 +1881,8 @@ packages:
       next:
         optional: true
 
-  '@splinetool/runtime@1.12.90':
-    resolution: {integrity: sha512-aEVSnGYdTDIZX0493kG0W55WzGhoO/Vf/Y9rG0WkAfEUS0PW7SSodldB5kcmwXEvuhTmqJxXT06H0bGXXzzAtQ==}
+  '@splinetool/runtime@2.0.249':
+    resolution: {integrity: sha512-tmwVgYnF5uVqdUcqUGoBFHye8fKhr/0U0NLlnKFRO/8lDkZ5c3FxU/j7C+KYhhGw6A3qTnmtrUrdC2haMToA2g==}
 
   '@storybook/addon-a11y@8.6.18':
     resolution: {integrity: sha512-LFvudttdIfDTNWprA8/N1vbiWbJRrNscyt2OP9Qwi85E1d3LKLy+e8AWiqY08gpy2OUYujK7AjxfpKtNeddrxw==}
@@ -2263,6 +2263,7 @@ packages:
 
   '@ungap/structured-clone@1.3.0':
     resolution: {integrity: sha512-WmoN8qaIAo7WTYWbAZuG8PYEhn5fkz7dZrqTBZ7dtt//lL2Gwms1IcnQ5yHqjDfX8Ft5j4YzDM23f87zBfDe9g==}
+    deprecated: Potential CWE-502 - Update to 1.3.1 or higher
 
   '@unrs/resolver-binding-android-arm-eabi@1.11.1':
     resolution: {integrity: sha512-ppLRUgHVaGRWUx0R0Ut06Mjo9gBaBkg3v/8AxusGLhsIotbBLuRk51rAzqLC8gq6NyyAojEXglNjzf6R948DNw==}
@@ -3733,6 +3734,7 @@ packages:
   image-size@2.0.2:
     resolution: {integrity: sha512-IRqXKlaXwgSMAMtpNzZa1ZAe8m+Sa1770Dhk8VkSsP9LS+iHD62Zd8FQKs8fbPiagBE7BzoFX23cxFnwshpV6w==}
     engines: {node: '>=16.x'}
+    deprecated: Use latest 2.x please
     hasBin: true
 
   immediate@3.0.6:
@@ -4247,6 +4249,7 @@ packages:
 
   node-abort-controller@3.1.1:
     resolution: {integrity: sha512-AGK2yQKIjRuqnc6VkX2Xj5d+QW8xZ87pa1UK6yA6ouUyuxfHuMP6umE5QK7UmTeOAymo+Zx1Fxiuw9rVx8taHQ==}
+    deprecated: This package is no longer needed on supported Node.js versions. Node.js 16+ includes AbortController and AbortSignal as built-in globals. All Node.js versions requiring this polyfill are end-of-life. Use the built-in globals instead.
 
   node-exports-info@1.6.0:
     resolution: {integrity: sha512-pyFS63ptit/P5WqUkt+UUfe+4oevH+bFeIiPPdfb0pFeYEu/1ELnJu5l+5EcTKYL5M7zaAa7S8ddywgXypqKCw==}
@@ -5378,6 +5381,7 @@ packages:
 
   uuid@9.0.1:
     resolution: {integrity: sha512-b+1eJOlsR9K8HJpow9Ok3fiWOWSIcIzXodvv0rQjVoOVNpWMpxf1wZNpt4y9h10odCNrqnYp1OBzRktckBe3sA==}
+    deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
     hasBin: true
 
   vm-browserify@1.1.2:
@@ -7209,9 +7213,9 @@ snapshots:
 
   '@rushstack/eslint-patch@1.16.1': {}
 
-  '@splinetool/react-spline@4.1.0(@splinetool/runtime@1.12.90)(next@16.4.3(@babel/core@7.29.0)(@types/node@20.19.39)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)':
+  '@splinetool/react-spline@4.1.0(@splinetool/runtime@2.0.249)(next@16.4.3(@babel/core@7.29.0)(@types/node@20.19.39)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)':
     dependencies:
-      '@splinetool/runtime': 1.12.90
+      '@splinetool/runtime': 2.0.249
       blurhash: 2.0.5
       lodash.debounce: 4.0.8
       react: 19.2.5
@@ -7221,7 +7225,7 @@ snapshots:
     optionalDependencies:
       next: 16.4.3(@babel/core@7.29.0)(@types/node@20.19.39)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
 
-  '@splinetool/runtime@1.12.90':
+  '@splinetool/runtime@2.0.249':
     dependencies:
       on-change: 4.0.0
       semver-compare: 1.0.0
