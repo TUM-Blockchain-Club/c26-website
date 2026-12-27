@@ -11,5 +11,10 @@
   ],
   "github": {
     "enabled": true
+  },
+  "git": {
+    "deploymentEnabled": {
+      "dependabot/**": false
+    }
   }
 }
