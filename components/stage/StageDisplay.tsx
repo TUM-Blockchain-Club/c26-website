@@ -14,6 +14,7 @@ import type {
   StageSlot,
   StageSponsor,
 } from "@/components/stage/stageData";
+import { useHydrated } from "@/hooks/useHydrated";
 import { playIntroSting } from "@/components/stage/introSound";
 import { DeckPage } from "@/components/stage/DeckPage";
 import {
@@ -151,13 +152,7 @@ const WIDE_ROOMS: Record<string, [number, number]> = {
 };
 
 type CueKind =
-  | "upnext"
-  | "intro"
-  | "onstage"
-  | "deck"
-  | "break"
-  | "wrap"
-  | "closing";
+  "upnext" | "intro" | "onstage" | "deck" | "break" | "wrap" | "closing";
 /** Where a slide cue comes from: a studio PDF uploaded on this computer, or
  * the built-in opening ceremony deck. */
 type DeckRef =
@@ -310,6 +305,27 @@ const readSaved = (storageKey: string): Saved => {
   };
 };
 
+/** The saved cue, with what the address asks for on top. */
+const restoreSaved = (
+  storageKey: string,
+  startCue: string | null,
+  startDay: string | null,
+): Saved => {
+  const stored = readSaved(storageKey);
+  // ?day=2026-10-30 comes from the start page: that day, set up and running.
+  const restored =
+    startDay && startDay !== stored.day
+      ? { ...stored, day: startDay, key: null, started: true }
+      : startDay
+        ? { ...stored, started: true }
+        : stored;
+  // ?cue=<session>:<step> opens the screen on that cue, e.g. from the
+  // studio's preview link.
+  return startCue
+    ? { ...restored, key: startCue, pause: false, black: false, started: true }
+    : restored;
+};
+
 const writeSaved = (storageKey: string, saved: Saved) => {
   try {
     window.localStorage.setItem(storageKey, JSON.stringify(saved));
@@ -318,15 +334,27 @@ const writeSaved = (storageKey: string, saved: Saved) => {
   }
 };
 
+const clockOrigin = (at: string | null) => {
+  const base = at ? Date.parse(`${at}:00+01:00`) : NaN;
+  return { at, base: Number.isNaN(base) ? null : base, real: Date.now() };
+};
+
+const readSound = (soundKey: string) => {
+  try {
+    return window.localStorage.getItem(soundKey) === "on";
+  } catch {
+    // Storage blocked: sound stays off.
+    return false;
+  }
+};
+
 /** The clock the screen shows: real time, or a rehearsal time. */
 const useStageClock = () => {
   const params = useSearchParams();
   const at = params.get("at");
   const speed = Math.max(1, Number(params.get("speed")) || 1);
-  const origin = useMemo(() => {
-    const base = at ? Date.parse(`${at}:00+01:00`) : NaN;
-    return { base: Number.isNaN(base) ? null : base, real: Date.now() };
-  }, [at]);
+  const [origin, setOrigin] = useState(() => clockOrigin(at));
+  if (origin.at !== at) setOrigin(clockOrigin(at));
   const read = useCallback(
     () =>
       origin.base === null
@@ -342,17 +370,22 @@ const useStageClock = () => {
   return { now, rehearsal: origin.base !== null, speed };
 };
 
-export const StageDisplay = ({
-  roomSlug,
-  room,
-  rooms,
-  slots,
-}: {
+type StageDisplayProps = {
   roomSlug: string;
   room: string;
   rooms: { slug: string; room: string; dad: string }[];
   slots: StageSlot[];
-}) => {
+};
+
+/** The cue, the sound switch and the clock live in the browser only. */
+export const StageDisplay = (props: StageDisplayProps) =>
+  useHydrated() ? (
+    <StageScreen {...props} />
+  ) : (
+    <div className="fixed inset-0 bg-[#050407]" />
+  );
+
+const StageScreen = ({ roomSlug, room, rooms, slots }: StageDisplayProps) => {
   const { now, rehearsal, speed } = useStageClock();
   const storageKey = `c26-stage-cue-${roomSlug}`;
   const [decks, setDecks] = useState<Map<string, DeckMeta>>(new Map());
@@ -364,14 +397,19 @@ export const StageDisplay = ({
     load();
     return onDecksChanged(load);
   }, []);
-  const [mounted, setMounted] = useState(false);
-  const [saved, setSavedState] = useState<Saved>({
-    key: null,
-    pause: false,
-    black: false,
-    day: null,
-    started: false,
-  });
+  const params = useSearchParams();
+  const startCue = params.get("cue");
+  const startDay = params.get("day");
+  const [saved, setSavedState] = useState(() =>
+    restoreSaved(storageKey, startCue, startDay),
+  );
+  // Another stage, or another cue or day in the address: restore again.
+  const restoreKey = JSON.stringify([storageKey, startCue, startDay]);
+  const [restoredFor, setRestoredFor] = useState(restoreKey);
+  if (restoredFor !== restoreKey) {
+    setRestoredFor(restoreKey);
+    setSavedState(restoreSaved(storageKey, startCue, startDay));
+  }
   // The days this stage has sessions on, each with the event that runs it.
   const days = useMemo(() => {
     const map = new Map<string, StageSlot["event"]>();
@@ -392,37 +430,9 @@ export const StageDisplay = ({
     [daySlots, decks, roomSlug],
   );
   const [introRun, setIntroRun] = useState(0);
-  const startedRef = useRef(false);
   const [panel, setPanel] = useState(false);
   const panelTimer = useRef<number | undefined>(undefined);
 
-  const params = useSearchParams();
-  const startCue = params.get("cue");
-  const startDay = params.get("day");
-  useEffect(() => {
-    const stored = readSaved(storageKey);
-    // ?day=2026-10-30 comes from the start page: that day, set up and running.
-    const restored =
-      startDay && startDay !== stored.day
-        ? { ...stored, day: startDay, key: null, started: true }
-        : startDay
-          ? { ...stored, started: true }
-          : stored;
-    // ?cue=<session>:<step> opens the screen on that cue, e.g. from the
-    // studio's preview link.
-    setSavedState(
-      startCue
-        ? {
-            ...restored,
-            key: startCue,
-            pause: false,
-            black: false,
-            started: true,
-          }
-        : restored,
-    );
-    setMounted(true);
-  }, [storageKey, startCue, startDay]);
   const save = useCallback(
     (update: (s: Saved) => Saved) =>
       setSavedState((s) => {
@@ -440,19 +450,17 @@ export const StageDisplay = ({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [cues, saved.key]);
   const cue = cues[index] as Cue | undefined;
-  startedRef.current = saved.started;
+  const { started } = saved;
 
   // ------------------------------------------------------------ sound
-  const [soundOn, setSoundOn] = useState(false);
-  const audio = useRef<AudioContext | null>(null);
   const soundKey = `c26-stage-sound-${roomSlug}`;
-  useEffect(() => {
-    try {
-      setSoundOn(window.localStorage.getItem(soundKey) === "on");
-    } catch {
-      // Storage blocked: sound stays off.
-    }
-  }, [soundKey]);
+  const [soundOn, setSoundOn] = useState(() => readSound(soundKey));
+  const [soundReadFor, setSoundReadFor] = useState(soundKey);
+  if (soundReadFor !== soundKey) {
+    setSoundReadFor(soundKey);
+    setSoundOn(readSound(soundKey));
+  }
+  const audio = useRef<AudioContext | null>(null);
   // Browsers only allow audio after a press or click; the context is made
   // on the first one, before any cue reacts to it (capture phase).
   const ensureAudio = useCallback(() => {
@@ -485,7 +493,7 @@ export const StageDisplay = ({
     if (ctx.state === "running") go();
     else void ctx.resume().then(go);
   }, [ensureAudio]);
-  const introOn = useRef(false);
+  const introActive = cue?.kind === "intro" && introRun > 0;
   const toggleSound = useCallback(() => {
     const next = !soundOn;
     setSoundOn(next);
@@ -498,8 +506,8 @@ export const StageDisplay = ({
     if (!next) {
       stopSting.current?.();
       stopSting.current = null;
-    } else if (introOn.current) playSting();
-  }, [soundOn, soundKey, playSting]);
+    } else if (introActive) playSting();
+  }, [soundOn, soundKey, playSting, introActive]);
 
   // The intro plays when the crew cues it, and again on I.
   const cueKey = cue?.key;
@@ -511,7 +519,6 @@ export const StageDisplay = ({
   // A layout effect, so the intro starts before the browser paints the new
   // cue; with a plain effect "On stage" flashed for one frame first.
   useLayoutEffect(() => {
-    if (!mounted) return;
     if (
       cue?.kind === "intro" &&
       lastCue.current !== cueKey &&
@@ -520,7 +527,7 @@ export const StageDisplay = ({
       playIntro();
     }
     lastCue.current = cueKey;
-  }, [cueKey, cue?.kind, mounted, playIntro]);
+  }, [cueKey, cue?.kind, playIntro]);
   // Once the intro has run, hand over to "On stage" by itself.
   // The timer depends only on which intro is running: data that reloads
   // meanwhile (slide page counts, the minute refresh) used to restart it, so
@@ -593,7 +600,7 @@ export const StageDisplay = ({
     const onKey = (e: KeyboardEvent) => {
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       const k = e.key;
-      if (!startedRef.current) return;
+      if (!started) return;
       if (
         k === "ArrowRight" ||
         k === "PageDown" ||
@@ -629,7 +636,7 @@ export const StageDisplay = ({
     playIntro,
     toggleSound,
     fullscreen,
-    save,
+    started,
   ]);
 
   const showPanel = useCallback(() => {
@@ -707,8 +714,6 @@ export const StageDisplay = ({
     el.style.removeProperty("--rise");
   });
 
-  if (!mounted) return <div className="fixed inset-0 bg-[#050407]" />;
-
   const slot = cue?.slot;
   const dayEvent = days.find((d) => d.day === saved.day)?.event;
   // The Main Stage closes the Digital Assets Day on the Nakamoto Stage's
@@ -725,7 +730,6 @@ export const StageDisplay = ({
     cues.slice(from + 1).find((c) => c.kind === "upnext")?.slot;
   const upcoming = nextTalk(index);
   const nextCue = cues[index + 1];
-  const introActive = cue?.kind === "intro" && introRun > 0;
   const floor =
     event === "digital-assets-day" ? (FLOOR_FREE[roomSlug] ?? 0) : 0;
   // ?format=landscape runs a wide room as a plain 16:9 screen, for when its
@@ -735,8 +739,6 @@ export const StageDisplay = ({
   // Slides sit as a card over the background only on the wide LED walls; on
   // a 16:9 screen (Hopper, or a wide room as landscape) they fill it on black.
   const framed = FRAMED_DECK.has(roomSlug) && !!wide;
-
-  introOn.current = introActive;
 
   return (
     <div
@@ -1368,9 +1370,7 @@ const SceneFader = ({
     ]);
   }
   // Remember the current scene's latest content for when it leaves.
-  useLayoutEffect(() => {
-    setLastNode(() => children);
-  }, [children]);
+  if (lastNode !== children) setLastNode(children);
   useEffect(() => {
     if (!leaving.length) return;
     const id = window.setTimeout(

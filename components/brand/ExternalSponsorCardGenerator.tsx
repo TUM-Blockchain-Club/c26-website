@@ -1,9 +1,9 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { Text } from "@/components/text";
 import { Button } from "@/components/button";
-import { CheckIcon } from "@radix-ui/react-icons";
+import { StepHeader } from "@/components/brand/StepHeader";
 import { downloadBlob } from "@/util/exportLogo";
 import { prepareImage } from "@/util/imageCompression";
 import {
@@ -45,16 +45,12 @@ export const ExternalSponsorCardGenerator = () => {
     setProgress(0);
   };
 
-  useEffect(() => {
-    setVideoUrl((prev) => {
-      if (prev) URL.revokeObjectURL(prev);
-      return null;
-    });
-    setVideoBlob(null);
-    setStatus("idle");
-    setProgress(0);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [previewUrl, orientation]);
+  // Drop the generated card when an input it was made from really changes.
+  const applyChange = <T,>(set: (value: T) => void, current: T, next: T) => {
+    if (Object.is(current, next)) return;
+    set(next);
+    clearOutput();
+  };
 
   const handleFileChange = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const selected = e.target.files?.[0];
@@ -76,6 +72,7 @@ export const ExternalSponsorCardGenerator = () => {
         return prepared.url;
       });
       setFile(prepared.file);
+      clearOutput();
     } catch {
       setErrorMsg(
         "That file could not be loaded as an image. Try a PNG or SVG.",
@@ -141,44 +138,17 @@ export const ExternalSponsorCardGenerator = () => {
           : "border-line-subtle opacity-60"
     }`;
 
-  const StepHeader = ({
-    n,
-    title,
-    complete,
-  }: {
-    n: number;
-    title: string;
-    complete: boolean;
-  }) => (
-    <div className="flex items-center gap-2">
-      <span
-        className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-bold ${
-          complete
-            ? "bg-track-education/20 text-track-education"
-            : activeStep === n
-              ? "bg-gradient-tbc text-black"
-              : "border border-line text-muted"
-        }`}
-      >
-        {complete ? <CheckIcon className="h-3.5 w-3.5" /> : n}
-      </span>
-      <Text textType="lgsmall" className="font-bold">
-        {title}
-      </Text>
-      {activeStep === n && (
-        <span className="ml-1 rounded-full bg-gradient-tbc px-2 py-0.5 text-xs font-bold text-black">
-          Start here
-        </span>
-      )}
-    </div>
-  );
-
   return (
     <div className="card-tbc flex flex-col gap-8 p-7 lg:flex-row lg:items-start lg:gap-10">
       <div className="flex flex-1 flex-col gap-5">
         {/* Step 1 — logo */}
         <div className={stepClass(1, hasLogo)}>
-          <StepHeader n={1} title="Upload your logo" complete={hasLogo} />
+          <StepHeader
+            activeStep={activeStep}
+            n={1}
+            title="Upload your logo"
+            complete={hasLogo}
+          />
           <Text textType="small" className="text-muted">
             PNG or SVG with a transparent background works best. Large files are
             downscaled automatically, losslessly.
@@ -193,13 +163,18 @@ export const ExternalSponsorCardGenerator = () => {
 
         {/* Step 2 — format + generate */}
         <div className={stepClass(2, false)}>
-          <StepHeader n={2} title="Format and generate" complete={false} />
+          <StepHeader
+            activeStep={activeStep}
+            n={2}
+            title="Format and generate"
+            complete={false}
+          />
           <div className="flex flex-wrap gap-2">
             {(["landscape", "portrait"] as const).map((opt) => (
               <button
                 key={opt}
                 type="button"
-                onClick={() => setOrientation(opt)}
+                onClick={() => applyChange(setOrientation, orientation, opt)}
                 className={`rounded-full border px-4 py-1.5 text-sm capitalize transition-colors ${
                   orientation === opt
                     ? "border-line-strong bg-white/10 text-white"

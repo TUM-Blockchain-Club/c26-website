@@ -1,10 +1,10 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { Text } from "@/components/text";
 import { Button } from "@/components/button";
 import { CopyButton } from "@/components/brand/CopyButton";
-import { CheckIcon } from "@radix-ui/react-icons";
+import { StepHeader } from "@/components/brand/StepHeader";
 import { downloadBlob } from "@/util/exportLogo";
 import { prepareImage } from "@/util/imageCompression";
 import {
@@ -50,7 +50,7 @@ export const AttendeeCardGenerator = () => {
     [job, blurb, hackathon],
   );
 
-  const clearOutput = () => {
+  const resetOutput = () => {
     setVideoUrl((prev) => {
       if (prev) URL.revokeObjectURL(prev);
       return null;
@@ -58,19 +58,19 @@ export const AttendeeCardGenerator = () => {
     setVideoBlob(null);
     setStatus("idle");
     setProgress(0);
+  };
+
+  const clearOutput = () => {
+    resetOutput();
     setNote(null);
   };
 
-  useEffect(() => {
-    setVideoUrl((prev) => {
-      if (prev) URL.revokeObjectURL(prev);
-      return null;
-    });
-    setVideoBlob(null);
-    setStatus("idle");
-    setProgress(0);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [name, job, blurb, hackathon, previewUrl, orientation]);
+  // Drop the generated card when an input it was made from really changes.
+  const applyChange = <T,>(set: (value: T) => void, current: T, next: T) => {
+    if (Object.is(current, next)) return;
+    set(next);
+    resetOutput();
+  };
 
   const handleFileChange = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const selected = e.target.files?.[0];
@@ -95,6 +95,7 @@ export const AttendeeCardGenerator = () => {
         return prepared.url;
       });
       setFile(prepared.file);
+      resetOutput();
     } catch {
       setErrorMsg(
         "That file could not be loaded as an image. Try a PNG or JPEG.",
@@ -103,7 +104,7 @@ export const AttendeeCardGenerator = () => {
   };
 
   const handleNameChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    setName(e.target.value);
+    applyChange(setName, name, e.target.value);
   };
 
   const handleGenerate = async () => {
@@ -164,45 +165,18 @@ export const AttendeeCardGenerator = () => {
           : "border-line-subtle opacity-60"
     }`;
 
-  const StepHeader = ({
-    n,
-    title,
-    complete,
-  }: {
-    n: number;
-    title: string;
-    complete: boolean;
-  }) => (
-    <div className="flex items-center gap-2">
-      <span
-        className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-bold ${
-          complete
-            ? "bg-track-education/20 text-track-education"
-            : activeStep === n
-              ? "bg-gradient-tbc text-black"
-              : "border border-line text-muted"
-        }`}
-      >
-        {complete ? <CheckIcon className="h-3.5 w-3.5" /> : n}
-      </span>
-      <Text textType="lgsmall" className="font-bold">
-        {title}
-      </Text>
-      {activeStep === n && (
-        <span className="ml-1 rounded-full bg-gradient-tbc px-2 py-0.5 text-xs font-bold text-black">
-          Start here
-        </span>
-      )}
-    </div>
-  );
-
   return (
     <div className="flex flex-col gap-8">
       <div className="card-tbc flex flex-col gap-8 p-7 lg:flex-row lg:items-start lg:gap-10">
         <div className="flex flex-1 flex-col gap-5">
           {/* Step 1 — photo */}
           <div className={stepClass(1, hasPhoto)}>
-            <StepHeader n={1} title="Upload your photo" complete={hasPhoto} />
+            <StepHeader
+              activeStep={activeStep}
+              n={1}
+              title="Upload your photo"
+              complete={hasPhoto}
+            />
             <Text textType="small" className="text-muted">
               A headshot works best. PNG, JPEG, WebP or SVG; large photos are
               compressed automatically, staying lossless if it&apos;s a cut-out
@@ -219,7 +193,12 @@ export const AttendeeCardGenerator = () => {
 
           {/* Step 2 — about you */}
           <div className={stepClass(2, hasName)}>
-            <StepHeader n={2} title="About you" complete={hasName} />
+            <StepHeader
+              activeStep={activeStep}
+              n={2}
+              title="About you"
+              complete={hasName}
+            />
             <Text textType="small" className="text-muted">
               Your name is required; role and what you&apos;re excited about are
               optional. The counters show how much fits so the card always looks
@@ -259,7 +238,7 @@ export const AttendeeCardGenerator = () => {
                 id="at-job"
                 type="text"
                 value={job}
-                onChange={(e) => setJob(e.target.value)}
+                onChange={(e) => applyChange(setJob, job, e.target.value)}
                 placeholder="e.g. Student at TUM"
                 maxLength={SPEAKER_LIMITS.job}
                 className={inputClass}
@@ -279,7 +258,7 @@ export const AttendeeCardGenerator = () => {
               <textarea
                 id="at-blurb"
                 value={blurb}
-                onChange={(e) => setBlurb(e.target.value)}
+                onChange={(e) => applyChange(setBlurb, blurb, e.target.value)}
                 placeholder={
                   hackathon
                     ? "e.g. Two days of building with a new team…"
@@ -299,7 +278,9 @@ export const AttendeeCardGenerator = () => {
                 id="at-hackathon"
                 type="checkbox"
                 checked={hackathon}
-                onChange={(e) => setHackathon(e.target.checked)}
+                onChange={(e) =>
+                  applyChange(setHackathon, hackathon, e.target.checked)
+                }
                 className="mt-0.5 h-4 w-4 shrink-0 accent-white"
               />
               <span className="flex flex-col gap-1">
@@ -317,13 +298,18 @@ export const AttendeeCardGenerator = () => {
 
           {/* Step 3 — format + generate */}
           <div className={stepClass(3, false)}>
-            <StepHeader n={3} title="Format and generate" complete={false} />
+            <StepHeader
+              activeStep={activeStep}
+              n={3}
+              title="Format and generate"
+              complete={false}
+            />
             <div className="flex flex-wrap gap-2">
               {(["landscape", "portrait"] as const).map((opt) => (
                 <button
                   key={opt}
                   type="button"
-                  onClick={() => setOrientation(opt)}
+                  onClick={() => applyChange(setOrientation, orientation, opt)}
                   className={`rounded-full border px-4 py-1.5 text-sm capitalize transition-colors ${
                     orientation === opt
                       ? "border-line-strong bg-white/10 text-white"

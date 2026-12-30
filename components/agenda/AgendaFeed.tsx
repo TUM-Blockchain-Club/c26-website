@@ -132,13 +132,11 @@ const EntryRow = ({ entry }: { entry: AgendaEntry }) => {
  * events share it; each talk states its event and stage on the card.
  */
 export const AgendaFeed = ({ entries }: { entries: AgendaEntry[] }) => {
-  let lastDay = "";
-
   return (
     <div className="flex w-full flex-col gap-2.5">
       {entries.map((entry, index) => {
         const dayHeader =
-          entry.day !== lastDay ? (
+          entry.day !== entries[index - 1]?.day ? (
             <div
               className={classNames(
                 "flex flex-wrap items-center justify-between gap-3 border-b border-line pb-3",
@@ -150,7 +148,6 @@ export const AgendaFeed = ({ entries }: { entries: AgendaEntry[] }) => {
               </Text>
             </div>
           ) : null;
-        lastDay = entry.day;
 
         return (
           <div key={index} className="flex flex-col gap-2.5">

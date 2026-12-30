@@ -2,24 +2,22 @@ import { Text } from "@/components/text";
 import { Speaker as SpeakerComponent } from "@/components/speaker";
 import { pastSpeakers } from "@/constants/PastSpeakers";
 
+const Row = ({ hidden = false }: { hidden?: boolean }) => (
+  <div className="flex gap-8 pr-8" aria-hidden={hidden || undefined}>
+    {pastSpeakers.map((speaker, index) => (
+      <div key={index} className="w-[170px] shrink-0">
+        <SpeakerComponent {...speaker} />
+      </div>
+    ))}
+  </div>
+);
+
 /**
  * Previous speakers as an endless marquee: one slow row drifting left,
  * duplicated for a seamless loop, pausing on hover (CSS in globals.css,
  * reduced-motion safe). Edge fade via mask keeps it feeling embedded.
  */
 const Speaker = async () => {
-  const speakers = pastSpeakers;
-
-  const Row = ({ hidden = false }: { hidden?: boolean }) => (
-    <div className="flex gap-8 pr-8" aria-hidden={hidden || undefined}>
-      {speakers.map((speaker, index) => (
-        <div key={index} className="w-[170px] shrink-0">
-          <SpeakerComponent {...speaker} />
-        </div>
-      ))}
-    </div>
-  );
-
   return (
     <section
       className="w-full flex flex-col items-center justify-center gap-4"

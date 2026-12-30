@@ -80,9 +80,11 @@ export const AccordionContent = React.forwardRef<
 });
 AccordionContent.displayName = "AccordionContent";
 
-export default {
+const Accordion = {
   Root: AccordionRoot,
   Item: AccordionItem,
   Trigger: AccordionTrigger,
   Content: AccordionContent,
 };
+
+export default Accordion;

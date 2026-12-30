@@ -1,9 +1,9 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { Text } from "@/components/text";
 import { Button } from "@/components/button";
-import { CheckIcon } from "@radix-ui/react-icons";
+import { StepHeader } from "@/components/brand/StepHeader";
 import { downloadBlob } from "@/util/exportLogo";
 import {
   renderPartnerCardVideo,
@@ -47,7 +47,7 @@ export const PartnerCardGenerator = ({
   // Which step should be visually highlighted next.
   const activeStep = !hasLogo ? 1 : !hasName ? 2 : 3;
 
-  const clearOutput = () => {
+  const resetOutput = () => {
     setVideoUrl((prev) => {
       if (prev) URL.revokeObjectURL(prev);
       return null;
@@ -55,21 +55,19 @@ export const PartnerCardGenerator = ({
     setVideoBlob(null);
     setStatus("idle");
     setProgress(0);
+  };
+
+  const clearOutput = () => {
+    resetOutput();
     setNote(null);
   };
 
-  // Drop any previously generated card when an input changes. Runs after
-  // render, so it can never interfere with typing in the inputs.
-  useEffect(() => {
-    setVideoUrl((prev) => {
-      if (prev) URL.revokeObjectURL(prev);
-      return null;
-    });
-    setVideoBlob(null);
-    setStatus("idle");
-    setProgress(0);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [orgName, previewUrl, orientation]);
+  // Drop the generated card when an input it was made from really changes.
+  const applyChange = <T,>(set: (value: T) => void, current: T, next: T) => {
+    if (Object.is(current, next)) return;
+    set(next);
+    resetOutput();
+  };
 
   const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const selected = e.target.files?.[0];
@@ -93,6 +91,7 @@ export const PartnerCardGenerator = ({
         return url;
       });
       setFile(selected);
+      resetOutput();
     };
     probe.onerror = () => {
       URL.revokeObjectURL(url);
@@ -105,7 +104,7 @@ export const PartnerCardGenerator = ({
 
   const handleNameChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     // Keep this handler minimal so a keystroke can never be dropped.
-    setOrgName(e.target.value);
+    applyChange(setOrgName, orgName, e.target.value);
   };
 
   const persistUpload = async (selected: File, companyName: string) => {
@@ -211,44 +210,17 @@ export const PartnerCardGenerator = ({
           : "border-line-subtle opacity-60"
     }`;
 
-  const StepHeader = ({
-    n,
-    title,
-    complete,
-  }: {
-    n: number;
-    title: string;
-    complete: boolean;
-  }) => (
-    <div className="flex items-center gap-2">
-      <span
-        className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-bold ${
-          complete
-            ? "bg-track-education/20 text-track-education"
-            : activeStep === n
-              ? "bg-gradient-tbc text-black"
-              : "border border-line text-muted"
-        }`}
-      >
-        {complete ? <CheckIcon className="h-3.5 w-3.5" /> : n}
-      </span>
-      <Text textType="lgsmall" className="font-bold">
-        {title}
-      </Text>
-      {activeStep === n && (
-        <span className="ml-1 rounded-full bg-gradient-tbc px-2 py-0.5 text-xs font-bold text-black">
-          Start here
-        </span>
-      )}
-    </div>
-  );
-
   return (
     <div className="card-tbc flex flex-col gap-8 p-7 lg:flex-row lg:items-start lg:gap-10">
       <div className="flex flex-1 flex-col gap-5">
         {/* Step 1 — logo */}
         <div className={stepClass(1, hasLogo)}>
-          <StepHeader n={1} title="Upload your logo" complete={hasLogo} />
+          <StepHeader
+            activeStep={activeStep}
+            n={1}
+            title="Upload your logo"
+            complete={hasLogo}
+          />
           <Text textType="small" className="text-muted">
             PNG, JPEG, WebP or SVG. Max 5MB. A transparent background works
             best. We automatically place it on a light or dark panel so it stays
@@ -264,7 +236,12 @@ export const PartnerCardGenerator = ({
 
         {/* Step 2 — name */}
         <div className={stepClass(2, hasName)}>
-          <StepHeader n={2} title="Your organisation name" complete={hasName} />
+          <StepHeader
+            activeStep={activeStep}
+            n={2}
+            title="Your organisation name"
+            complete={hasName}
+          />
           <Text textType="small" className="text-muted">
             This is animated onto the card next to your logo.
           </Text>
@@ -280,13 +257,18 @@ export const PartnerCardGenerator = ({
 
         {/* Step 3 — format + generate */}
         <div className={stepClass(3, false)}>
-          <StepHeader n={3} title="Format and generate" complete={false} />
+          <StepHeader
+            activeStep={activeStep}
+            n={3}
+            title="Format and generate"
+            complete={false}
+          />
           <div className="flex flex-wrap gap-2">
             {(["landscape", "portrait"] as const).map((opt) => (
               <button
                 key={opt}
                 type="button"
-                onClick={() => setOrientation(opt)}
+                onClick={() => applyChange(setOrientation, orientation, opt)}
                 className={`rounded-full border px-4 py-1.5 text-sm capitalize transition-colors ${
                   orientation === opt
                     ? "border-line-strong bg-white/10 text-white"

@@ -26,6 +26,8 @@ const StatusBadge = ({ done, next }: { done: boolean; next: boolean }) => {
 };
 
 export const PartnerTimeline = () => {
+  // Server component: the date is read once per page generation, not per render.
+  // eslint-disable-next-line react-hooks/purity
   const now = Date.now();
 
   const nextCheckpointId = partnerCheckpoints.find(

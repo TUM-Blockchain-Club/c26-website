@@ -2,7 +2,7 @@
 
 import { CheckIcon, Link2Icon, Share1Icon } from "@radix-ui/react-icons";
 import classNames from "classnames";
-import { useEffect, useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import type { AgendaTalk } from "@/constants/digitalAssetsDayAgenda";
 import { buildSessionShareLink } from "@/util/utmLink";
 import { dayLabel, peopleOf } from "@/components/agenda/sessionMeta";
@@ -34,15 +34,17 @@ const shareText = (talk: AgendaTalk) => {
 const BUTTON =
   "flex h-10 items-center justify-center gap-2 rounded-lg border border-line px-3 text-sm font-bold text-white transition-colors hover:border-line-strong hover:bg-white/[0.06] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-focus";
 
+const subscribe = () => () => {};
+
 export const SessionShare = ({ talk }: { talk: AgendaTalk }) => {
   // Only known after mounting: the server cannot tell, and guessing would
   // render a button the browser then has to take away again.
-  const [canShare, setCanShare] = useState(false);
+  const canShare = useSyncExternalStore(
+    subscribe,
+    () => typeof navigator.share === "function",
+    () => false,
+  );
   const [copied, setCopied] = useState(false);
-
-  useEffect(() => {
-    setCanShare(typeof navigator.share === "function");
-  }, []);
 
   const text = shareText(talk);
 

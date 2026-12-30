@@ -162,7 +162,7 @@ export default async function Image({
           justifyContent: "space-between",
         }}
       >
-        {/* eslint-disable-next-line @next/next/no-img-element, jsx-a11y/alt-text */}
+        {/* eslint-disable-next-line jsx-a11y/alt-text */}
         <img src={wordmark} height={68} width={132} />
         <div
           style={{
@@ -227,7 +227,6 @@ export default async function Image({
             }}
           >
             {p.photo ? (
-              // eslint-disable-next-line @next/next/no-img-element
               <img
                 src={p.photo}
                 alt={p.name}

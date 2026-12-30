@@ -7,10 +7,10 @@ const lerp = (x: number, y: number, a: number) => x * (1 - a) + y * a;
 
 const Canvas = (props: any) => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
-  var called = false;
+  const calledRef = useRef(false);
   useEffect(() => {
-    if (called) return;
-    called = true;
+    if (calledRef.current) return;
+    calledRef.current = true;
 
     const [idleR, idleG, idleB] = readCssTokenRgbTuple(
       "--color-canvas-idle-rgb",

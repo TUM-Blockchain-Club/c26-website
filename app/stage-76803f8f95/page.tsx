@@ -144,6 +144,8 @@ export default async function StageIndexPage() {
                 the stage computer and press F for full screen.
               </Text>
               <div className="flex flex-wrap gap-3">
+                {/* A route handler that returns its own document, so it needs a full page load. */}
+                {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
                 <a
                   href="/stage-76803f8f95/hackathon"
                   className="rounded-lg border border-line px-4 py-2 text-sm font-bold hover:border-white"

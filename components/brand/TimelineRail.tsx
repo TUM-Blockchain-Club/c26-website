@@ -9,6 +9,8 @@ import {
  * conference. Shared between the partner and media portals.
  */
 export const TimelineRail = () => {
+  // Server component: the date is read once per page generation, not per render.
+  // eslint-disable-next-line react-hooks/purity
   const now = Date.now();
   const start = new Date(PARTNER_TIMELINE_START).getTime();
   const end = new Date(PARTNER_TIMELINE_END).getTime();
