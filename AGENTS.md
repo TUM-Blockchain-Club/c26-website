@@ -12,7 +12,7 @@
 
 ## Tooling
 
-- Use `pnpm` for Node.js dependency installation and scripts.
+- Use `pnpm` (11.28.9, Node 22) for Node.js dependency installation and scripts; see `docs/tooling-upgrade-2026-12.md`.
 - Use a Python virtual environment for any Python work.
 - This is a Next.js and React project styled with Tailwind CSS.
 - Storybook is available through the package scripts.

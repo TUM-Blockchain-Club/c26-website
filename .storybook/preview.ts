@@ -1,20 +1,13 @@
-import type { Preview } from "@storybook/react";
+import type { Preview } from "@storybook/nextjs-vite";
 import "@/app/globals.css";
 
 const preview: Preview = {
   parameters: {
     backgrounds: {
-      default: "dark",
-      values: [
-        {
-          name: "dark",
-          value: "#000",
-        },
-        {
-          name: "light",
-          value: "#fff",
-        },
-      ],
+      options: {
+        dark: { name: "dark", value: "#000" },
+        light: { name: "light", value: "#fff" },
+      },
     },
     controls: {
       matchers: {
@@ -22,6 +15,9 @@ const preview: Preview = {
         date: /Date$/i,
       },
     },
+  },
+  initialGlobals: {
+    backgrounds: { value: "dark" },
   },
 };
 

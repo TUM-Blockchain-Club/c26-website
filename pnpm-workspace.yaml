@@ -1,0 +1,14 @@
+# pnpm settings (this is not a monorepo).
+# Dependencies allowed to run install scripts; everything else is skipped.
+allowBuilds:
+  esbuild: true
+  unrs-resolver: true
+
+# Security fixes past what the packages below ask for.
+overrides:
+  "@babel/core@7": "^7.29.6"
+  "brace-expansion@1": "^1.1.21"
+  "cross-spawn@7": "^7.1.1"
+  "js-yaml@4": "^4.3.2"
+  "postcss-selector-parser@6": "^6.1.6"
+  "semver@7": "^7.8.6"

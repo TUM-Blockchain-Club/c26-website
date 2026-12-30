@@ -1,6 +1,6 @@
 "use client";
 
-import { Meta, StoryObj } from "@storybook/react";
+import { Meta, StoryObj } from "@storybook/nextjs-vite";
 import * as Select from "@/components/select/Select";
 import React from "react";
 

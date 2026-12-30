@@ -1,6 +1,6 @@
 "use client";
 
-import { Meta, StoryObj } from "@storybook/react";
+import { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Speaker } from "@/components/speaker/Speaker";
 
 const meta: Meta<typeof Speaker> = {
