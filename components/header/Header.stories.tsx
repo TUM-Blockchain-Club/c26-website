@@ -1,4 +1,4 @@
-import { Meta, StoryObj } from "@storybook/react";
+import { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Header } from "@/components/header/Header";
 
 const meta: Meta<typeof Header> = {

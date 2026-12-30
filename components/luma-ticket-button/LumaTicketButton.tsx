@@ -2,7 +2,8 @@
 
 import { Button } from "@/components/button";
 import classNames from "classnames";
-import { useEffect, useState } from "react";
+import { useHydrated } from "@/hooks/useHydrated";
+import { useState } from "react";
 
 const LUMA_EVENT_ID = "evt-9GgBM7ScK61zTbb";
 const LUMA_EVENT_URL = `https://luma.com/event/${LUMA_EVENT_ID}`;
@@ -99,18 +100,10 @@ export function LumaTicketButton({
     "inline-flex min-h-11 w-fit items-center justify-center whitespace-nowrap px-5 py-2.5 text-base",
     className,
   );
-  const [href, setHref] = useState<string | null>(null);
+  const hydrated = useHydrated();
 
-  useEffect(() => {
-    setHref(buildLumaUrl(getCurrentAttribution()));
-  }, []);
-
-  const trackEventClick = () => {
-    window.plausible?.("Event Link Click");
-    window.fbq?.("track", "ViewContent");
-  };
-
-  if (!href) {
+  // The link carries the visitor's attribution, which only the browser knows.
+  if (!hydrated) {
     return (
       <Button buttonType="cta" disabled className={buttonClass}>
         See event
@@ -118,8 +111,19 @@ export function LumaTicketButton({
     );
   }
 
+  return <LumaTicketLink id={id} className={buttonClass} />;
+}
+
+function LumaTicketLink({ className, id }: { className: string; id: string }) {
+  const [href] = useState(() => buildLumaUrl(getCurrentAttribution()));
+
+  const trackEventClick = () => {
+    window.plausible?.("Event Link Click");
+    window.fbq?.("track", "ViewContent");
+  };
+
   return (
-    <Button buttonType="cta" asChild className={buttonClass}>
+    <Button buttonType="cta" asChild className={className}>
       <a
         id={id}
         href={href}

@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { Text } from "@/components/text";
+import { useHydrated } from "@/hooks/useHydrated";
 
 // Doors open on day 1 (Munich is CET at the end of October).
 const CONFERENCE_START = new Date("2026-10-29T09:00:00+01:00").getTime();
@@ -37,18 +38,18 @@ const Unit = ({ value, label }: { value: number; label: string }) => (
  * During the conference it flips to "Happening now"; afterwards it hides.
  */
 export const ConferenceCountdown = () => {
-  const [now, setNow] = useState<number | null>(null);
+  // Reserve the pill's height until the client takes over.
+  if (!useHydrated()) return <span className="h-10" aria-hidden />;
+  return <Countdown />;
+};
+
+const Countdown = () => {
+  const [now, setNow] = useState(() => Date.now());
 
   useEffect(() => {
-    setNow(Date.now());
     const id = setInterval(() => setNow(Date.now()), 1000);
     return () => clearInterval(id);
   }, []);
-
-  if (now === null) {
-    // Reserve the pill's height until the client takes over.
-    return <span className="h-10" aria-hidden />;
-  }
 
   if (now > CONFERENCE_END) return null;
 

@@ -1,9 +1,10 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { Text } from "@/components/text";
 import { Button } from "@/components/button";
-import { CheckIcon, Cross1Icon } from "@radix-ui/react-icons";
+import { Cross1Icon } from "@radix-ui/react-icons";
+import { StepHeader } from "@/components/brand/StepHeader";
 import { downloadBlob } from "@/util/exportLogo";
 import { prepareImage } from "@/util/imageCompression";
 import {
@@ -68,16 +69,12 @@ export const SponsorCardGenerator = () => {
     setProgress(0);
   };
 
-  useEffect(() => {
-    setVideoUrl((prev) => {
-      if (prev) URL.revokeObjectURL(prev);
-      return null;
-    });
-    setVideoBlob(null);
-    setStatus("idle");
-    setProgress(0);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [tier, logo, orientation]);
+  // Drop the generated card when an input it was made from really changes.
+  const applyChange = <T,>(set: (value: T) => void, current: T, next: T) => {
+    if (Object.is(current, next)) return;
+    set(next);
+    clearOutput();
+  };
 
   const handleFileChange = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const selected = e.target.files?.[0];
@@ -100,6 +97,7 @@ export const SponsorCardGenerator = () => {
         if (prev) URL.revokeObjectURL(prev.url);
         return prepared;
       });
+      clearOutput();
     } catch {
       setErrorMsg(
         "That file could not be loaded as an image. Try a PNG or SVG.",
@@ -193,44 +191,17 @@ export const SponsorCardGenerator = () => {
           : "border-line-subtle opacity-60"
     }`;
 
-  const StepHeader = ({
-    n,
-    title,
-    complete,
-  }: {
-    n: number;
-    title: string;
-    complete: boolean;
-  }) => (
-    <div className="flex items-center gap-2">
-      <span
-        className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-bold ${
-          complete
-            ? "bg-track-education/20 text-track-education"
-            : activeStep === n
-              ? "bg-gradient-tbc text-black"
-              : "border border-line text-muted"
-        }`}
-      >
-        {complete ? <CheckIcon className="h-3.5 w-3.5" /> : n}
-      </span>
-      <Text textType="lgsmall" className="font-bold">
-        {title}
-      </Text>
-      {activeStep === n && (
-        <span className="ml-1 rounded-full bg-gradient-tbc px-2 py-0.5 text-xs font-bold text-black">
-          Start here
-        </span>
-      )}
-    </div>
-  );
-
   return (
     <div className="card-tbc flex flex-col gap-8 p-7 lg:flex-row lg:items-start lg:gap-10">
       <div className="flex flex-1 flex-col gap-5">
         {/* Step 1 — tier */}
         <div className={stepClass(1, true)}>
-          <StepHeader n={1} title="Sponsor tier" complete />
+          <StepHeader
+            activeStep={activeStep}
+            n={1}
+            title="Sponsor tier"
+            complete
+          />
           <Text textType="small" className="text-muted">
             Every card announces one sponsor. The conference, the Hackathon and
             the Digital Assets Day each have their own tiers; every tier brings
@@ -249,7 +220,7 @@ export const SponsorCardGenerator = () => {
                     <button
                       key={t}
                       type="button"
-                      onClick={() => setTier(t)}
+                      onClick={() => applyChange(setTier, tier, t)}
                       className={`flex items-center gap-2 rounded-full border px-4 py-1.5 text-sm capitalize transition-colors ${
                         tier === t
                           ? "border-line-strong bg-white/10 text-white"
@@ -301,6 +272,7 @@ export const SponsorCardGenerator = () => {
         {/* Step 2 — logo */}
         <div className={stepClass(2, ready)}>
           <StepHeader
+            activeStep={activeStep}
             n={2}
             title="Upload the sponsor's logo"
             complete={ready}
@@ -339,13 +311,18 @@ export const SponsorCardGenerator = () => {
 
         {/* Step 3 — format + generate */}
         <div className={stepClass(3, false)}>
-          <StepHeader n={3} title="Format and download" complete={false} />
+          <StepHeader
+            activeStep={activeStep}
+            n={3}
+            title="Format and download"
+            complete={false}
+          />
           <div className="flex flex-wrap gap-2">
             {(["landscape", "portrait"] as const).map((opt) => (
               <button
                 key={opt}
                 type="button"
-                onClick={() => setOrientation(opt)}
+                onClick={() => applyChange(setOrientation, orientation, opt)}
                 className={`rounded-full border px-4 py-1.5 text-sm capitalize transition-colors ${
                   orientation === opt
                     ? "border-line-strong bg-white/10 text-white"

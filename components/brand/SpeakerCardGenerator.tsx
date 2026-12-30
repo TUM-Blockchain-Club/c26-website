@@ -1,10 +1,10 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { Text } from "@/components/text";
 import { Button } from "@/components/button";
 import { CopyButton } from "@/components/brand/CopyButton";
-import { CheckIcon } from "@radix-ui/react-icons";
+import { StepHeader } from "@/components/brand/StepHeader";
 import { downloadBlob } from "@/util/exportLogo";
 import { prepareImage } from "@/util/imageCompression";
 import {
@@ -83,7 +83,7 @@ export const SpeakerCardGenerator = () => {
     [job, blurb, day],
   );
 
-  const clearOutput = () => {
+  const resetOutput = () => {
     setVideoUrl((prev) => {
       if (prev) URL.revokeObjectURL(prev);
       return null;
@@ -91,32 +91,19 @@ export const SpeakerCardGenerator = () => {
     setVideoBlob(null);
     setStatus("idle");
     setProgress(0);
+  };
+
+  const clearOutput = () => {
+    resetOutput();
     setNote(null);
   };
 
-  useEffect(() => {
-    setVideoUrl((prev) => {
-      if (prev) URL.revokeObjectURL(prev);
-      return null;
-    });
-    setVideoBlob(null);
-    setStatus("idle");
-    setProgress(0);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [
-    name,
-    job,
-    blurb,
-    day,
-    previewUrl,
-    orientation,
-    duo,
-    secondName,
-    secondJob,
-    secondPreviewUrl,
-    format,
-    when,
-  ]);
+  // Drop the generated card when an input it was made from really changes.
+  const applyChange = <T,>(set: (value: T) => void, current: T, next: T) => {
+    if (Object.is(current, next)) return;
+    set(next);
+    resetOutput();
+  };
 
   const handleFileChange = async (
     e: React.ChangeEvent<HTMLInputElement>,
@@ -144,6 +131,7 @@ export const SpeakerCardGenerator = () => {
         return prepared.url;
       });
       (second ? setSecondFile : setFile)(prepared.file);
+      resetOutput();
     } catch {
       setErrorMsg(
         "That file could not be loaded as an image. Try a PNG or JPEG.",
@@ -152,7 +140,7 @@ export const SpeakerCardGenerator = () => {
   };
 
   const handleNameChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    setName(e.target.value);
+    applyChange(setName, name, e.target.value);
   };
 
   const cardContent = (): CardContent => ({
@@ -247,38 +235,6 @@ export const SpeakerCardGenerator = () => {
           : "border-line-subtle opacity-60"
     }`;
 
-  const StepHeader = ({
-    n,
-    title,
-    complete,
-  }: {
-    n: number;
-    title: string;
-    complete: boolean;
-  }) => (
-    <div className="flex items-center gap-2">
-      <span
-        className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-bold ${
-          complete
-            ? "bg-track-education/20 text-track-education"
-            : activeStep === n
-              ? "bg-gradient-tbc text-black"
-              : "border border-line text-muted"
-        }`}
-      >
-        {complete ? <CheckIcon className="h-3.5 w-3.5" /> : n}
-      </span>
-      <Text textType="lgsmall" className="font-bold">
-        {title}
-      </Text>
-      {activeStep === n && (
-        <span className="ml-1 rounded-full bg-gradient-tbc px-2 py-0.5 text-xs font-bold text-black">
-          Start here
-        </span>
-      )}
-    </div>
-  );
-
   return (
     <div className="flex flex-col gap-8">
       <div className="card-tbc flex flex-col gap-8 p-7 lg:flex-row lg:items-start lg:gap-10">
@@ -293,7 +249,7 @@ export const SpeakerCardGenerator = () => {
               <button
                 key={label}
                 type="button"
-                onClick={() => setDuo(val)}
+                onClick={() => applyChange(setDuo, duo, val)}
                 className={`rounded-full border px-4 py-1.5 text-sm transition-colors ${
                   duo === val
                     ? "border-line-strong bg-white/10 text-white"
@@ -307,7 +263,12 @@ export const SpeakerCardGenerator = () => {
 
           {/* Step 1 — day */}
           <div className={stepClass(1, true)}>
-            <StepHeader n={1} title="Which day are you speaking?" complete />
+            <StepHeader
+              activeStep={activeStep}
+              n={1}
+              title="Which day are you speaking?"
+              complete
+            />
             <Text textType="small" className="text-muted">
               Day 1 is the First Conference Day (October 29). Day 2 is the
               Digital Assets Day (October 30), which switches the card to its
@@ -323,7 +284,7 @@ export const SpeakerCardGenerator = () => {
                 <button
                   key={val}
                   type="button"
-                  onClick={() => setDay(val)}
+                  onClick={() => applyChange(setDay, day, val)}
                   className={`rounded-full border px-4 py-1.5 text-sm transition-colors ${
                     day === val
                       ? "border-line-strong bg-white/10 text-white"
@@ -339,6 +300,7 @@ export const SpeakerCardGenerator = () => {
           {/* Step 2 — photo */}
           <div className={stepClass(2, hasPhoto)}>
             <StepHeader
+              activeStep={activeStep}
               n={2}
               title={duo ? "Upload both photos" : "Upload your photo"}
               complete={hasPhoto}
@@ -372,6 +334,7 @@ export const SpeakerCardGenerator = () => {
           {/* Step 3 — about you */}
           <div className={stepClass(3, hasDetails)}>
             <StepHeader
+              activeStep={activeStep}
               n={3}
               title={duo ? "The session" : "About you"}
               complete={hasDetails}
@@ -388,7 +351,7 @@ export const SpeakerCardGenerator = () => {
                   <button
                     key={val}
                     type="button"
-                    onClick={() => setFormat(val)}
+                    onClick={() => applyChange(setFormat, format, val)}
                     className={`rounded-full border px-4 py-1.5 text-sm transition-colors ${
                       format === val
                         ? "border-line-strong bg-white/10 text-white"
@@ -434,7 +397,7 @@ export const SpeakerCardGenerator = () => {
                 id="sp-job"
                 type="text"
                 value={job}
-                onChange={(e) => setJob(e.target.value)}
+                onChange={(e) => applyChange(setJob, job, e.target.value)}
                 placeholder="e.g. Head of Digital Assets, Acme"
                 maxLength={SPEAKER_LIMITS.job}
                 className={inputClass}
@@ -456,7 +419,9 @@ export const SpeakerCardGenerator = () => {
                     id="sp-name-2"
                     type="text"
                     value={secondName}
-                    onChange={(e) => setSecondName(e.target.value)}
+                    onChange={(e) =>
+                      applyChange(setSecondName, secondName, e.target.value)
+                    }
                     placeholder="e.g. Their Name"
                     maxLength={SPEAKER_LIMITS.name}
                     className={inputClass}
@@ -476,7 +441,9 @@ export const SpeakerCardGenerator = () => {
                     id="sp-job-2"
                     type="text"
                     value={secondJob}
-                    onChange={(e) => setSecondJob(e.target.value)}
+                    onChange={(e) =>
+                      applyChange(setSecondJob, secondJob, e.target.value)
+                    }
                     placeholder="e.g. Partnership Lead, Acme"
                     maxLength={SPEAKER_LIMITS.job}
                     className={inputClass}
@@ -504,7 +471,7 @@ export const SpeakerCardGenerator = () => {
               <textarea
                 id="sp-blurb"
                 value={blurb}
-                onChange={(e) => setBlurb(e.target.value)}
+                onChange={(e) => applyChange(setBlurb, blurb, e.target.value)}
                 placeholder={
                   duo
                     ? "e.g. Architects of Tomorrow"
@@ -526,7 +493,7 @@ export const SpeakerCardGenerator = () => {
                   id="sp-when"
                   type="text"
                   value={when}
-                  onChange={(e) => setWhen(e.target.value)}
+                  onChange={(e) => applyChange(setWhen, when, e.target.value)}
                   placeholder="e.g. 13:30 | Nakamoto Stage"
                   maxLength={32}
                   className={inputClass}
@@ -537,13 +504,18 @@ export const SpeakerCardGenerator = () => {
 
           {/* Step 4 — format + generate */}
           <div className={stepClass(4, false)}>
-            <StepHeader n={4} title="Format and download" complete={false} />
+            <StepHeader
+              activeStep={activeStep}
+              n={4}
+              title="Format and download"
+              complete={false}
+            />
             <div className="flex flex-wrap gap-2">
               {(["landscape", "portrait"] as const).map((opt) => (
                 <button
                   key={opt}
                   type="button"
-                  onClick={() => setOrientation(opt)}
+                  onClick={() => applyChange(setOrientation, orientation, opt)}
                   className={`rounded-full border px-4 py-1.5 text-sm capitalize transition-colors ${
                     orientation === opt
                       ? "border-line-strong bg-white/10 text-white"

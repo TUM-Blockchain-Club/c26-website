@@ -54,15 +54,16 @@ const CheckInPage: React.FC = () => {
   );
 
   useEffect(() => {
+    const video = videoRef.current;
     const startCamera = async () => {
       try {
         const stream = await navigator.mediaDevices.getUserMedia({
           video: { facingMode: "environment" },
         });
-        if (videoRef.current) {
-          videoRef.current.srcObject = stream;
-          videoRef.current.playsInline = true;
-          videoRef.current.play();
+        if (video) {
+          video.srcObject = stream;
+          video.playsInline = true;
+          video.play();
         }
       } catch (err) {
         console.error("Error accessing camera:", err);
@@ -72,8 +73,8 @@ const CheckInPage: React.FC = () => {
     startCamera();
 
     return () => {
-      if (videoRef.current && videoRef.current.srcObject) {
-        const tracks = (videoRef.current.srcObject as MediaStream).getTracks();
+      if (video && video.srcObject) {
+        const tracks = (video.srcObject as MediaStream).getTracks();
         tracks.forEach((track) => track.stop());
       }
     };

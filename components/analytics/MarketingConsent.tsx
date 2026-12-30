@@ -1,6 +1,7 @@
 "use client";
 
 import { Button } from "@/components/button";
+import { useHydrated } from "@/hooks/useHydrated";
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 
@@ -10,7 +11,7 @@ const CONSENT_STORAGE_KEY = "tbc-conference-marketing-consent";
 const CONSENT_MAX_AGE_SECONDS = 60 * 60 * 24 * 365;
 
 type ConsentChoice = "accepted" | "rejected";
-type ConsentState = ConsentChoice | "unset" | "loading";
+type ConsentState = ConsentChoice | "unset";
 type MetaPixelQueue = unknown[][];
 type MetaPixelFunction = ((...args: unknown[]) => void) & {
   callMethod?: (...args: unknown[]) => void;
@@ -121,21 +122,22 @@ function loadMetaPixel() {
 }
 
 export function MarketingConsent() {
-  const [consent, setConsent] = useState<ConsentState>("loading");
+  // The stored choice is only known in the browser.
+  return useHydrated() ? <ConsentDialog /> : null;
+}
+
+function ConsentDialog() {
+  const [consent, setConsent] = useState<ConsentState>(
+    () => getStoredConsent() ?? "unset",
+  );
   // The stage screens are crew tools on a projector, not visitor pages: no
   // banner over them, and no marketing tracking there either.
   const onStageScreens = usePathname()?.startsWith("/stage-76803f8f95");
 
   useEffect(() => {
-    const storedConsent = getStoredConsent();
-
-    if (storedConsent === "accepted") {
+    if (getStoredConsent() === "accepted") {
       loadMetaPixel();
-      setConsent("accepted");
-      return;
     }
-
-    setConsent(storedConsent ?? "unset");
   }, []);
 
   const chooseConsent = (choice: ConsentChoice) => {

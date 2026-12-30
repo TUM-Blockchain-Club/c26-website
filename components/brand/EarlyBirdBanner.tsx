@@ -1,7 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
 import { Text } from "@/components/text";
+import { useHydrated } from "@/hooks/useHydrated";
 
 const EARLY_BIRD_END = "2026-07-31";
 
@@ -19,11 +19,8 @@ const daysUntilDeadline = () => {
  * visitor and never mismatches the statically built page.
  */
 export const EarlyBirdBanner = () => {
-  const [days, setDays] = useState<number | null>(null);
-
-  useEffect(() => {
-    setDays(daysUntilDeadline());
-  }, []);
+  const hydrated = useHydrated();
+  const days = hydrated ? daysUntilDeadline() : null;
 
   // Deadline already passed — don't advertise Early Bird anymore.
   if (days !== null && days < 0) {

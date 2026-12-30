@@ -1,5 +1,5 @@
 import { Ticket } from "@/components/ticket/Ticket";
-import { Meta, StoryObj } from "@storybook/react";
+import { Meta, StoryObj } from "@storybook/nextjs-vite";
 import React from "react";
 
 type TextPropAndCustomArgs = React.ComponentProps<typeof Ticket> & {

@@ -1,4 +1,4 @@
-import { Meta, StoryObj } from "@storybook/react";
+import { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Toggle } from "@/components/toggle/Toggle";
 import { Text } from "@/components/text/Text";
 import React from "react";
